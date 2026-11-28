@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep39_shrine_ladle_voice/s1.mp3",
+   "dur": 2.524,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You drink straight from the ladle."
+    },
+    {
+     "t": 1.566,
+     "text": "Everyone freezes."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep39_shrine_ladle_voice/s2.mp3",
+   "dur": 1.219,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Everyone freezes."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep39_shrine_ladle_voice/s3.mp3",
+   "dur": 0.973,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Shrine rules."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep39_shrine_ladle_voice/s4.mp3",
+   "dur": 1.93,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Left hand first."
+    },
+    {
+     "t": 1.219,
+     "text": "Then the right."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep39_shrine_ladle_voice/s5.mp3",
+   "dur": 1.092,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She leans in."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep39_shrine_ladle_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep39_shrine_ladle_voice/s7.mp3",
+   "dur": 1.863,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "A little water."
+    },
+    {
+     "t": 0.976,
+     "text": "Into your palm."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep39_shrine_ladle_voice/s8.mp3",
+   "dur": 1.853,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Rinse your mouth."
+    },
+    {
+     "t": 1.069,
+     "text": "Never the ladle."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep39_shrine_ladle_voice/s9.mp3",
+   "dur": 2.686,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The last drops wash the handle."
+    },
+    {
+     "t": 1.74,
+     "text": "For the next person."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep39_shrine_ladle_voice/n1.mp3",
+   "dur": 2.615,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The ladle never touches lips."
+    },
+    {
+     "t": 1.497,
+     "text": "Hands, then mouth."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep39_shrine_ladle_voice/n2.mp3",
+   "dur": 2.429,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Water goes to your palm."
+    },
+    {
+     "t": 1.358,
+     "text": "Not straight to your mouth."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep39_shrine_ladle_voice/n3.mp3",
+   "dur": 2.362,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Rinse the handle last."
+    },
+    {
+     "t": 1.416,
+     "text": "For the next person."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep39_shrine_ladle_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
