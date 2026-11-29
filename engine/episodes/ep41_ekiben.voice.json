@@ -1,0 +1,180 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep41_ekiben_voice/s1.mp3",
+   "dur": 2.989,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You open your ekiben"
+    },
+    {
+     "t": 1.112,
+     "text": "on a packed train."
+    },
+    {
+     "t": 2.041,
+     "text": "Everyone stares."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep41_ekiben_voice/s2.mp3",
+   "dur": 1.649,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Eating here is bad manners."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep41_ekiben_voice/s3.mp3",
+   "dur": 1.551,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Save it for the Shinkansen."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep41_ekiben_voice/s4.mp3",
+   "dur": 1.756,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Close the lid."
+    },
+    {
+     "t": 0.999,
+     "text": "Put it away."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep41_ekiben_voice/s5.mp3",
+   "dur": 1.607,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The salaryman leans in."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep41_ekiben_voice/s6.mp3",
+   "dur": 0.852,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep41_ekiben_voice/s7.mp3",
+   "dur": 1.943,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait it out."
+    },
+    {
+     "t": 0.941,
+     "text": "Hands on the box."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep41_ekiben_voice/s8.mp3",
+   "dur": 2.882,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "On the Shinkansen, the tray comes down."
+    },
+    {
+     "t": 2.006,
+     "text": "Lunch is served."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep41_ekiben_voice/s9.mp3",
+   "dur": 2.877,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "A packed train is not"
+    },
+    {
+     "t": 1.155,
+     "text": "a dining car."
+    },
+    {
+     "t": 1.994,
+     "text": "Save the ekiben."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep41_ekiben_voice/n1.mp3",
+   "dur": 2.286,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EKIBEN"
+    },
+    {
+     "t": 0.902,
+     "text": "Wait for the Shinkansen."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep41_ekiben_voice/n2.mp3",
+   "dur": 2.167,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "No eating here."
+    },
+    {
+     "t": 1.011,
+     "text": "Not on a packed train."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep41_ekiben_voice/n3.mp3",
+   "dur": 2.124,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Eat at your seat."
+    },
+    {
+     "t": 1.035,
+     "text": "On the Shinkansen."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep41_ekiben_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
