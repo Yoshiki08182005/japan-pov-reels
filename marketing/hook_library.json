@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-16 (refreshed 2026-11-29)",
+ "generated": "2026-11-16 (refreshed 2026-11-30)",
  "method": "Outlier = a reel whose Views are >= 5x the account's follower count (per the viral-marketing tutorial practice adopted 2026-11-16). Extract each outlier's first 3 seconds (opening frame/action, first on-screen text, first spoken line) as the hook reference for future scripts.",
  "views_data_note": "Instagram does not expose competitor reel Views through instagram-cli (posts returns likes/comments; individual-post-insights works only for the account owner's own posts — verified 2026-11-16, competitor post returned media_not_found). Following strategy.md's standing convention (use likes when Views cannot be obtained), ratios here are likes-based. Because Views >= Likes on every reel, Tier A (likes >= 5x followers) satisfies the Views criterion with certainty; Tier A' uses the account's documented follower count at posting time; Tier B (likes 0.15x-2.1x followers) are probable view-outliers given typical reel like-rates of ~2-5% of views, but their Views are UNCONFIRMED — treat Tier B hooks as candidates, not proven outliers.",
  "accounts_scanned": [
@@ -936,13 +936,28 @@
    "tier": "B",
    "account": "thejapanlogic",
    "topic": "shrine temizuya — drink straight from the ladle",
-   "followers_at_scan": 76888,
-   "likes": 47211,
-   "ratio": 0.614,
+   "followers_at_scan": 90322,
+   "likes": 265482,
+   "ratio": 2.94,
    "hook_first3s": "Title pill 'POV: your first shrine in Japan' — POV lifts the wooden ladle to the lips and drinks; the miko and visitors freeze and stare. The water is for rinsing hands and mouth, never drunk from the ladle.",
    "first_line": "POV: your first shrine in Japan, and you drank from the ladle.",
    "structure": "wrong action starts immediately (drink from the ladle) -> WRONG WAY -> THE RIGHT WAY (left hand, right hand, then a little water into the palm for the mouth; last drops rinse the handle) -> close. Same Tier A template as #1/#3.",
-   "note": "2026-11-29 05:24 JST scan: newest thejapanlogic POV, posted 2026-11-28 12:02 JST, 475 likes (~17h, 0.006x) — watch status, below Tier B. Designated as our morning-slot production (new topic shrine_ladle, ep39) since the queue has no producible food topic left; re-check tomorrow, promote to Tier B if it breaks out late. Our ep24 (shrine bow/clap/coins) is a different rule, no duplication. 2026-11-29 10:30 JST scan: 47,211 likes (0.61x, comments 86) — PROMOTED watch -> Tier B: ~100x growth in ~1 day (475 -> 47,211), late breakout #16. Our ep39 is the near-copy, posted 2026-11-29 08:21 JST."
+   "note": "2026-11-29 05:24 JST scan: newest thejapanlogic POV, posted 2026-11-28 12:02 JST, 475 likes (~17h, 0.006x) — watch status, below Tier B. Designated as our morning-slot production (new topic shrine_ladle, ep39) since the queue has no producible food topic left; re-check tomorrow, promote to Tier B if it breaks out late. Our ep24 (shrine bow/clap/coins) is a different rule, no duplication. 2026-11-29 10:30 JST scan: 47,211 likes (0.61x, comments 86) — PROMOTED watch -> Tier B: ~100x growth in ~1 day (475 -> 47,211), late breakout #16. Our ep39 is the near-copy, posted 2026-11-29 08:21 JST. 2026-11-30 05:24 JST scan: 265,482 likes (2.94x current followers; 3.55x vs posting-time followers 74,761; comments 480) — 475 -> 265,482 in ~36h, ~559x jump, the biggest late breakout yet. Stays Tier B by the likes-based >=5x Tier A rule, but the strongest Tier B entry so far. Our ep39 (near-copy) is live since 2026-11-29 08:21 JST."
+  },
+  {
+   "id": 41,
+   "tier": "watch",
+   "account": "thejapanlogic",
+   "topic": "food — ekiben eaten on a packed rush-hour train",
+   "followers_at_scan": 90322,
+   "likes": 422,
+   "ratio": 0.005,
+   "hook_first3s": "Title pill 'POV: your first ekiben in Japan' — POV opens the ekiben bento box on a packed rush-hour train; fellow passengers freeze and stare. Eating on a packed commuter train is bad manners, and the smell fills the whole car.",
+   "first_line": "POV: your first ekiben in Japan, and you opened it on a packed rush-hour train.",
+   "structure": "wrong action starts immediately (open the bento on a packed train) -> WRONG WAY -> THE RIGHT WAY (save the ekiben for the Shinkansen or a limited express, where eating at your seat is normal) -> close. Same Tier A template as #1/#3.",
+   "note": "2026-11-30 05:24 JST scan: newest thejapanlogic POV, posted 2026-11-29 12:06 JST, 422 likes (~17h, 0.005x, comments 4) — watch status, below Tier B. Designated as our morning-slot production (new topic ekiben, ep41) since the queue has no producible food topic left (pour_beer/onsen retired); re-check tomorrow, promote if it breaks out late. Our ep23 (shinkansen reserved seat) is a different rule, no duplication.",
+   "url": "https://www.instagram.com/reel/DgVpecThOtz/",
+   "date": "2026-11-29"
   }
  ]
 }
