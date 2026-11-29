@@ -638,6 +638,25 @@
     "punchline: the last drops wash the handle, for the next person."
    ],
    "note": "morning slot 2026-11-29; near-copy of thejapanlogic shrine ladle POV (hook_library #40 watch); first post-feed attempt interrupted by an exec service restart — verified not live before retrying, second attempt RC 0."
+  },
+  {
+   "ep": "ep40_gokart_redlight",
+   "topic": "gokart_redlight",
+   "category": "transit",
+   "url": "https://www.instagram.com/reel/DgUt6rOuFFb/",
+   "post_id": "17979967814934942",
+   "posted_at_jst": "2026-11-29T11:25:54+00:00",
+   "length_s": 38.0,
+   "hook": "You run the red light in your go-kart. Everyone freezes.",
+   "hook_source": "hook_library #39",
+   "gags": [
+    "freeze snap inside a moving clip (guide and riders freeze staring at the POV hands rolling through the red light, cross traffic and pedestrians keep moving)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (male tour guide, male voice: 赤だよ！止まって！ / Red light! Stop!)",
+    "the wait (POV fist waits on the wheel at the red light while cross traffic passes)",
+    "punchline: a go-kart is a car. Red means stop."
+   ],
+   "note": "night slot 2026-11-29; produced at noon, posting blocked then by a connector-write lock (RC 3) after the first attempt's session was cut — retried in the night slot per the queue-block rule, posted cleanly (RC 0) and verified live."
   }
  ]
 }
