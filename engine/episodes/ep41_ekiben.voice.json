@@ -22,7 +22,7 @@
   },
   "s2": {
    "file": "ep41_ekiben_voice/s2.mp3",
-   "dur": 1.65,
+   "dur": 1.648,
    "chunks": [
     {
      "t": 0.0,
@@ -42,7 +42,7 @@
   },
   "s4": {
    "file": "ep41_ekiben_voice/s4.mp3",
-   "dur": 1.756,
+   "dur": 1.757,
    "chunks": [
     {
      "t": 0.0,
@@ -90,32 +90,28 @@
   },
   "s8": {
    "file": "ep41_ekiben_voice/s8.mp3",
-   "dur": 2.882,
+   "dur": 1.976,
    "chunks": [
     {
      "t": 0.0,
-     "text": "On the Shinkansen, the tray comes down."
+     "text": "The tray comes down."
     },
     {
-     "t": 2.006,
+     "t": 1.08,
      "text": "Lunch is served."
     }
    ]
   },
   "s9": {
    "file": "ep41_ekiben_voice/s9.mp3",
-   "dur": 2.877,
+   "dur": 2.153,
    "chunks": [
     {
      "t": 0.0,
-     "text": "A packed train is not"
+     "text": "Not a dining car."
     },
     {
-     "t": 1.155,
-     "text": "a dining car."
-    },
-    {
-     "t": 1.994,
+     "t": 1.265,
      "text": "Save the ekiben."
     }
    ]
