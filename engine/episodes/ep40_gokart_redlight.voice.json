@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep40_gokart_redlight_voice/s1.mp3",
+   "dur": 2.882,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You run the red light in your go-kart."
+    },
+    {
+     "t": 1.925,
+     "text": "Everyone freezes."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep40_gokart_redlight_voice/s2.mp3",
+   "dur": 1.217,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Everyone freezes."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep40_gokart_redlight_voice/s3.mp3",
+   "dur": 1.443,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Tokyo traffic rules."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep40_gokart_redlight_voice/s4.mp3",
+   "dur": 1.876,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Stop at red."
+    },
+    {
+     "t": 0.906,
+     "text": "Like a real car."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep40_gokart_redlight_voice/s5.mp3",
+   "dur": 1.269,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The guide turns around."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep40_gokart_redlight_voice/s6.mp3",
+   "dur": 0.852,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep40_gokart_redlight_voice/s7.mp3",
+   "dur": 1.972,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait at the light."
+    },
+    {
+     "t": 1.045,
+     "text": "Hands on the wheel."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep40_gokart_redlight_voice/s8.mp3",
+   "dur": 1.982,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Green means go."
+    },
+    {
+     "t": 0.953,
+     "text": "The tour rolls on."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep40_gokart_redlight_voice/s9.mp3",
+   "dur": 2.104,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "A go-kart is a car."
+    },
+    {
+     "t": 1.242,
+     "text": "Red means stop."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep40_gokart_redlight_voice/n1.mp3",
+   "dur": 2.519,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "A go-kart is a car."
+    },
+    {
+     "t": 1.15,
+     "text": "Real plates, real rules."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep40_gokart_redlight_voice/n2.mp3",
+   "dur": 2.044,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Red means stop."
+    },
+    {
+     "t": 1.069,
+     "text": "Even on a tour."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep40_gokart_redlight_voice/n3.mp3",
+   "dur": 1.765,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Follow the guide."
+    },
+    {
+     "t": 0.964,
+     "text": "Stay in line."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep40_gokart_redlight_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}

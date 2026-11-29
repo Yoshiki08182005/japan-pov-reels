@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-KeitaNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep40_gokart_redlight_jp_voice/shout.mp3",
+   "dur": 2.119,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "赤だよ！止まって！"
+    }
+   ]
+  }
+ }
+}
