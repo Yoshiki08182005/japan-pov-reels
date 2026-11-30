@@ -1,13 +1,13 @@
 {
     "account": "japan.first.times",
     "account_last_7d": {
-        "Aggregated_account_level_views_from_IG_and_FB_cumulative": 19366,
-        "Content_interactions_cumulative": 233,
+        "Aggregated_account_level_views_from_IG_and_FB_cumulative": 19789,
+        "Content_interactions_cumulative": 270,
         "Followers": 12,
-        "Profile_visits_cumulative": 10,
-        "Views_organic_cumulative": 19678,
-        "Views_from_non_followers_cumulative": 19671,
-        "Views_from_followers_cumulative": 7
+        "Profile_visits_cumulative": 13,
+        "Views_organic_cumulative": 21666,
+        "Views_from_non_followers_cumulative": 21658,
+        "Views_from_followers_cumulative": 8
     },
     "posts": [
         {
@@ -26,7 +26,7 @@
             "Shares_per_post": 2,
             "Saves_per_post": 0,
             "Follows_per_post": 2,
-            "hours_since_posting_approx": 339.5
+            "hours_since_posting_approx": 363.5
         },
         {
             "ep": "ep02_ramen_ticket",
@@ -44,7 +44,7 @@
             "Shares_per_post": 2,
             "Saves_per_post": 0,
             "Follows_per_post": 1,
-            "hours_since_posting_approx": 335.6,
+            "hours_since_posting_approx": 359.6,
             "Reposts_per_post": 1
         },
         {
@@ -62,7 +62,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 325.6
+            "hours_since_posting_approx": 349.6,
+            "Follows_per_post": null
         },
         {
             "ep": "ep03_izakaya_otoshi_v2",
@@ -80,7 +81,7 @@
             "Shares_per_post": 1,
             "Saves_per_post": 0,
             "Follows_per_post": 1,
-            "hours_since_posting_approx": 313.6
+            "hours_since_posting_approx": 337.6
         },
         {
             "ep": "ep05_konbini_bag",
@@ -88,17 +89,17 @@
             "posted_at_jst": "2026-11-16T12:32:00+09:00",
             "length_s": 39.43,
             "url": "https://www.instagram.com/reel/DfyZXOsDvTv/",
-            "Views_per_post": 1460,
-            "Initial_plays_per_post": 1363,
+            "Views_per_post": 1461,
+            "Initial_plays_per_post": 1364,
             "Replays_per_post": 99,
-            "Average_watch_time_ms": 13590,
-            "Reels_skip_rate": 0.2142,
+            "Average_watch_time_ms": 13584,
+            "Reels_skip_rate": 0.2141,
             "Likes_per_post": 18,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
             "Follows_per_post": 1,
-            "hours_since_posting_approx": 310.0
+            "hours_since_posting_approx": 334.0
         },
         {
             "ep": "ep06_night_tout",
@@ -115,7 +116,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 301.6
+            "hours_since_posting_approx": 325.6,
+            "Follows_per_post": null
         },
         {
             "ep": "ep07_sushi_soy",
@@ -132,7 +134,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 289.5
+            "hours_since_posting_approx": 313.6,
+            "Follows_per_post": null
         },
         {
             "ep": "ep08_customs_qr",
@@ -150,7 +153,7 @@
             "Shares_per_post": 2,
             "Saves_per_post": 0,
             "Follows_per_post": 2,
-            "hours_since_posting_approx": 284.2
+            "hours_since_posting_approx": 308.2
         },
         {
             "ep": "ep09_suica_gate",
@@ -167,7 +170,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 277.6
+            "hours_since_posting_approx": 301.6,
+            "Follows_per_post": null
         },
         {
             "ep": "ep11_conveyor_sushi_duplicate",
@@ -184,7 +188,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 262.7
+            "hours_since_posting_approx": 286.7,
+            "Follows_per_post": null
         },
         {
             "ep": "ep11_conveyor_sushi",
@@ -201,7 +206,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 262.7
+            "hours_since_posting_approx": 286.7,
+            "Follows_per_post": null
         },
         {
             "ep": "ep10_water_free",
@@ -219,7 +225,7 @@
             "Shares_per_post": 0,
             "Saves_per_post": 0,
             "Follows_per_post": 1,
-            "hours_since_posting_approx": 254.7,
+            "hours_since_posting_approx": 278.7,
             "Reposts_per_post": 1
         },
         {
@@ -237,7 +243,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 253.8
+            "hours_since_posting_approx": 277.8,
+            "Follows_per_post": null
         },
         {
             "ep": "ep13_buffet_tray",
@@ -254,7 +261,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 234.1
+            "hours_since_posting_approx": 258.1,
+            "Follows_per_post": null
         },
         {
             "ep": "ep14_no_tipping",
@@ -271,7 +279,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 3,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 230.0
+            "hours_since_posting_approx": 254.0,
+            "Follows_per_post": null
         },
         {
             "ep": "ep15_ic_empty",
@@ -288,7 +297,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 1,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 229.8
+            "hours_since_posting_approx": 253.8,
+            "Follows_per_post": null
         },
         {
             "ep": "ep16_chopsticks_rice",
@@ -305,7 +315,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 1,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 212.3
+            "hours_since_posting_approx": 236.3,
+            "Follows_per_post": null
         },
         {
             "ep": "ep17_konbini_points",
@@ -322,7 +333,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 212.3
+            "hours_since_posting_approx": 236.3,
+            "Follows_per_post": null
         },
         {
             "ep": "ep18_slurp_noodles",
@@ -340,7 +352,7 @@
             "Shares_per_post": 0,
             "Saves_per_post": 0,
             "Follows_per_post": 1,
-            "hours_since_posting_approx": 204.8
+            "hours_since_posting_approx": 228.8
         },
         {
             "ep": "ep19_supermarket_basket",
@@ -357,7 +369,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 193.8
+            "hours_since_posting_approx": 217.8,
+            "Follows_per_post": null
         },
         {
             "ep": "ep20_matsuri_garbage",
@@ -374,7 +387,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 190.2
+            "hours_since_posting_approx": 214.2,
+            "Follows_per_post": null
         },
         {
             "ep": "ep23_shinkansen_seat",
@@ -392,7 +406,7 @@
             "Shares_per_post": 0,
             "Saves_per_post": 0,
             "Follows_per_post": 1,
-            "hours_since_posting_approx": 157.7
+            "hours_since_posting_approx": 181.7
         },
         {
             "ep": "ep24_hatsumode_coins",
@@ -409,7 +423,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 145.4
+            "hours_since_posting_approx": 169.4,
+            "Follows_per_post": null
         },
         {
             "ep": "ep22_sumimasen",
@@ -426,7 +441,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 142.9
+            "hours_since_posting_approx": 166.9,
+            "Follows_per_post": null
         },
         {
             "ep": "ep21_oshibori",
@@ -443,7 +459,8 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 134.1
+            "hours_since_posting_approx": 158.1,
+            "Follows_per_post": null
         },
         {
             "ep": "ep25_maid_cafe",
@@ -460,7 +477,7 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 124.5,
+            "hours_since_posting_approx": 148.4,
             "Follows_per_post": 1
         },
         {
@@ -469,16 +486,17 @@
             "posted_at_jst": "2026-11-24T12:13:46+09:00",
             "length_s": 38.0,
             "url": "https://www.instagram.com/reel/DgG9pV1DL2d/",
-            "Views_per_post": 1593,
-            "Initial_plays_per_post": 1489,
-            "Replays_per_post": 105,
-            "Average_watch_time_ms": 12322,
-            "Reels_skip_rate": 0.2492,
+            "Views_per_post": 1595,
+            "Initial_plays_per_post": 1490,
+            "Replays_per_post": 106,
+            "Average_watch_time_ms": 12351,
+            "Reels_skip_rate": 0.249,
             "Likes_per_post": 17,
             "Comments_per_post": 0,
             "Shares_per_post": 1,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 118.3
+            "hours_since_posting_approx": 142.3,
+            "Follows_per_post": null
         },
         {
             "ep": "ep27_deer_crackers",
@@ -495,24 +513,26 @@
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 109.8
+            "hours_since_posting_approx": 133.8,
+            "Follows_per_post": null
         },
         {
             "ep": "ep28_sushi_wasabi",
             "post_id": "18117291826842889",
             "posted_at_jst": "2026-11-25T10:28:28+09:00",
             "length_s": 38.0,
-            "Views_per_post": 1745,
-            "Initial_plays_per_post": 1625,
+            "Views_per_post": 1746,
+            "Initial_plays_per_post": 1626,
             "Replays_per_post": 124,
-            "Average_watch_time_ms": 14002,
-            "Reels_skip_rate": 0.2302,
+            "Average_watch_time_ms": 14005,
+            "Reels_skip_rate": 0.2306,
             "Likes_per_post": 17,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
             "Reposts_per_post": 1,
-            "hours_since_posting_approx": 96.0
+            "hours_since_posting_approx": 120.0,
+            "Follows_per_post": null
         },
         {
             "ep": "ep29_udon_self_service",
@@ -522,13 +542,14 @@
             "Views_per_post": 1230,
             "Initial_plays_per_post": 1136,
             "Replays_per_post": 96,
-            "Average_watch_time_ms": 11148,
-            "Reels_skip_rate": 0.2544,
+            "Average_watch_time_ms": 11140,
+            "Reels_skip_rate": 0.2553,
             "Likes_per_post": 13,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 94.6
+            "hours_since_posting_approx": 118.6,
+            "Follows_per_post": null
         },
         {
             "ep": "ep30_train_silence",
@@ -538,13 +559,14 @@
             "Views_per_post": 216,
             "Initial_plays_per_post": 202,
             "Replays_per_post": 14,
-            "Average_watch_time_ms": 10054,
-            "Reels_skip_rate": 0.3614,
+            "Average_watch_time_ms": 10045,
+            "Reels_skip_rate": 0.3663,
             "Likes_per_post": 0,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 85.7
+            "hours_since_posting_approx": 109.7,
+            "Follows_per_post": null
         },
         {
             "ep": "ep31_conveyor_sushi_tea",
@@ -555,13 +577,14 @@
             "Views_per_post": 1221,
             "Initial_plays_per_post": 1144,
             "Replays_per_post": 79,
-            "Average_watch_time_ms": 11931,
-            "Reels_skip_rate": 0.2019,
+            "Average_watch_time_ms": 11912,
+            "Reels_skip_rate": 0.2028,
             "Likes_per_post": 7,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 70.8
+            "hours_since_posting_approx": 94.8,
+            "Follows_per_post": null
         },
         {
             "ep": "ep33_escalator_side",
@@ -569,16 +592,17 @@
             "posted_at_jst": "2026-11-26T20:39:18+09:00",
             "length_s": 38.0,
             "url": "https://www.instagram.com/reel/DgNBFv0TiCf/",
-            "Views_per_post": 660,
-            "Initial_plays_per_post": 616,
+            "Views_per_post": 661,
+            "Initial_plays_per_post": 617,
             "Replays_per_post": 46,
-            "Average_watch_time_ms": 13549,
-            "Reels_skip_rate": 0.2143,
+            "Average_watch_time_ms": 13492,
+            "Reels_skip_rate": 0.2156,
             "Likes_per_post": 7,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 61.8
+            "hours_since_posting_approx": 85.8,
+            "Follows_per_post": null
         },
         {
             "ep": "ep34_konbini_chicken",
@@ -586,17 +610,17 @@
             "posted_at_jst": "2026-11-27T09:23:48+09:00",
             "length_s": 38.0,
             "url": "https://www.instagram.com/reel/DgOYkDYucVR/",
-            "Views_per_post": 1615,
-            "Initial_plays_per_post": 1456,
+            "Views_per_post": 1616,
+            "Initial_plays_per_post": 1457,
             "Replays_per_post": 173,
-            "Average_watch_time_ms": 12896,
-            "Reels_skip_rate": 0.2603,
+            "Average_watch_time_ms": 12881,
+            "Reels_skip_rate": 0.2608,
             "Likes_per_post": 13,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
             "Follows_per_post": 3,
-            "hours_since_posting_approx": 49.1
+            "hours_since_posting_approx": 73.1
         },
         {
             "ep": "ep35_yakiniku",
@@ -604,16 +628,16 @@
             "posted_at_jst": "2026-11-27T12:43:54+09:00",
             "length_s": 38.0,
             "url": "https://www.instagram.com/reel/DgOvXAEuPmI/",
-            "Views_per_post": 1425,
-            "Initial_plays_per_post": 1320,
+            "Views_per_post": 1426,
+            "Initial_plays_per_post": 1321,
             "Replays_per_post": 109,
-            "Average_watch_time_ms": 10774,
-            "Reels_skip_rate": 0.2667,
+            "Average_watch_time_ms": 10776,
+            "Reels_skip_rate": 0.2665,
             "Likes_per_post": 15,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 45.8,
+            "hours_since_posting_approx": 69.8,
             "Follows_per_post": 1,
             "Reposts_per_post": 1
         },
@@ -623,16 +647,17 @@
             "posted_at_jst": "2026-11-27T20:41:13+09:00",
             "length_s": 38.0,
             "url": "https://www.instagram.com/reel/DgPmEd5uADa/",
-            "Views_per_post": 1626,
-            "Initial_plays_per_post": 1495,
+            "Views_per_post": 1628,
+            "Initial_plays_per_post": 1497,
             "Replays_per_post": 137,
-            "Average_watch_time_ms": 14762,
-            "Reels_skip_rate": 0.2609,
+            "Average_watch_time_ms": 14731,
+            "Reels_skip_rate": 0.2619,
             "Likes_per_post": 17,
             "Comments_per_post": 0,
             "Shares_per_post": 1,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 37.8
+            "hours_since_posting_approx": 61.8,
+            "Follows_per_post": null
         },
         {
             "ep": "ep39_shrine_ladle",
@@ -640,16 +665,17 @@
             "posted_at_jst": "2026-11-29T08:21:46+09:00",
             "length_s": 38.08,
             "url": "https://www.instagram.com/reel/DgTa9Z0O-fE/",
-            "Views_per_post": 713,
-            "Initial_plays_per_post": 656,
-            "Replays_per_post": 62,
-            "Average_watch_time_ms": 10539,
-            "Reels_skip_rate": 0.2241,
-            "Likes_per_post": 4,
+            "Views_per_post": 1443,
+            "Initial_plays_per_post": 1319,
+            "Replays_per_post": 138,
+            "Average_watch_time_ms": 12230,
+            "Reels_skip_rate": 0.2441,
+            "Likes_per_post": 10,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 2.1
+            "hours_since_posting_approx": 26.1,
+            "Follows_per_post": null
         },
         {
             "ep": "ep38_taxfree_bag",
@@ -657,17 +683,18 @@
             "posted_at_jst": "2026-11-28T20:26:06+09:00",
             "length_s": 38.31,
             "url": "https://www.instagram.com/reel/DgSJKrwvE3Y/",
-            "Views_per_post": 1637,
-            "Initial_plays_per_post": 1458,
-            "Replays_per_post": 181,
-            "Average_watch_time_ms": 16018,
-            "Reels_skip_rate": 0.1872,
-            "Likes_per_post": 25,
+            "Views_per_post": 1668,
+            "Initial_plays_per_post": 1485,
+            "Replays_per_post": 185,
+            "Average_watch_time_ms": 16031,
+            "Reels_skip_rate": 0.1865,
+            "Likes_per_post": 27,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 14.1,
-            "Reposts_per_post": 1
+            "hours_since_posting_approx": 38.1,
+            "Reposts_per_post": 1,
+            "Follows_per_post": null
         },
         {
             "ep": "ep37_sushi_ginger",
@@ -675,16 +702,35 @@
             "posted_at_jst": "2026-11-28T11:30:22+09:00",
             "length_s": 38.0,
             "url": "https://www.instagram.com/reel/DgRL2b7OCBd/",
-            "Views_per_post": 1529,
-            "Initial_plays_per_post": 1388,
-            "Replays_per_post": 146,
-            "Average_watch_time_ms": 13760,
-            "Reels_skip_rate": 0.2334,
+            "Views_per_post": 1532,
+            "Initial_plays_per_post": 1390,
+            "Replays_per_post": 147,
+            "Average_watch_time_ms": 13779,
+            "Reels_skip_rate": 0.2338,
             "Likes_per_post": 23,
             "Comments_per_post": 0,
             "Shares_per_post": 0,
             "Saves_per_post": 0,
-            "hours_since_posting_approx": 23.0
+            "hours_since_posting_approx": 47.0,
+            "Follows_per_post": null
+        },
+        {
+            "ep": "ep40_gokart_redlight",
+            "post_id": "17979967814934942",
+            "posted_at_jst": "2026-11-29T20:25:54+09:00",
+            "length_s": 38.0,
+            "url": "https://www.instagram.com/reel/DgUt6rOuFFb/",
+            "Views_per_post": 1428,
+            "Initial_plays_per_post": 1319,
+            "Replays_per_post": 112,
+            "Average_watch_time_ms": 13688,
+            "Reels_skip_rate": 0.2343,
+            "Likes_per_post": 23,
+            "Comments_per_post": 0,
+            "Shares_per_post": 1,
+            "Saves_per_post": 0,
+            "Follows_per_post": null,
+            "hours_since_posting_approx": 14.1
         }
     ]
 }
