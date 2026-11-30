@@ -1,0 +1,180 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep43_shinkansen_luggage_voice/s1.mp3",
+   "dur": 2.122,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Your giant suitcase jams"
+    },
+    {
+     "t": 1.47,
+     "text": "in the aisle."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep43_shinkansen_luggage_voice/s2.mp3",
+   "dur": 1.887,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That empty space"
+    },
+    {
+     "t": 1.095,
+     "text": "is reserved."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep43_shinkansen_luggage_voice/s3.mp3",
+   "dur": 2.009,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Book the baggage space"
+    },
+    {
+     "t": 1.221,
+     "text": "at the machine."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep43_shinkansen_luggage_voice/s4.mp3",
+   "dur": 2.186,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Same price as a normal"
+    },
+    {
+     "t": 1.35,
+     "text": "reserved seat."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep43_shinkansen_luggage_voice/s5.mp3",
+   "dur": 1.503,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The conductor leans in."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep43_shinkansen_luggage_voice/s6.mp3",
+   "dur": 1.175,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He shows the card—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep43_shinkansen_luggage_voice/s7.mp3",
+   "dur": 1.836,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait it out."
+    },
+    {
+     "t": 0.964,
+     "text": "Ticket in hand."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep43_shinkansen_luggage_voice/s8.mp3",
+   "dur": 1.793,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Space booked."
+    },
+    {
+     "t": 0.895,
+     "text": "Suitcase stowed."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep43_shinkansen_luggage_voice/s9.mp3",
+   "dur": 2.404,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Book the space."
+    },
+    {
+     "t": 0.942,
+     "text": "Or pay ¥1,000."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep43_shinkansen_luggage_voice/n1.mp3",
+   "dur": 3.381,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE SUITCASE"
+    },
+    {
+     "t": 1.045,
+     "text": "Over 160 cm total."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep43_shinkansen_luggage_voice/n2.mp3",
+   "dur": 2.336,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "BOOK THE SPACE"
+    },
+    {
+     "t": 1.136,
+     "text": "At the ticket machine."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep43_shinkansen_luggage_voice/n3.mp3",
+   "dur": 2.405,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "SAME PRICE"
+    },
+    {
+     "t": 0.893,
+     "text": "Or ¥1,000 on board."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep43_shinkansen_luggage_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
