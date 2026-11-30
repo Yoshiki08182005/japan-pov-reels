@@ -695,6 +695,24 @@
     "punchline: don't rip it. Pull 1, 2, 3."
    ],
    "note": "night slot 2026-11-30, posted 20:56 JST. Verification PASS (motion audit PASS, 0 static 1s windows; opening 0s/2s/4s frame pairs: hands + Mio/customers + oden steam + background shoppers all moving; JP shout bubble carries EN translation below; woman clerk Mio voiced by female ja-JP-NanamiNeural). Viewer-eye rework: endcard line1 shortened from ONIGIRI AT THE KONBINI to KONBINI ONIGIRI — still overflows the stamp ring at the builder's fixed font 112 (same overflow as ep40/ep41 endcards). Lesson: endcard lines must be short (house convention is 1-2 short words, e.g. KONBINI / HOT CASE); next episode should use ONIGIRI / PULL 1, 2, 3. Previous post ep41 is food, so the category repeats this once (copy-first rule priority, same precedent as ep35). Workflow was disabled_manually at run start; temporarily enabled for the render-std dispatch and disabled again afterwards."
+  },
+  {
+   "ep": "ep43_shinkansen_luggage",
+   "topic": "shinkansen_luggage",
+   "category": "transit",
+   "url": "https://www.instagram.com/reel/18111893999631766/",
+   "post_id": "18111893999631766",
+   "posted_at_jst": "2026-12-01T07:35:56+09:00",
+   "length_s": 38.85,
+   "hook": "Your giant suitcase jams in the aisle.",
+   "hook_source": "hook_library #43",
+   "gags": [
+    "freeze snap inside a moving clip (conductor and passengers freeze staring at the POV hands jamming the giant suitcase in the aisle, scenery rushing past the windows)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (male conductor, male voice: 特大荷物は別料金です！ / Oversized bags cost extra!)",
+    "the wait (POV fist waits with the ticket while the conductor checks it, passengers reading, scenery rushing past)",
+    "punchline: book the space. Or pay ¥1,000."
+   ]
   }
  ]
 }
