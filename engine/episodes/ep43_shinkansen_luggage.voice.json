@@ -32,14 +32,14 @@
   },
   "s3": {
    "file": "ep43_shinkansen_luggage_voice/s3.mp3",
-   "dur": 2.009,
+   "dur": 1.667,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Book the baggage space"
+     "text": "Book the space"
     },
     {
-     "t": 1.221,
+     "t": 0.875,
      "text": "at the machine."
     }
    ]
@@ -70,7 +70,7 @@
   },
   "s6": {
    "file": "ep43_shinkansen_luggage_voice/s6.mp3",
-   "dur": 1.175,
+   "dur": 1.176,
    "chunks": [
     {
      "t": 0.0,
@@ -94,7 +94,7 @@
   },
   "s8": {
    "file": "ep43_shinkansen_luggage_voice/s8.mp3",
-   "dur": 1.793,
+   "dur": 1.794,
    "chunks": [
     {
      "t": 0.0,
