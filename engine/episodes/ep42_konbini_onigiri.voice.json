@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep42_konbini_onigiri_voice/s1.mp3",
+   "dur": 2.676,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You rip your onigiri open"
+    },
+    {
+     "t": 1.526,
+     "text": "like a bag of chips."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep42_konbini_onigiri_voice/s2.mp3",
+   "dur": 1.428,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The seaweed goes soggy."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep42_konbini_onigiri_voice/s3.mp3",
+   "dur": 1.427,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Pull tab 1 instead."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep42_konbini_onigiri_voice/s4.mp3",
+   "dur": 2.343,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Tab 1 down the middle."
+    },
+    {
+     "t": 1.219,
+     "text": "Then 2 and 3 out."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep42_konbini_onigiri_voice/s5.mp3",
+   "dur": 1.247,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The clerk leans in."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep42_konbini_onigiri_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep42_konbini_onigiri_voice/s7.mp3",
+   "dur": 2.278,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait it out."
+    },
+    {
+     "t": 0.906,
+     "text": "Hands on the onigiri."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep42_konbini_onigiri_voice/s8.mp3",
+   "dur": 2.685,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Tabs 1, 2, 3."
+    },
+    {
+     "t": 1.485,
+     "text": "Seaweed stays crisp."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep42_konbini_onigiri_voice/s9.mp3",
+   "dur": 2.385,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Don't rip it."
+    },
+    {
+     "t": 0.756,
+     "text": "Pull 1, 2, 3."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep42_konbini_onigiri_voice/n1.mp3",
+   "dur": 2.357,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE ONIGIRI"
+    },
+    {
+     "t": 0.991,
+     "text": "Pull tab 1 down."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep42_konbini_onigiri_voice/n2.mp3",
+   "dur": 1.912,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Tabs 2 and 3"
+    },
+    {
+     "t": 0.84,
+     "text": "out to the sides."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep42_konbini_onigiri_voice/n3.mp3",
+   "dur": 1.746,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Crisp seaweed."
+    },
+    {
+     "t": 1.045,
+     "text": "Every time."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep42_konbini_onigiri_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
