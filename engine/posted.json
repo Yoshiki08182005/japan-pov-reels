@@ -657,6 +657,25 @@
     "punchline: a go-kart is a car. Red means stop."
    ],
    "note": "night slot 2026-11-29; produced at noon, posting blocked then by a connector-write lock (RC 3) after the first attempt's session was cut — retried in the night slot per the queue-block rule, posted cleanly (RC 0) and verified live."
+  },
+  {
+   "ep": "ep41_ekiben",
+   "topic": "ekiben",
+   "category": "food",
+   "url": "https://www.instagram.com/reel/DgXEzwAz6SH/",
+   "post_id": "18070280228623283",
+   "posted_at_jst": "2026-11-30T11:30:00+09:00",
+   "length_s": 38.0,
+   "hook": "You open your ekiben on a packed train. Everyone stares.",
+   "hook_source": "hook_library #41",
+   "gags": [
+    "freeze snap inside a moving clip (salaryman and passengers freeze staring at the POV hands opening the ekiben on a packed train, straps swaying and city blurring past the windows)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (male salaryman, male voice: ここで食べるなよ！ / Don't eat here!)",
+    "the wait (POV fist waits on the closed bento bag while the train sways and passengers read their phones)",
+    "punchline: not a dining car. Save the ekiben."
+   ],
+   "note": "noon slot 2026-11-30, verification-PASS from morning run (motion audit PASS, opening 0s/2s/4s frame pairs re-checked: hands/lid/steam/background all moving; JP shout bubble carries EN translation below; male salaryman voiced by male ja-JP-KeitaNeural). First post-feed attempt cut by an exec service restart (verified not live before retry). Retry posted but with an empty caption (caption tmp file lost in the restart); caption set afterwards via edit-post and verified live. Previous post ep40 is transit, so the category changes (food)."
   }
  ]
 }
