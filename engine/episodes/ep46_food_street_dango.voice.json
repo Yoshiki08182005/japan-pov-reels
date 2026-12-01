@@ -1,0 +1,184 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep46_food_street_dango_voice/s1.mp3",
+   "dur": 1.684,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You eat your dango"
+    },
+    {
+     "t": 1.029,
+     "text": "as you walk."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep46_food_street_dango_voice/s2.mp3",
+   "dur": 1.918,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "On a food street,"
+    },
+    {
+     "t": 1.034,
+     "text": "that's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep46_food_street_dango_voice/s3.mp3",
+   "dur": 1.802,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Walking and eating"
+    },
+    {
+     "t": 0.974,
+     "text": "don't mix here."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep46_food_street_dango_voice/s4.mp3",
+   "dur": 1.949,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Eat it by the stall."
+    },
+    {
+     "t": 1.126,
+     "text": "Then walk on."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep46_food_street_dango_voice/s5.mp3",
+   "dur": 1.452,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The vendor"
+    },
+    {
+     "t": 0.659,
+     "text": "nods along."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep46_food_street_dango_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He stops you—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep46_food_street_dango_voice/s7.mp3",
+   "dur": 2.301,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You stand, eat,"
+    },
+    {
+     "t": 1.207,
+     "text": "and the street moves on."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep46_food_street_dango_voice/s8.mp3",
+   "dur": 1.682,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Dango gone."
+    },
+    {
+     "t": 0.906,
+     "text": "Hands free."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep46_food_street_dango_voice/s9.mp3",
+   "dur": 2.206,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Walk with empty hands."
+    },
+    {
+     "t": 1.377,
+     "text": "That's the rule."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep46_food_street_dango_voice/n1.mp3",
+   "dur": 2.405,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE FOOD STREET"
+    },
+    {
+     "t": 1.265,
+     "text": "No eating on the move."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep46_food_street_dango_voice/n2.mp3",
+   "dur": 1.51,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "EAT HERE!"
+    },
+    {
+     "t": 0.779,
+     "text": "By the stall."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep46_food_street_dango_voice/n3.mp3",
+   "dur": 1.612,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THEN WALK ON"
+    },
+    {
+     "t": 0.771,
+     "text": "Hands free."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep46_food_street_dango_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-KeitaNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep46_food_street_dango_jp_voice/shout.mp3",
+   "dur": 1.562,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "歩き食いはやめてくれよ！"
+    }
+   ]
+  }
+ }
+}
