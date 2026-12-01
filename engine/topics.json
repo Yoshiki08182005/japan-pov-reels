@@ -414,6 +414,15 @@
    "narration": "You clap at the temple like it's a shrine. Everyone freezes — at a Buddhist temple you don't clap. Waft the incense smoke, palms together, pray in silence.",
    "title": "POV: your first temple in Japan",
    "used": "ep45_temple_clap"
+  },
+  {
+   "slug": "food_street_dango",
+   "category": "food",
+   "scene": "busy Japanese food street, dango stall with paper lanterns and steam",
+   "rule": "Don't eat while walking on a busy food street — eat it by the stall, then walk on.",
+   "narration": "You eat your dango as you walk down a busy food street. Everyone stares — in Japan, eating while you walk is frowned on. Eat it by the stall, then walk on.",
+   "title": "POV: your first food street in Japan",
+   "used": null
   }
  ]
 }
