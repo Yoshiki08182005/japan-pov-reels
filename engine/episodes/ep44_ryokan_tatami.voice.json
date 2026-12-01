@@ -1,0 +1,184 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep44_ryokan_tatami_voice/s1.mp3",
+   "dur": 2.298,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You step onto the tatami"
+    },
+    {
+     "t": 1.384,
+     "text": "in your slippers."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep44_ryokan_tatami_voice/s2.mp3",
+   "dur": 2.029,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Those slippers"
+    },
+    {
+     "t": 0.883,
+     "text": "never touch the mats."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep44_ryokan_tatami_voice/s3.mp3",
+   "dur": 2.138,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Shoes off at the door."
+    },
+    {
+     "t": 1.126,
+     "text": "Socks on the mats."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep44_ryokan_tatami_voice/s4.mp3",
+   "dur": 1.823,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Slippers stay"
+    },
+    {
+     "t": 0.906,
+     "text": "at the little step."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep44_ryokan_tatami_voice/s5.mp3",
+   "dur": 1.766,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The hostess smiles"
+    },
+    {
+     "t": 0.934,
+     "text": "and bows low."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep44_ryokan_tatami_voice/s6.mp3",
+   "dur": 1.004,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She stops you—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep44_ryokan_tatami_voice/s7.mp3",
+   "dur": 1.935,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait in socks."
+    },
+    {
+     "t": 1.15,
+     "text": "Tea is coming."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep44_ryokan_tatami_voice/s8.mp3",
+   "dur": 2.007,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Slippers lined up."
+    },
+    {
+     "t": 1.138,
+     "text": "Tea on the table."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep44_ryokan_tatami_voice/s9.mp3",
+   "dur": 2.312,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Socks on tatami."
+    },
+    {
+     "t": 1.196,
+     "text": "Slippers at the door."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep44_ryokan_tatami_voice/n1.mp3",
+   "dur": 2.034,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE TATAMI"
+    },
+    {
+     "t": 0.777,
+     "text": "Slippers stay off."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep44_ryokan_tatami_voice/n2.mp3",
+   "dur": 2.094,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "SLIPPERS OFF"
+    },
+    {
+     "t": 1.034,
+     "text": "At the room's step."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep44_ryokan_tatami_voice/n3.mp3",
+   "dur": 1.878,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "SOCKS ON"
+    },
+    {
+     "t": 0.661,
+     "text": "The mats stay clean."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep44_ryokan_tatami_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
