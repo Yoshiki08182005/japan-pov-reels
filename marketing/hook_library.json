@@ -992,16 +992,16 @@
   },
   {
    "id": 44,
-   "tier": "watch",
+   "tier": "B",
    "account": "thejapanlogic",
    "topic": "etiquette — onsen tattoos: stretching tattooed arms out in the big bath",
    "followers_at_scan": 97259,
-   "likes": 5027,
-   "ratio": 0.052,
+   "likes": 36343,
+   "ratio": 0.37,
    "hook_first3s": "Title pill 'POV: your first onsen in Japan' — POV stretches tattooed arms out in the big bath. Other bathers stare.",
    "first_line": "POV: your first onsen in Japan, and you stretched out your tattooed arms in the big bath.",
    "structure": "wrong action starts immediately (tattooed arms stretched out in the shared bath) -> WRONG WAY -> THE RIGHT WAY (tattoos are often linked to organized crime, so many onsen turn them away; look for a tattoo-friendly onsen or book a private bath) -> close. Same Tier A template as #1/#3.",
-   "note": "2026-12-01 10:30 JST scan: newest thejapanlogic POV, posted 2026-11-30 16:02 JST, ~18h for 5,027 likes (0.052x, 37 comments, 52.7s). Below Tier B (0.15x) so watch. NOTE: our onsen topic is retired as unproducible (2026-11-26: freeze frame/clip refused by the media tool) and this shares the same bathhouse setting, so do NOT designate it for production — watch only. The tattoo rule is distinct from #21 (wash-first).",
+   "note": "2026-12-01 10:30 JST scan: newest thejapanlogic POV, posted 2026-11-30 16:02 JST, ~18h for 5,027 likes (0.052x, 37 comments, 52.7s). Below Tier B (0.15x) so watch. NOTE: our onsen topic is retired as unproducible (2026-11-26: freeze frame/clip refused by the media tool) and this shares the same bathhouse setting, so do NOT designate it for production — watch only. The tattoo rule is distinct from #21 (wash-first). 2026-12-01 20:24 JST scan: 5,027 -> 36,343 likes (0.37x, 162 comments) in ~28h — late breakout, upgraded to Tier B. Bathhouse setting, so still not a production candidate for us (same reason as retired onsen).",
    "url": "https://www.instagram.com/reel/DgYpQVayws8/",
    "date": "2026-11-30"
   },
@@ -1019,6 +1019,20 @@
    "note": "2026-12-01 10:30 JST scan: posted 2026-11-17 17:03 JST, 12,662 likes (0.13x, 17 comments). Below Tier B (0.15x) so watch, but designated as our next production (new topic ryokan_tatami) for the 2026-12-01 noon slot: the queue has no unused producible topic left (pour_beer/onsen retired), #44 onsen-tattoo shares the retired onsen setting, and this is the freshest uncopied POV-rule post with a clear first-second visual mistake in a producible indoor scene. Same watch-then-copy precedent as #37/#38/#41/#42.",
    "url": "https://www.instagram.com/reel/Df3R3N5Cj2f/",
    "date": "2026-11-17"
+  },
+  {
+   "id": 46,
+   "tier": "watch",
+   "account": "thejapanlogic",
+   "topic": "etiquette — temple: clapping at a Buddhist temple like it is a Shinto shrine",
+   "followers_at_scan": 97254,
+   "likes": 12683,
+   "ratio": 0.13,
+   "hook_first3s": "Title pill 'POV: your first temple in Japan' — POV claps loudly at the temple altar like at a shrine. The wrong action starts in the first second and the whole hall freezes.",
+   "first_line": "POV: your first temple in Japan, and you clapped like it was a shrine.",
+   "structure": "wrong action starts immediately (clapping at the temple) -> WRONG WAY -> THE RIGHT WAY (at a shrine you bow and clap; at a temple you waft the incense smoke, palms together, pray in silence) -> close. Same Tier A template as #1/#3.",
+   "note": "2026-12-01 20:24 JST scan: posted 2026-11-30 18:01 JST, 12,683 likes (0.13x, 44 comments). Below Tier B (0.15x) so watch, but designated as our next production (new topic temple_clap) for the 2026-12-01 night slot: the queue has no unused producible topic left (pour_beer/onsen retired), transit/safety has no unused topic, and this is the freshest uncopied POV-rule post. Distinct from ep24 hatsumode_coins (shrine bow/clap) and ep39 shrine_ladle (temizuya) — this is the temple-vs-shrine confusion.",
+   "url": "https://www.instagram.com/reel/DgY268_OLXH/"
   }
  ]
 }
