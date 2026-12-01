@@ -32,15 +32,15 @@
   },
   "s3": {
    "file": "ep44_ryokan_tatami_voice/s3.mp3",
-   "dur": 2.138,
+   "dur": 1.366,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Shoes off at the door."
+     "text": "Shoes off."
     },
     {
-     "t": 1.126,
-     "text": "Socks on the mats."
+     "t": 0.721,
+     "text": "Socks on."
     }
    ]
   },
@@ -60,15 +60,15 @@
   },
   "s5": {
    "file": "ep44_ryokan_tatami_voice/s5.mp3",
-   "dur": 1.766,
+   "dur": 1.328,
    "chunks": [
     {
      "t": 0.0,
-     "text": "The hostess smiles"
+     "text": "The hostess"
     },
     {
-     "t": 0.934,
-     "text": "and bows low."
+     "t": 0.67,
+     "text": "bows low."
     }
    ]
   },
