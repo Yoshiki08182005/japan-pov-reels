@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep45_temple_clap_jp_voice/shout.mp3",
+   "dur": 2.201,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "お寺では手を叩きませんよ！"
+    }
+   ]
+  }
+ }
+}
