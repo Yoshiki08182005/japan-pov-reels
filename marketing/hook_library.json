@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-16 (refreshed 2026-11-30)",
+ "generated": "2026-11-16 (refreshed 2026-12-02)",
  "method": "Outlier = a reel whose Views are >= 5x the account's follower count (per the viral-marketing tutorial practice adopted 2026-11-16). Extract each outlier's first 3 seconds (opening frame/action, first on-screen text, first spoken line) as the hook reference for future scripts.",
  "views_data_note": "Instagram does not expose competitor reel Views through instagram-cli (posts returns likes/comments; individual-post-insights works only for the account owner's own posts — verified 2026-11-16, competitor post returned media_not_found). Following strategy.md's standing convention (use likes when Views cannot be obtained), ratios here are likes-based. Because Views >= Likes on every reel, Tier A (likes >= 5x followers) satisfies the Views criterion with certainty; Tier A' uses the account's documented follower count at posting time; Tier B (likes 0.15x-2.1x followers) are probable view-outliers given typical reel like-rates of ~2-5% of views, but their Views are UNCONFIRMED — treat Tier B hooks as candidates, not proven outliers.",
  "accounts_scanned": [
@@ -1022,17 +1022,45 @@
   },
   {
    "id": 46,
-   "tier": "watch",
+   "tier": "B",
    "account": "thejapanlogic",
    "topic": "etiquette — temple: clapping at a Buddhist temple like it is a Shinto shrine",
    "followers_at_scan": 97254,
-   "likes": 12683,
-   "ratio": 0.13,
+   "likes": 23771,
+   "ratio": 0.23,
    "hook_first3s": "Title pill 'POV: your first temple in Japan' — POV claps loudly at the temple altar like at a shrine. The wrong action starts in the first second and the whole hall freezes.",
    "first_line": "POV: your first temple in Japan, and you clapped like it was a shrine.",
    "structure": "wrong action starts immediately (clapping at the temple) -> WRONG WAY -> THE RIGHT WAY (at a shrine you bow and clap; at a temple you waft the incense smoke, palms together, pray in silence) -> close. Same Tier A template as #1/#3.",
-   "note": "2026-12-01 20:24 JST scan: posted 2026-11-30 18:01 JST, 12,683 likes (0.13x, 44 comments). Below Tier B (0.15x) so watch, but designated as our next production (new topic temple_clap) for the 2026-12-01 night slot: the queue has no unused producible topic left (pour_beer/onsen retired), transit/safety has no unused topic, and this is the freshest uncopied POV-rule post. Distinct from ep24 hatsumode_coins (shrine bow/clap) and ep39 shrine_ladle (temizuya) — this is the temple-vs-shrine confusion.",
+   "note": "2026-12-01 20:24 JST scan: posted 2026-11-30 18:01 JST, 12,683 likes (0.13x, 44 comments). Below Tier B (0.15x) so watch, but designated as our next production (new topic temple_clap) for the 2026-12-01 night slot: the queue has no unused producible topic left (pour_beer/onsen retired), transit/safety has no unused topic, and this is the freshest uncopied POV-rule post. Distinct from ep24 hatsumode_coins (shrine bow/clap) and ep39 shrine_ladle (temizuya) — this is the temple-vs-shrine confusion. Update 2026-12-02 10:30 JST: 23,771 likes (0.23x, 76 comments), promoted to Tier B. Our ep45 is its near-copy, posted 2026-12-01 ~21:30 JST.",
    "url": "https://www.instagram.com/reel/DgY268_OLXH/"
+  },
+  {
+   "id": 47,
+   "tier": "watch",
+   "account": "thejapanlogic",
+   "topic": "food — food street: eating dango while walking",
+   "followers_at_scan": 97254,
+   "likes": 7904,
+   "ratio": 0.076,
+   "hook_first3s": "Title pill 'POV: your first food street in Japan' — POV eats dango while walking down a busy food street, and the crowd stares. The wrong action starts in the first second.",
+   "first_line": "POV: your first food street in Japan, and you are eating your dango as you walk.",
+   "structure": "wrong action starts immediately (eating dango while walking) -> WRONG WAY -> THE RIGHT WAY (eat it by the stall you bought it from, then walk on) -> close. Same Tier A template as #1/#3.",
+   "note": "2026-12-02 05:24 JST scan: new POV posted 2026-12-01 12:02 JST, 543 likes (0.006x, 4 comments). Below Tier B so watch, but designated as our next production (new topic food_street_dango) for the 2026-12-02 morning slot: the queue has no unused producible topic left (pour_beer/onsen retired) and this is the morning food slot. Watch-stage copy precedent same as #37/#38/#41/#42/#45/#46. Update 2026-12-02 10:30 JST: 543 -> 7,904 likes (0.076x, 44 comments) in ~5h, 14.5x growth — late-blooming breakout #21 in progress. Still below Tier B (0.15x) so watch continues. Our ep46 is its near-copy, rendered and verification PASS this morning, but not confirmed live as of 10:40 JST (post awaiting approval). Hook details from caption + posts scan (media-understanding not done).",
+   "url": "https://www.instagram.com/reel/DgaypBVyKKo/"
+  },
+  {
+   "id": 48,
+   "tier": "B",
+   "account": "dothisinjapan",
+   "topic": "etiquette — ryokan: wearing the yukata right-over-left like funeral dressing",
+   "followers_at_scan": 711,
+   "likes": 3483,
+   "ratio": 4.9,
+   "hook_first3s": "Title pill 'POV: your first ryokan in Japan' — POV walks into dinner in a yukata tied right-over-left, feeling great. Everyone freezes mid-bite, grandma gasps, and the inn host rushes over with a folding screen. The wrong action starts in the first second.",
+   "first_line": "POV: your first ryokan in Japan, and you put on the yukata, tie the belt, and walk into dinner feeling great.",
+   "structure": "wrong action starts immediately (yukata right-over-left, the way the dead are dressed) -> WRONG WAY -> THE RIGHT WAY (right side on first, against the body; left side on top; from the front it looks like a small 'y'; same for men and women; right-over-left is funerals only) -> close. Same Tier A template as #1/#3.",
+   "note": "2026-12-02 10:30 JST scan: posted 2026-11-25 17:10 JST, 3,483 likes (4.90x vs 711 followers, 5 comments), about 12x the account's median (~289 likes across its last 10 posts) and the account's strongest post. Just under the 5x Tier A line with a small follower base, so Tier B like #43. Original to @dothisinjapan (thejapanlogic has no yukata POV) — a copycat account mirroring thejapanlogic's format. Producible: indoor clothed ryokan scene, like #45 ryokan_tatami. New topic ryokan_yukata, candidate for the next ryokan slot. Distinct from #45 (tatami slippers). Hook details from caption + posts scan (media-understanding not done).",
+   "url": "https://www.instagram.com/reel/DgL5J_lO4re/"
   }
  ]
 }
