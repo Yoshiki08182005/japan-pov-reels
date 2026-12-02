@@ -1,0 +1,184 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep47_ryokan_yukata_voice/s1.mp3",
+   "dur": 2.205,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You put on your yukata"
+    },
+    {
+     "t": 1.157,
+     "text": "and walk into dinner."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep47_ryokan_yukata_voice/s2.mp3",
+   "dur": 2.038,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Right over left."
+    },
+    {
+     "t": 0.991,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep47_ryokan_yukata_voice/s3.mp3",
+   "dur": 1.61,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Dead people wear it"
+    },
+    {
+     "t": 1.007,
+     "text": "that way."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep47_ryokan_yukata_voice/s4.mp3",
+   "dur": 2.108,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Right side first."
+    },
+    {
+     "t": 1.196,
+     "text": "Then left over it."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep47_ryokan_yukata_voice/s5.mp3",
+   "dur": 1.675,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The attendant"
+    },
+    {
+     "t": 0.863,
+     "text": "nods along."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep47_ryokan_yukata_voice/s6.mp3",
+   "dur": 1.004,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She stops you—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep47_ryokan_yukata_voice/s7.mp3",
+   "dur": 2.215,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, re-tied,"
+    },
+    {
+     "t": 1.161,
+     "text": "while dinner steams on."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep47_ryokan_yukata_voice/s8.mp3",
+   "dur": 2.021,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Left over right."
+    },
+    {
+     "t": 1.08,
+     "text": "Dinner is served."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep47_ryokan_yukata_voice/s9.mp3",
+   "dur": 2.151,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Left over right."
+    },
+    {
+     "t": 0.988,
+     "text": "Funerals wear the other."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep47_ryokan_yukata_voice/n1.mp3",
+   "dur": 2.12,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE YUKATA"
+    },
+    {
+     "t": 0.983,
+     "text": "Left over right."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep47_ryokan_yukata_voice/n2.mp3",
+   "dur": 2.114,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "RIGHT FIRST"
+    },
+    {
+     "t": 0.937,
+     "text": "Then left over it."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep47_ryokan_yukata_voice/n3.mp3",
+   "dur": 1.587,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "SAME FOR ALL"
+    },
+    {
+     "t": 0.86,
+     "text": "Men and women."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep47_ryokan_yukata_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}

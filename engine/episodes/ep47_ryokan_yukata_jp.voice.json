@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep47_ryokan_yukata_jp_voice/shout.mp3",
+   "dur": 1.634,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "右前はダメですよ！"
+    }
+   ]
+  }
+ }
+}
