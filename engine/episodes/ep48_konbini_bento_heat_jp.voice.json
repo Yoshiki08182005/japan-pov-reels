@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep48_konbini_bento_heat_jp_voice/shout.mp3",
+   "dur": 1.188,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "温めますか？"
+    }
+   ]
+  }
+ }
+}

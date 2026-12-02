@@ -1,0 +1,184 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep48_konbini_bento_heat_voice/s1.mp3",
+   "dur": 2.389,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You grab your bento"
+    },
+    {
+     "t": 0.986,
+     "text": "and walk off to eat it cold."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep48_konbini_bento_heat_voice/s2.mp3",
+   "dur": 1.912,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Cold rice."
+    },
+    {
+     "t": 0.845,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep48_konbini_bento_heat_voice/s3.mp3",
+   "dur": 1.928,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She heats it for free."
+    },
+    {
+     "t": 1.115,
+     "text": "Just say yes."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep48_konbini_bento_heat_voice/s4.mp3",
+   "dur": 1.85,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Hand it back."
+    },
+    {
+     "t": 0.964,
+     "text": "She pops it in."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep48_konbini_bento_heat_voice/s5.mp3",
+   "dur": 1.565,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The microwave hums"
+    },
+    {
+     "t": 1.125,
+     "text": "along."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep48_konbini_bento_heat_voice/s6.mp3",
+   "dur": 1.055,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She calls out—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep48_konbini_bento_heat_voice/s7.mp3",
+   "dur": 2.559,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands folded,"
+    },
+    {
+     "t": 1.393,
+     "text": "while it steams inside."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep48_konbini_bento_heat_voice/s8.mp3",
+   "dur": 1.922,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Hot bento."
+    },
+    {
+     "t": 0.953,
+     "text": "Dinner is served."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep48_konbini_bento_heat_voice/s9.mp3",
+   "dur": 2.077,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Warm it up."
+    },
+    {
+     "t": 0.791,
+     "text": "Cold rice is a crime."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep48_konbini_bento_heat_voice/n1.mp3",
+   "dur": 2.053,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE BENTO"
+    },
+    {
+     "t": 0.768,
+     "text": "Heated, not cold."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep48_konbini_bento_heat_voice/n2.mp3",
+   "dur": 1.902,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "SAY YES"
+    },
+    {
+     "t": 0.721,
+     "text": "She heats it free."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep48_konbini_bento_heat_voice/n3.mp3",
+   "dur": 1.906,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ALWAYS FREE"
+    },
+    {
+     "t": 0.876,
+     "text": "At every konbini."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep48_konbini_bento_heat_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
