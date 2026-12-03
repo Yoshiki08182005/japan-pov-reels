@@ -412,6 +412,20 @@
 - **備考**：2026-12-02 10:30 JSTスキャンの新規アウトライヤー（2026-11-25 17:10 JST投稿、3,483いいね、4.90x、コメント5）。自アカの直近10投稿の中央値（約289いいね）の約12倍で同アカウント最強。Tier A基準（5x）に0.1xだけ届かずフォロワー基数も小さいため #43 と同様に Tier B とする。@dothisinjapan は thejapanlogic のフォーマットを模倣するアカウントだが、浴衣POVは thejapanlogic には無く同アカウントのオリジナル。屋内の着衣シーンで制作可（新規トピック ryokan_yukata）。旅館枠の次回候補。#45（畳スリッパ）とは別ルールで重複ではない。
 - 根拠：キャプション1行目＋2026-12-02の posts スキャン（冒頭の細部はキャプション構造からの推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/DgL5J_lO4re/
 
+### #49 [watch] @thejapanlogic — 食べ放題で一度に全部注文するな（0.009x）
+- **冒頭3秒**：タイトルピル「POV: your first all-you-can-eat in Japan」の下で、POVが食べ放題で一度に全部注文する間違いが即座に始まる。山積みの皿と凍りつくテーブル。
+- **最初の発話**：「POV: your first all-you-can-eat in Japan, and you ordered everything at once.」
+- **構成**：間違い（一度に全部注文→食べきれない）→ WRONG WAY → THE RIGHT WAY（少しずつ注文し、全部食べきる。取った食べ物を残すのはもったいないと見なされ、残すと追加料金がかかる店もある）→ 締め。#1/#3 と同じ Tier A テンプレート。
+- **備考**：2026-12-03 10:30 JSTスキャンの新規POV（2026-12-03朝に確認、965いいね、0.009x、コメント5、51.2秒）。Tier B 基準未満で watch だが、キューに未使用・制作可トピックが残っておらず（pour_beer／onsen は制作不可のリタイア済み）、本日昼枠（12:30 JST）の次回制作に指定（新規トピック all_you_can_eat）。watch段階のコピーは #37／#38／#41／#42／#45／#46／#47／#48 と同じ前例。レストラン内の着席シーンで制作可。食は48h中央値1,481で最強カテゴリ。
+- 根拠：キャプション全文＋2026-12-03の posts スキャン（投稿日時はAPIから取得不可。05:24 JSTスキャン時点では未確認で、ショートコード順から今朝の投稿と推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/Dgd5zhRyzqd/
+
+### #50 [watch] @dothisinjapan — 寝台列車のシャワー室をカードなしで使うな（0.04x）
+- **冒頭3秒**：タイトルピル「POV: your first night on a sleeper train in Japan」の下で、POVがカードなしでシャワー室を使おうとする間違いが即座に始まる。
+- **最初の発話**：「POV: your first night on a sleeper train in Japan, and you try the shower room without a card.」
+- **構成**：間違い（カードなしでシャワー室を使う）→ WRONG WAY → THE RIGHT WAY（シャワー室はカードが必要）→ 締め。#1/#3 と同じ Tier A テンプレート。
+- **備考**：2026-12-03 10:30 JSTスキャンの新規POV（2026-12-02 15:21 JST投稿、30いいね、0.04x）。transit は48h中央値590で最弱カテゴリのため指定なし。様子見。
+- 根拠：キャプション1行目＋2026-12-03の posts スキャン（冒頭の細部はキャプション構造からの推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/DgduLO7CErt/
+
 ## 使い方（制作への接続）
 - **各エピソードの冒頭3秒は、このライブラリのエントリ（原則 Tier A/A'）のフック構造を題材に合わせて適応する**。ゼロから発明しない。使ったエントリはエピソードのメタデータ（spec の pdca / next.json）に `hook_source` として記録する（FORMAT.md「Hook」ルール、daily.md 企画・台本セクション参照）。
 - 借りるのはフックの**構造と力学**（例：間違った行動を1秒以内に開始／登場人物自身がフックを喋る／命令形テキスト＋商品アップ／違反行為そのものを見せる）。台本・絵・言い回しの複写はしない。論争系（#2）は内容でなく力学だけ。
