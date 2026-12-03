@@ -4,7 +4,7 @@
  "lines": {
   "s1": {
    "file": "ep50_taxi_door_voice/s1.mp3",
-   "dur": 1.792,
+   "dur": 1.793,
    "chunks": [
     {
      "t": 0.0,
@@ -14,7 +14,7 @@
   },
   "s2": {
    "file": "ep50_taxi_door_voice/s2.mp3",
-   "dur": 1.858,
+   "dur": 1.857,
    "chunks": [
     {
      "t": 0.0,
@@ -28,28 +28,28 @@
   },
   "s3": {
    "file": "ep50_taxi_door_voice/s3.mp3",
-   "dur": 2.124,
+   "dur": 2.001,
    "chunks": [
     {
      "t": 0.0,
-     "text": "The door opens itself."
+     "text": "It opens itself."
     },
     {
-     "t": 1.254,
+     "t": 1.115,
      "text": "Just step back."
     }
    ]
   },
   "s4": {
    "file": "ep50_taxi_door_voice/s4.mp3",
-   "dur": 3.67,
+   "dur": 3.483,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Stand back. The door swings open."
+     "text": "Stand back. It swings open."
     },
     {
-     "t": 2.905,
+     "t": 2.743,
      "text": "You slide in."
     }
    ]
