@@ -18,28 +18,28 @@
   },
   "s2": {
    "file": "ep49_all_you_can_eat_voice/s2.mp3",
-   "dur": 3.499,
+   "dur": 1.891,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Every plate. All at once."
+     "text": "All at once."
     },
     {
-     "t": 2.505,
+     "t": 0.855,
      "text": "That's the mistake."
     }
    ]
   },
   "s3": {
    "file": "ep49_all_you_can_eat_voice/s3.mp3",
-   "dur": 2.409,
+   "dur": 2.033,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Order a little at a time."
+     "text": "Order a little."
     },
     {
-     "t": 1.439,
+     "t": 0.976,
      "text": "Finish every plate."
     }
    ]
@@ -98,7 +98,7 @@
   },
   "s8": {
    "file": "ep49_all_you_can_eat_voice/s8.mp3",
-   "dur": 1.819,
+   "dur": 1.817,
    "chunks": [
     {
      "t": 0.0,
