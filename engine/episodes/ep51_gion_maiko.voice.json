@@ -4,7 +4,7 @@
  "lines": {
   "s1": {
    "file": "ep51_gion_maiko_voice/s1.mp3",
-   "dur": 1.818,
+   "dur": 1.819,
    "chunks": [
     {
      "t": 0.0,
@@ -14,7 +14,7 @@
   },
   "s2": {
    "file": "ep51_gion_maiko_voice/s2.mp3",
-   "dur": 1.989,
+   "dur": 1.988,
    "chunks": [
     {
      "t": 0.0,
@@ -118,7 +118,7 @@
   },
   "n1": {
    "file": "ep51_gion_maiko_voice/n1.mp3",
-   "dur": 1.925,
+   "dur": 1.927,
    "chunks": [
     {
      "t": 0.0,
