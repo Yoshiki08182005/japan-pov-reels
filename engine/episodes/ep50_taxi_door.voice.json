@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep50_taxi_door_voice/s1.mp3",
+   "dur": 1.792,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You grab the taxi door handle."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep50_taxi_door_voice/s2.mp3",
+   "dur": 1.858,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Hands off."
+    },
+    {
+     "t": 0.764,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep50_taxi_door_voice/s3.mp3",
+   "dur": 2.124,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The door opens itself."
+    },
+    {
+     "t": 1.254,
+     "text": "Just step back."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep50_taxi_door_voice/s4.mp3",
+   "dur": 3.67,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Stand back. The door swings open."
+    },
+    {
+     "t": 2.905,
+     "text": "You slide in."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep50_taxi_door_voice/s5.mp3",
+   "dur": 1.433,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The driver grins and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep50_taxi_door_voice/s6.mp3",
+   "dur": 1.361,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The driver leans in—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep50_taxi_door_voice/s7.mp3",
+   "dur": 2.653,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands folded,"
+    },
+    {
+     "t": 1.381,
+     "text": "while the city rolls by."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep50_taxi_door_voice/s8.mp3",
+   "dur": 2.143,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Smooth ride."
+    },
+    {
+     "t": 1.034,
+     "text": "No handle touched."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep50_taxi_door_voice/s9.mp3",
+   "dur": 2.195,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The door opens for you."
+    },
+    {
+     "t": 1.393,
+     "text": "Don't touch it."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep50_taxi_door_voice/n1.mp3",
+   "dur": 2.274,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "DON'T TOUCH"
+    },
+    {
+     "t": 0.912,
+     "text": "The door opens itself."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep50_taxi_door_voice/n2.mp3",
+   "dur": 1.938,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "STEP BACK"
+    },
+    {
+     "t": 0.85,
+     "text": "Let it swing open."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep50_taxi_door_voice/n3.mp3",
+   "dur": 2.045,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "RIDE EASY"
+    },
+    {
+     "t": 0.814,
+     "text": "The door does the work."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep50_taxi_door_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
