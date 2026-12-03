@@ -450,6 +450,15 @@
    "narration": "You order everything at once at the all-you-can-eat — and the whole table freezes. In Japan, leaving food you took is seen as wasteful, and some places charge extra for leftovers.",
    "title": "POV: your first all-you-can-eat in Japan",
    "used": "ep49_all_you_can_eat"
+  },
+  {
+   "slug": "taxi_door",
+   "category": "transit",
+   "scene": "Tokyo street at dusk, taxi stopped at the curb",
+   "rule": "Don't touch the taxi door — it opens by itself.",
+   "narration": "You grab the taxi door handle. The driver freezes — in Japan, taxi doors open by themselves. Step back, let it swing open, and slide in.",
+   "title": "POV: your first taxi in Japan",
+   "used": "ep50_taxi_door"
   }
  ]
 }
