@@ -1,0 +1,184 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep49_all_you_can_eat_voice/s1.mp3",
+   "dur": 2.519,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You order everything at once"
+    },
+    {
+     "t": 1.408,
+     "text": "at the all-you-can-eat."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep49_all_you_can_eat_voice/s2.mp3",
+   "dur": 3.499,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Every plate. All at once."
+    },
+    {
+     "t": 2.505,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep49_all_you_can_eat_voice/s3.mp3",
+   "dur": 2.409,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Order a little at a time."
+    },
+    {
+     "t": 1.439,
+     "text": "Finish every plate."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep49_all_you_can_eat_voice/s4.mp3",
+   "dur": 3.199,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "One plate. She brings it."
+    },
+    {
+     "t": 2.488,
+     "text": "You eat it up."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep49_all_you_can_eat_voice/s5.mp3",
+   "dur": 1.829,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The next plate comes"
+    },
+    {
+     "t": 1.043,
+     "text": "when you're ready."
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep49_all_you_can_eat_voice/s6.mp3",
+   "dur": 1.091,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She leans in—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep49_all_you_can_eat_voice/s7.mp3",
+   "dur": 2.675,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands folded,"
+    },
+    {
+     "t": 1.393,
+     "text": "while the next plate arrives."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep49_all_you_can_eat_voice/s8.mp3",
+   "dur": 1.819,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Clean plates."
+    },
+    {
+     "t": 0.837,
+     "text": "Nothing left over."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep49_all_you_can_eat_voice/s9.mp3",
+   "dur": 2.376,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Order a little."
+    },
+    {
+     "t": 1.034,
+     "text": "Leftovers cost extra."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep49_all_you_can_eat_voice/n1.mp3",
+   "dur": 2.414,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ORDER LITTLE"
+    },
+    {
+     "t": 1.121,
+     "text": "Finish every plate."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep49_all_you_can_eat_voice/n2.mp3",
+   "dur": 2.861,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "NO WASTE"
+    },
+    {
+     "t": 1.018,
+     "text": "Leftovers cost extra."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep49_all_you_can_eat_voice/n3.mp3",
+   "dur": 1.885,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "EAT IT ALL"
+    },
+    {
+     "t": 0.987,
+     "text": "That's the deal."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep49_all_you_can_eat_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}

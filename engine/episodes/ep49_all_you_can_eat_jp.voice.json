@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep49_all_you_can_eat_jp_voice/shout.mp3",
+   "dur": 1.748,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "全部いっぺんにですか…？"
+    }
+   ]
+  }
+ }
+}
