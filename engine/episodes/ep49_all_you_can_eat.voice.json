@@ -4,15 +4,11 @@
  "lines": {
   "s1": {
    "file": "ep49_all_you_can_eat_voice/s1.mp3",
-   "dur": 2.519,
+   "dur": 1.573,
    "chunks": [
     {
      "t": 0.0,
-     "text": "You order everything at once"
-    },
-    {
-     "t": 1.408,
-     "text": "at the all-you-can-eat."
+     "text": "You order it all at once."
     }
    ]
   },
@@ -32,15 +28,15 @@
   },
   "s3": {
    "file": "ep49_all_you_can_eat_voice/s3.mp3",
-   "dur": 2.033,
+   "dur": 1.818,
    "chunks": [
     {
      "t": 0.0,
      "text": "Order a little."
     },
     {
-     "t": 0.976,
-     "text": "Finish every plate."
+     "t": 0.999,
+     "text": "Finish it all."
     }
    ]
   },
@@ -60,21 +56,17 @@
   },
   "s5": {
    "file": "ep49_all_you_can_eat_voice/s5.mp3",
-   "dur": 1.829,
+   "dur": 1.534,
    "chunks": [
     {
      "t": 0.0,
-     "text": "The next plate comes"
-    },
-    {
-     "t": 1.043,
-     "text": "when you're ready."
+     "text": "The next plate comes soon."
     }
    ]
   },
   "s6": {
    "file": "ep49_all_you_can_eat_voice/s6.mp3",
-   "dur": 1.091,
+   "dur": 1.092,
    "chunks": [
     {
      "t": 0.0,
@@ -98,7 +90,7 @@
   },
   "s8": {
    "file": "ep49_all_you_can_eat_voice/s8.mp3",
-   "dur": 1.817,
+   "dur": 1.821,
    "chunks": [
     {
      "t": 0.0,
