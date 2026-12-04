@@ -4,11 +4,11 @@
  "lines": {
   "s1": {
    "file": "ep52_sleeper_train_shower_voice/s1.mp3",
-   "dur": 2.909,
+   "dur": 1.853,
    "chunks": [
     {
      "t": 0.0,
-     "text": "You try the shower. No card."
+     "text": "You try the shower with no card."
     }
    ]
   },
@@ -28,7 +28,7 @@
   },
   "s3": {
    "file": "ep52_sleeper_train_shower_voice/s3.mp3",
-   "dur": 1.619,
+   "dur": 1.621,
    "chunks": [
     {
      "t": 0.0,
@@ -66,7 +66,7 @@
   },
   "s6": {
    "file": "ep52_sleeper_train_shower_voice/s6.mp3",
-   "dur": 1.014,
+   "dur": 1.017,
    "chunks": [
     {
      "t": 0.0,
