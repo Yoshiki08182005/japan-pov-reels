@@ -396,13 +396,15 @@
 - **最初の発話**：「POV: your first temple in Japan, and you clapped like it was a shrine.」
 - **構成**：間違い（お寺で手を叩く）→ WRONG WAY → THE RIGHT WAY（神社ではお辞儀して柏手を打つ。お寺では叩かない — 線香の煙を浴び、手を合わせて静かに祈る）→ 締め。#1/#3 と同じ Tier A テンプレート。
 - **備考**：2026-12-01 20:24 JSTスキャンの新規POV（2026-11-30 18:01 JST投稿、12,683いいね、0.13x、コメント44）。Tier B 基準未満で watch だが、キューに未使用・制作可トピックが残っておらず（pour_beer／onsen は制作不可のリタイア済み）、transit／safety にも未使用トピックがなく、#44 は制作対象外のため、本日夜枠（21:30 JST）の次回制作に指定（新規トピック temple_clap）。watch段階のコピーは #37／#38／#41／#42／#45 と同じ前例。ep24（神社のお辞儀・柏手）・ep39（手水舎の柄杓）とは別ルールで重複ではない。2026-12-02 10:30 JSTスキャンで 23,771いいね（0.23x、コメント76）に伸び Tier B に昇格。自アカの ep45 はそのニアコピーで2026-12-01 ~21:30 JSTに投稿済み。**2026-12-03 05:24 JSTスキャンで 25,372いいね（0.24x、コメント83）に伸長中 — Tier B のまま。**
+- **2026-12-04 10:30 JSTスキャンで 25,784 → 26,096いいね（0.24x、コメント86）に伸長。**
 - 根拠：キャプション1行目＋2026-12-01夜の posts スキャン（冒頭の細部はキャプション構造からの推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/DgY268_OLXH/
 
-### #47 [Tier B] @thejapanlogic — 食べ歩き・団子を歩きながら食べるな（0.37x）
+### #47 [Tier B] @thejapanlogic — 食べ歩き・団子を歩きながら食べるな（0.42x）
 - **冒頭3秒**：タイトルピル「POV: your first food street in Japan」の下で、POVが団子を歩きながら食べる間違いが即座に始まる。賑やかな食べ歩き通りで、周囲が凝視する。
 - **最初の発話**：「POV: your first food street in Japan, and you are eating your dango as you walk.」
 - **構成**：間違い（歩きながら団子を食べる）→ WRONG WAY → THE RIGHT WAY（買った屋台のそばで食べてから歩く）→ 締め。#1/#3 と同じ Tier A テンプレート。
 - **備考**：2026-12-02 05:24 JSTスキャンの新規POV（2026-12-01 12:02 JST投稿、543いいね、0.006x、コメント4）。Tier B 基準未満で watch だが、キューに未使用・制作可トピックが残っておらず（pour_beer／onsen は制作不可のリタイア済み）、今朝は食枠のため、本日朝枠（07:00 JST）の次回制作に指定（新規トピック food_street_dango）。watch段階のコピーは #37／#38／#41／#42／#45／#46 と同じ前例。#46 temple_clap は 12,683 → 21,759 いいね（0.22x）に伸び Tier B に昇格（遅れてくるブレイク20例目）。#44 onsen-tattoo は 36,343 → 58,270 いいね（0.60x）に伸長したが浴場シーンのため制作対象外のまま。2026-12-02 10:30 JSTスキャンで 543 → 7,904いいね（0.076x、コメント44）に約5時間で14.5倍に急伸 — 遅れてくるブレイク21例目が進行中。Tier B（0.15x）未満のため watch 継続。自アカの ep46 はそのニアコピーで今朝制作・検証PASS済みだが、10:40 JST時点でライブ投稿に未確認（投稿は承認待ちの見込み）。**2026-12-03 05:24 JSTスキャンで 40,149いいね（0.37x、コメント131）に伸び Tier B に昇格 — 遅れてくるブレイク21例目が確定。自アカの ep46 は2026-12-02 ~18:48 JSTに投稿済み。**
+- **2026-12-04 10:30 JSTスキャンで 40,149 → 46,373いいね（0.42x、コメント159）に伸長し Tier B を維持。**
 - 根拠：キャプション1行目＋2026-12-02朝の posts スキャン（冒頭の細部はキャプション構造からの推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/DgaypBVyKKo/
 
 ### #48 [Tier B] @dothisinjapan — 旅館・浴衣を右前に着るな（4.90x）
@@ -410,13 +412,15 @@
 - **最初の発話**：「POV: your first ryokan in Japan, and you put on the yukata, tie the belt, and walk into dinner feeling great.」
 - **構成**：間違い（浴衣を右前に着る、皆が凍る）→ WRONG WAY → THE RIGHT WAY（右側を先に体に当て、左側を上にする。前から見ると小さな「y」の形。男女同じ。右前は葬式だけ）→ 締め。#1/#3 と同じ Tier A テンプレート。
 - **備考**：2026-12-02 10:30 JSTスキャンの新規アウトライヤー（2026-11-25 17:10 JST投稿、3,483いいね、4.90x、コメント5）。自アカの直近10投稿の中央値（約289いいね）の約12倍で同アカウント最強。Tier A基準（5x）に0.1xだけ届かずフォロワー基数も小さいため #43 と同様に Tier B とする。@dothisinjapan は thejapanlogic のフォーマットを模倣するアカウントだが、浴衣POVは thejapanlogic には無く同アカウントのオリジナル。屋内の着衣シーンで制作可（新規トピック ryokan_yukata）。旅館枠の次回候補。#45（畳スリッパ）とは別ルールで重複ではない。
+- **2026-12-04 10:30 JSTスキャンで 3,483 → 3,588いいね（4.87x）に伸長。**
 - 根拠：キャプション1行目＋2026-12-02の posts スキャン（冒頭の細部はキャプション構造からの推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/DgL5J_lO4re/
 
-### #49 [Tier B] @thejapanlogic — 食べ放題で一度に全部注文するな（0.18x）
+### #49 [Tier B] @thejapanlogic — 食べ放題で一度に全部注文するな（0.28x）
 - **冒頭3秒**：タイトルピル「POV: your first all-you-can-eat in Japan」の下で、POVが食べ放題で一度に全部注文する間違いが即座に始まる。山積みの皿と凍りつくテーブル。
 - **最初の発話**：「POV: your first all-you-can-eat in Japan, and you ordered everything at once.」
 - **構成**：間違い（一度に全部注文→食べきれない）→ WRONG WAY → THE RIGHT WAY（少しずつ注文し、全部食べきる。取った食べ物を残すのはもったいないと見なされ、残すと追加料金がかかる店もある）→ 締め。#1/#3 と同じ Tier A テンプレート。
 - **備考**：2026-12-03 10:30 JSTスキャンの新規POV（2026-12-03朝に確認、965いいね、0.009x、コメント5、51.2秒）。Tier B 基準未満で watch だが、キューに未使用・制作可トピックが残っておらず（pour_beer／onsen は制作不可のリタイア済み）、本日昼枠（12:30 JST）の次回制作に指定（新規トピック all_you_can_eat）。watch段階のコピーは #37／#38／#41／#42／#45／#46／#47／#48 と同じ前例。レストラン内の着席シーンで制作可。食は48h中央値1,481で最強カテゴリ。**2026-12-03 20:24 JSTスキャンで 965 → 19,482いいね（0.18x、コメント73）に約10時間で20倍に急伸し Tier B に昇格 — 遅れてくるブレイク22例目が確定。自アカの ep49 はそのニアコピーで本日 ~12:05 JSTに投稿済み。**
+- **2026-12-04 10:30 JSTスキャンで 19,482 → 31,353いいね（0.28x、コメント92）に伸長し Tier B を維持。**
 - 根拠：キャプション全文＋2026-12-03の posts スキャン（投稿日時はAPIから取得不可。05:24 JSTスキャン時点では未確認で、ショートコード順から今朝の投稿と推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/Dgd5zhRyzqd/
 
 ### #50 [watch] @dothisinjapan — 寝台列車のシャワー室をカードなしで使うな（0.04x）
@@ -424,6 +428,7 @@
 - **最初の発話**：「POV: your first night on a sleeper train in Japan, and you try the shower room without a card.」
 - **構成**：間違い（カードなしでシャワー室を使う）→ WRONG WAY → THE RIGHT WAY（シャワー室はカードが必要）→ 締め。#1/#3 と同じ Tier A テンプレート。
 - **備考**：2026-12-03 10:30 JSTスキャンの新規POV（2026-12-02 15:21 JST投稿、30いいね、0.04x）。transit は48h中央値590で最弱カテゴリのため指定なし。様子見。**2026-12-03 20:24 JSTスキャンで 54いいね（0.07x、コメント0）に伸長したが Tier B 基準未満で watch 継続。**
+- **2026-12-04 10:30 JSTスキャンで 54 → 90いいね（0.12x）に伸長したが Tier B 基準未満で watch 継続。**
 - 根拠：キャプション1行目＋2026-12-03の posts スキャン（冒頭の細部はキャプション構造からの推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/DgduLO7CErt/
 
 ### #51 [watch] @thejapanlogic — 祇園で舞妓さんを追いかけて写真を撮るな（0.005x）
@@ -431,7 +436,22 @@
 - **最初の発話**：「POV: your first geisha in Kyoto, and you chase a maiko down an alley for a photo.」
 - **構成**：間違い（舞妓さんを追いかけて写真を撮る）→ WRONG WAY → THE RIGHT WAY（止めない・追いかけない・写真を撮らない。大通りにいて通らせる）→ 締め。#1/#3 と同じ Tier A テンプレート。
 - **備考**：2026-12-04 05:25 JSTスキャンの新規POV（2026-12-03 12:03 JST投稿、502いいね、0.005x、コメント7、49.25秒）。Tier B 基準未満で watch だが、キューに未使用・制作可トピックが残っておらず（pour_beer／onsen は制作不可のリタイア済み）、今朝は朝枠のため、本日朝枠（07:00 JST）の次回制作に指定（新規トピック gion_maiko）。watch段階のコピーは #37／#38／#41／#42／#45／#46／#47／#49 と同じ前例。祇園の路地シーンで制作可。
+- **2026-12-04 10:30 JSTスキャンで 502 → 8,813いいね（0.08x、コメント29）に約22時間で17.6倍に急伸 — 遅れてくるブレイク23例目の候補として進行中（Tier Bの0.15x未達のため watch 継続）。自アカの ep51 はそのニアコピーで今朝制作・検証PASS済み、投稿は承認待ち。**
 - 根拠：キャプション全文＋2026-12-04朝の posts スキャン（冒頭の細部はキャプション構造からの推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/Dgf8M0WB5uK/
+
+### #52 [watch] @thejapanlogic — 旅館・浴衣を右前に着るな（0.011x）
+- **冒頭3秒**：タイトルピル「POV: your first ryokan in Japan」の下で、POVが浴衣を右前に着る間違いが即座に始まる。
+- **最初の発話**：「POV: your first ryokan in Japan, and you wrapped your yukata right over left.」
+- **構成**：間違い（浴衣を右前に着る）→ WRONG WAY → THE RIGHT WAY（男女とも左を上にする。右前は死者の装束）→ 締め。#1/#3 と同じ Tier A テンプレート。
+- **備考**：2026-12-04 10:30 JSTスキャンの新規POV（2026-12-03 17:03 JST投稿、1,195いいね、0.011x、コメント6、51.53秒）。自アカの ep47 ryokan_yukata（2026-12-02投稿）および #48（@dothisinjapan の浴衣POV）と同じ題材・ルールのため新規制作なし。watch のみ。
+- 根拠：キャプション1行目＋2026-12-04の posts スキャン（冒頭の細部はキャプション構造からの推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/Dggem6JhjWU/
+
+### #53 [watch] @dothisinjapan — 京都レンタル自転車で走りながら地図を見るな（0.05x）
+- **冒頭3秒**：タイトルピル「POV: renting a bike in Kyoto」の下で、POVが自転車を走らせながら地図を見る間違いが即座に始まる。
+- **最初の発話**：「POV: renting a bike in Kyoto, and you check the map while you ride.」
+- **構成**：間違い（走りながら地図を見る）→ WRONG WAY → THE RIGHT WAY → 締め。#1/#3 と同じ Tier A テンプレート。
+- **備考**：2026-12-04 10:30 JSTスキャンの新規POV（2026-12-03 15:57 JST投稿、39いいね、0.05x）。transit は48h中央値590で最弱カテゴリのため指定なし。様子見。
+- 根拠：キャプション1行目＋2026-12-04の posts スキャン（キャプションはスキャンで途切れており細部は推定。media-understanding 未実施）。URL: https://www.instagram.com/reel/DggXKHVKaeL/
 
 ## 使い方（制作への接続）
 - **各エピソードの冒頭3秒は、このライブラリのエントリ（原則 Tier A/A'）のフック構造を題材に合わせて適応する**。ゼロから発明しない。使ったエントリはエピソードのメタデータ（spec の pdca / next.json）に `hook_source` として記録する（FORMAT.md「Hook」ルール、daily.md 企画・台本セクション参照）。
