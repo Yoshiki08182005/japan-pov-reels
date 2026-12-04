@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep52_sleeper_train_shower_voice/s1.mp3",
+   "dur": 2.909,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You try the shower. No card."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep52_sleeper_train_shower_voice/s2.mp3",
+   "dur": 1.84,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "No card."
+    },
+    {
+     "t": 0.776,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep52_sleeper_train_shower_voice/s3.mp3",
+   "dur": 1.858,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Get the card first."
+    },
+    {
+     "t": 1.196,
+     "text": "Then wash."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep52_sleeper_train_shower_voice/s4.mp3",
+   "dur": 2.399,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Ask the conductor."
+    },
+    {
+     "t": 1.144,
+     "text": "He hands you a card."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep52_sleeper_train_shower_voice/s5.mp3",
+   "dur": 1.541,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The conductor smiles and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep52_sleeper_train_shower_voice/s6.mp3",
+   "dur": 1.014,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He leans in—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep52_sleeper_train_shower_voice/s7.mp3",
+   "dur": 2.629,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands folded,"
+    },
+    {
+     "t": 1.369,
+     "text": "while the corridor sways."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep52_sleeper_train_shower_voice/s8.mp3",
+   "dur": 1.984,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Tap the card."
+    },
+    {
+     "t": 0.872,
+     "text": "The door clicks open."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep52_sleeper_train_shower_voice/s9.mp3",
+   "dur": 2.416,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Six minutes of hot water."
+    },
+    {
+     "t": 1.508,
+     "text": "Then the next knock."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep52_sleeper_train_shower_voice/n1.mp3",
+   "dur": 2.186,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "NEED A CARD"
+    },
+    {
+     "t": 0.946,
+     "text": "Get the card first."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep52_sleeper_train_shower_voice/n2.mp3",
+   "dur": 3.171,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ASK THE CONDUCTOR"
+    },
+    {
+     "t": 1.789,
+     "text": "Get it from the conductor."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep52_sleeper_train_shower_voice/n3.mp3",
+   "dur": 2.791,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "SIX MINUTES"
+    },
+    {
+     "t": 1.271,
+     "text": "Hot water for six minutes."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep52_sleeper_train_shower_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
