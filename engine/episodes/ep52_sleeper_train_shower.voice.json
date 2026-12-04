@@ -14,7 +14,7 @@
   },
   "s2": {
    "file": "ep52_sleeper_train_shower_voice/s2.mp3",
-   "dur": 1.84,
+   "dur": 1.844,
    "chunks": [
     {
      "t": 0.0,
@@ -28,14 +28,14 @@
   },
   "s3": {
    "file": "ep52_sleeper_train_shower_voice/s3.mp3",
-   "dur": 1.858,
+   "dur": 1.619,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Get the card first."
+     "text": "Card first."
     },
     {
-     "t": 1.196,
+     "t": 0.93,
      "text": "Then wash."
     }
    ]
