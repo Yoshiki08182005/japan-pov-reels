@@ -1,1 +1,23 @@
-{"ep": "ep52_sleeper_train_shower", "topic": "sleeper_train_shower", "caption": "Card first or just walk in — what do you do at the sleeper train shower? 👇\n\nPOV: your first night on a sleeper train in Japan. You try the shower room without a card — and the whole corridor freezes. 🚿\n\nThe logic: the shower room on a sleeper train needs a card. Get one from the conductor first, then wash. Six minutes of hot water — then the next passenger knocks.\n\n#japantravel #japantrip #firsttimeinjapan #sleepertrain #japantips", "cover": [1.0, "POV:|your first|sleeper train", "in Japan", ""], "category": "transit", "hook": "You try the shower with no card.", "hook_source": "hook_library #50 watch", "rule": "The shower room on a sleeper train needs a card — you cannot just walk in.", "length_s": 38.98, "gags": ["freeze snap inside a moving clip (conductor and passengers freeze wide-eyed staring at the hand on the shower door handle, night lights streaking past the window)", "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)", "silence-to-shout (male conductor, male voice: シャワーはカードがいるんだよ！ / The shower needs a card!)", "the wait (POV hands folded while the conductor walks away down the swaying corridor)", "punchline: six minutes of hot water. Then the next knock."]}
+{
+ "ep": "ep51_gion_maiko",
+ "topic": "gion_maiko",
+ "caption": "Chase her for the photo or let her pass — what do you do when a maiko walks past in Gion? 👇\n\nPOV: your first geisha in Kyoto. You chase a maiko down an alley for a photo — and the whole street freezes. 📸\n\nThe logic: in Gion, the maiko you see are on their way to work. Don't stop them, follow them, or take their photo. Stay on the main street and let them pass.\n\n#japantravel #japantrip #firsttimeinjapan #gion #japantips",
+ "cover": [
+  1.0,
+  "POV:|your first|geisha in Kyoto",
+  "in Japan",
+  ""
+ ],
+ "category": "etiquette",
+ "hook": "You chase a maiko for a photo.",
+ "hook_source": "hook_library #51 watch",
+ "rule": "Don't stop, follow or photograph the maiko in Gion — they're on their way to work. Stay on the main street and let them pass.",
+ "length_s": 38.14,
+ "gags": [
+  "freeze snap inside a moving clip (maiko, okami-san and passers-by freeze wide-eyed staring at the raised phone, red paper lanterns flickering and swaying)",
+  "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+  "silence-to-shout (female okami-san, female voice: 写真はダメですよ！ / No photos here!)",
+  "the wait (POV hands folded while the maiko walks on down the lantern-lit alley)",
+  "punchline: she's on her way to work. Let her pass."
+ ]
+}
