@@ -28,15 +28,11 @@
   },
   "s3": {
    "file": "ep53_toilet_flush_voice/s3.mp3",
-   "dur": 2.108,
+   "dur": 1.276,
    "chunks": [
     {
      "t": 0.0,
      "text": "Flush is nagasu."
-    },
-    {
-     "t": 1.242,
-     "text": "Big or small."
     }
    ]
   },
@@ -66,7 +62,7 @@
   },
   "s6": {
    "file": "ep53_toilet_flush_voice/s6.mp3",
-   "dur": 1.092,
+   "dur": 1.091,
    "chunks": [
     {
      "t": 0.0,
