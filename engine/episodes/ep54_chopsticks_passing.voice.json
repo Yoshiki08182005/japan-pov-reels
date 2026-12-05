@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep54_chopsticks_passing_voice/s1.mp3",
+   "dur": 2.199,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You pass the shrimp chopstick to chopstick."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep54_chopsticks_passing_voice/s2.mp3",
+   "dur": 1.765,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That pass?"
+    },
+    {
+     "t": 0.895,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep54_chopsticks_passing_voice/s3.mp3",
+   "dur": 1.474,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "It's the funeral pass."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep54_chopsticks_passing_voice/s4.mp3",
+   "dur": 2.092,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Set it on her plate."
+    },
+    {
+     "t": 1.288,
+     "text": "Let her pick it up."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep54_chopsticks_passing_voice/s5.mp3",
+   "dur": 1.376,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Grandma smiles and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep54_chopsticks_passing_voice/s6.mp3",
+   "dur": 1.092,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She leans in—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep54_chopsticks_passing_voice/s7.mp3",
+   "dur": 2.402,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands folded,"
+    },
+    {
+     "t": 1.358,
+     "text": "while the steam rises."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep54_chopsticks_passing_voice/s8.mp3",
+   "dur": 2.221,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The shrimp lands on her plate."
+    },
+    {
+     "t": 1.532,
+     "text": "She beams."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep54_chopsticks_passing_voice/s9.mp3",
+   "dur": 2.181,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Bones are for funerals."
+    },
+    {
+     "t": 1.381,
+     "text": "Not for dinner."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep54_chopsticks_passing_voice/n1.mp3",
+   "dur": 3.245,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "NO PASSING"
+    },
+    {
+     "t": 0.993,
+     "text": "Chopstick to chopstick is for funerals."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep54_chopsticks_passing_voice/n2.mp3",
+   "dur": 3.146,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "SET IT DOWN"
+    },
+    {
+     "t": 1.386,
+     "text": "Put food on their plate instead."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep54_chopsticks_passing_voice/n3.mp3",
+   "dur": 3.472,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ONE EXCEPTION"
+    },
+    {
+     "t": 1.378,
+     "text": "At funerals, chopsticks pass bones."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep54_chopsticks_passing_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
