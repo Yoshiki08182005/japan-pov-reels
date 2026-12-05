@@ -477,6 +477,15 @@
    "narration": "You try the shower room on the sleeper train without a card — and the whole corridor freezes. In Japan, the shower room needs a card. Get one first, then wash.",
    "title": "POV: your first night on a sleeper train in Japan",
    "used": "ep52_sleeper_train_shower"
+  },
+  {
+   "slug": "toilet_flush",
+   "category": "etiquette",
+   "scene": "Japanese toilet with bidet control panel",
+   "rule": "Don't hit the big red button — use 大 for a big flush and 小 for a small one.",
+   "narration": "You hit the big red button to flush. In Japan, flush is 流す — 大 for big, 小 for small.",
+   "title": "POV: your first toilet in Japan",
+   "used": null
   }
  ]
 }
