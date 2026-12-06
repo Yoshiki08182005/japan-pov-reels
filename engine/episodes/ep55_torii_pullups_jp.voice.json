@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep55_torii_pullups_jp_voice/shout.mp3",
+   "dur": 1.994,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "鳥居にぶら下がっちゃダメよ！"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep55_torii_pullups_voice/s1.mp3",
+   "dur": 2.262,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You do pull-ups on the torii for the video."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep55_torii_pullups_voice/s2.mp3",
+   "dur": 1.818,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That workout?"
+    },
+    {
+     "t": 0.918,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep55_torii_pullups_voice/s3.mp3",
+   "dur": 1.261,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "It's sacred ground."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep55_torii_pullups_voice/s4.mp3",
+   "dur": 2.468,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Step back, bow a little."
+    },
+    {
+     "t": 1.659,
+     "text": "Then walk through."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep55_torii_pullups_voice/s5.mp3",
+   "dur": 1.424,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The miko smiles and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep55_torii_pullups_voice/s6.mp3",
+   "dur": 1.091,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She leans in—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep55_torii_pullups_voice/s7.mp3",
+   "dur": 2.533,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands folded,"
+    },
+    {
+     "t": 1.427,
+     "text": "while the lanterns sway."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep55_torii_pullups_voice/s8.mp3",
+   "dur": 1.842,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You bow and walk through."
+    },
+    {
+     "t": 1.196,
+     "text": "She nods."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep55_torii_pullups_voice/s9.mp3",
+   "dur": 2.177,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The only thing you pull here"
+    },
+    {
+     "t": 1.412,
+     "text": "is the bell rope."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep55_torii_pullups_voice/n1.mp3",
+   "dur": 2.586,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "NO HANGING"
+    },
+    {
+     "t": 0.909,
+     "text": "A torii is not gym equipment."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep55_torii_pullups_voice/n2.mp3",
+   "dur": 2.842,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "BOW FIRST"
+    },
+    {
+     "t": 0.97,
+     "text": "Pause, bow, then walk through."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep55_torii_pullups_voice/n3.mp3",
+   "dur": 3.393,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ONE EXCEPTION"
+    },
+    {
+     "t": 1.308,
+     "text": "Pull the bell rope at the offering box."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep55_torii_pullups_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
