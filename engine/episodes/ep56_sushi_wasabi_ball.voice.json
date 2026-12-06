@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep56_sushi_wasabi_ball_voice/s1.mp3",
+   "dur": 1.939,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You eat the green mound like ice cream."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep56_sushi_wasabi_ball_voice/s2.mp3",
+   "dur": 1.941,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That green ball?"
+    },
+    {
+     "t": 1.126,
+     "text": "That's wasabi."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep56_sushi_wasabi_ball_voice/s3.mp3",
+   "dur": 1.951,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The chef already put some inside."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep56_sushi_wasabi_ball_voice/s4.mp3",
+   "dur": 2.216,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "A dab on the fish."
+    },
+    {
+     "t": 1.201,
+     "text": "That's all you need."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep56_sushi_wasabi_ball_voice/s5.mp3",
+   "dur": 1.301,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The chef nods and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep56_sushi_wasabi_ball_voice/s6.mp3",
+   "dur": 1.014,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He leans in—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep56_sushi_wasabi_ball_voice/s7.mp3",
+   "dur": 2.354,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands folded,"
+    },
+    {
+     "t": 1.369,
+     "text": "while the chef works."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep56_sushi_wasabi_ball_voice/s8.mp3",
+   "dur": 2.245,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "One bite, fish side down."
+    },
+    {
+     "t": 1.6,
+     "text": "He nods."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep56_sushi_wasabi_ball_voice/s9.mp3",
+   "dur": 2.203,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Wasabi is a spice,"
+    },
+    {
+     "t": 1.416,
+     "text": "not dessert."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep56_sushi_wasabi_ball_voice/n1.mp3",
+   "dur": 2.907,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "NOT ICE CREAM"
+    },
+    {
+     "t": 0.843,
+     "text": "A green mound is wasabi, not matcha."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep56_sushi_wasabi_ball_voice/n2.mp3",
+   "dur": 2.847,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "DAB, DON'T SCOOP"
+    },
+    {
+     "t": 1.313,
+     "text": "On the fish, just a touch."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep56_sushi_wasabi_ball_voice/n3.mp3",
+   "dur": 4.226,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ONE EXCEPTION"
+    },
+    {
+     "t": 1.456,
+     "text": "Too hot? Ask for sabi-nuki."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep56_sushi_wasabi_ball_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
