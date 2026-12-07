@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep58_kuchisake_onna_voice/s1.mp3",
+   "dur": 3.254,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She asks if she's pretty. You say yes."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep58_kuchisake_onna_voice/s2.mp3",
+   "dur": 2.166,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The mask comes off."
+    },
+    {
+     "t": 1.151,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep58_kuchisake_onna_voice/s3.mp3",
+   "dur": 1.626,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Yes or no both end badly."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep58_kuchisake_onna_voice/s4.mp3",
+   "dur": 2.406,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Call her average."
+    },
+    {
+     "t": 0.895,
+     "text": "Just one word: so-so."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep58_kuchisake_onna_voice/s5.mp3",
+   "dur": 1.275,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You say it, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep58_kuchisake_onna_voice/s6.mp3",
+   "dur": 1.092,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She leans in—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep58_kuchisake_onna_voice/s7.mp3",
+   "dur": 2.418,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands still,"
+    },
+    {
+     "t": 1.323,
+     "text": "while the lanterns sway."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep58_kuchisake_onna_voice/s8.mp3",
+   "dur": 1.619,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She's still thinking."
+    },
+    {
+     "t": 1.092,
+     "text": "You run."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep58_kuchisake_onna_voice/s9.mp3",
+   "dur": 1.618,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Call her average."
+    },
+    {
+     "t": 1.011,
+     "text": "Then run."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep58_kuchisake_onna_voice/n1.mp3",
+   "dur": 2.108,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE QUESTION"
+    },
+    {
+     "t": 0.676,
+     "text": "Yes or no both end badly."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep58_kuchisake_onna_voice/n2.mp3",
+   "dur": 2.562,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE ANSWER"
+    },
+    {
+     "t": 1.143,
+     "text": "So-so buys you time."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep58_kuchisake_onna_voice/n3.mp3",
+   "dur": 2.091,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE ESCAPE"
+    },
+    {
+     "t": 0.906,
+     "text": "Run while she thinks."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep58_kuchisake_onna_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
