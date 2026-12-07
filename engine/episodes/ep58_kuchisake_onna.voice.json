@@ -4,17 +4,17 @@
  "lines": {
   "s1": {
    "file": "ep58_kuchisake_onna_voice/s1.mp3",
-   "dur": 3.254,
+   "dur": 1.502,
    "chunks": [
     {
      "t": 0.0,
-     "text": "She asks if she's pretty. You say yes."
+     "text": "She asks if she's pretty."
     }
    ]
   },
   "s2": {
    "file": "ep58_kuchisake_onna_voice/s2.mp3",
-   "dur": 2.166,
+   "dur": 2.167,
    "chunks": [
     {
      "t": 0.0,
@@ -28,11 +28,11 @@
   },
   "s3": {
    "file": "ep58_kuchisake_onna_voice/s3.mp3",
-   "dur": 1.626,
+   "dur": 1.572,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Yes or no both end badly."
+     "text": "Both answers end badly."
     }
    ]
   },
@@ -100,7 +100,7 @@
   },
   "s9": {
    "file": "ep58_kuchisake_onna_voice/s9.mp3",
-   "dur": 1.618,
+   "dur": 1.617,
    "chunks": [
     {
      "t": 0.0,
