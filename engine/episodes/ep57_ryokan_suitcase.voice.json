@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep57_ryokan_suitcase_voice/s1.mp3",
+   "dur": 2.317,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You roll your suitcase across the tatami."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep57_ryokan_suitcase_voice/s2.mp3",
+   "dur": 2.244,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Right under the scroll."
+    },
+    {
+     "t": 1.23,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep57_ryokan_suitcase_voice/s3.mp3",
+   "dur": 1.515,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Wheels dent the tatami."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep57_ryokan_suitcase_voice/s4.mp3",
+   "dur": 2.502,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Lift it with both hands."
+    },
+    {
+     "t": 1.462,
+     "text": "Set it in the corner."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep57_ryokan_suitcase_voice/s5.mp3",
+   "dur": 1.573,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The attendant nods and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep57_ryokan_suitcase_voice/s6.mp3",
+   "dur": 1.091,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She leans in—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep57_ryokan_suitcase_voice/s7.mp3",
+   "dur": 2.441,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands folded,"
+    },
+    {
+     "t": 1.346,
+     "text": "while the tea steams on."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep57_ryokan_suitcase_voice/s8.mp3",
+   "dur": 2.036,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Suitcase parked."
+    },
+    {
+     "t": 1.069,
+     "text": "Scroll untouched."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep57_ryokan_suitcase_voice/s9.mp3",
+   "dur": 2.287,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Wheels dent tatami."
+    },
+    {
+     "t": 1.312,
+     "text": "Carry it instead."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep57_ryokan_suitcase_voice/n1.mp3",
+   "dur": 1.963,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE TATAMI"
+    },
+    {
+     "t": 0.773,
+     "text": "Wheels leave dents."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep57_ryokan_suitcase_voice/n2.mp3",
+   "dur": 2.162,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE SCROLL"
+    },
+    {
+     "t": 0.883,
+     "text": "Keep its space clear."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep57_ryokan_suitcase_voice/n3.mp3",
+   "dur": 1.898,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "CARRY IT"
+    },
+    {
+     "t": 0.752,
+     "text": "Lift, don't roll."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep57_ryokan_suitcase_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
