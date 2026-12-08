@@ -28,7 +28,7 @@
   },
   "s3": {
    "file": "ep59_sumo_dohyo_voice/s3.mp3",
-   "dur": 1.183,
+   "dur": 1.182,
    "chunks": [
     {
      "t": 0.0,
@@ -52,7 +52,7 @@
   },
   "s5": {
    "file": "ep59_sumo_dohyo_voice/s5.mp3",
-   "dur": 1.418,
+   "dur": 1.413,
    "chunks": [
     {
      "t": 0.0,
@@ -62,11 +62,11 @@
   },
   "s6": {
    "file": "ep59_sumo_dohyo_voice/s6.mp3",
-   "dur": 1.335,
+   "dur": 0.852,
    "chunks": [
     {
      "t": 0.0,
-     "text": "The gyoji shouts—"
+     "text": "He shouts—"
     }
    ]
   },
