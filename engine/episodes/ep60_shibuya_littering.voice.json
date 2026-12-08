@@ -1,0 +1,168 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep60_shibuya_littering_voice/s1.mp3",
+   "dur": 2.213,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "No bin in sight, so you drop the can."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep60_shibuya_littering_voice/s2.mp3",
+   "dur": 2.354,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Littering in Shibuya."
+    },
+    {
+     "t": 1.371,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep60_shibuya_littering_voice/s3.mp3",
+   "dur": 1.104,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Never drop it."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep60_shibuya_littering_voice/s4.mp3",
+   "dur": 2.151,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Carry it to a bin."
+    },
+    {
+     "t": 1.08,
+     "text": "The bin is right there."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep60_shibuya_littering_voice/s5.mp3",
+   "dur": 1.63,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You reach for the bin, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep60_shibuya_littering_voice/s6.mp3",
+   "dur": 0.941,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep60_shibuya_littering_voice/s7.mp3",
+   "dur": 2.454,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, can in hand,"
+    },
+    {
+     "t": 1.335,
+     "text": "while the crowd walks on."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep60_shibuya_littering_voice/s8.mp3",
+   "dur": 2.14,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Into the bin it goes."
+    },
+    {
+     "t": 1.335,
+     "text": "You did it right."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep60_shibuya_littering_voice/s9.mp3",
+   "dur": 2.562,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "No bin? Carry it anyway."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep60_shibuya_littering_voice/n1.mp3",
+   "dur": 2.135,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.666,
+     "text": "Carry it, don't drop it."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep60_shibuya_littering_voice/n2.mp3",
+   "dur": 2.612,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE FINE"
+    },
+    {
+     "t": 0.7,
+     "text": "2,000 yen on the spot."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep60_shibuya_littering_voice/n3.mp3",
+   "dur": 2.289,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE BIN"
+    },
+    {
+     "t": 0.54,
+     "text": "Beside every vending machine."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep60_shibuya_littering_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
