@@ -1,23 +1,23 @@
 {
- "ep": "ep59_sumo_dohyo",
- "topic": "sumo_dohyo",
- "caption": "Step onto the ring or watch from your seat — what did you do at sumo practice? 👇\n\nPOV: your first sumo practice in Japan. You step onto the ring in your sneakers for a selfie — and the whole hall freezes. 📸\n\nThe logic: the dohyo is sacred ground, purified with salt before every bout. Never step on it. Watch from your seat instead.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #sumo",
+ "ep": "ep60_shibuya_littering",
+ "topic": "shibuya_littering",
+ "caption": "Drop it or carry it — what did you do with your empty can in Shibuya? 👇\n\nPOV: your first day in Shibuya. You can't find a bin, so you drop your can — and the whole street freezes. 🥤\n\nThe logic: Shibuya fines littering 2,000 yen on the spot. Carry your can to a bin — there's one beside almost every vending machine.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #shibuya",
  "cover": [
   1.0,
-  "POV:|your first|sumo practice",
+  "POV:|your first|day in Shibuya",
   "in Japan",
   ""
  ],
  "category": "etiquette",
- "hook": "Sneakers on the sacred ring.",
- "hook_source": "hook_library #63",
- "rule": "Never step onto the dohyo in sneakers — the ring is sacred; watch from your seat.",
- "length_s": 38.02,
+ "hook": "No bin in sight, so you drop the can.",
+ "hook_source": "hook_library #64",
+ "rule": "No bin in sight? Carry the can — never drop it in Shibuya; littering costs 2,000 yen on the spot.",
+ "length_s": 38.08,
  "gags": [
-  "freeze snap inside a moving clip (the POV sneaker steps onto the clay dohyo for a selfie while banners sway and salt dust drifts, the gyoji and two rikishi freeze mid-stare)",
+  "freeze snap inside a moving clip (the POV hand tilts the can while the woman and three passers-by freeze mid-stare, the crowd keeps crossing)",
   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
-  "silence-to-shout (gyoji, male voice: 土俵に上がるな！ / Don't step on the ring!)",
-  "the wait (POV hands folded in the seat while the wrestlers bow, banners swaying)",
-  "punchline: feet off the ring, eyes on the match."
+  "silence-to-shout (Shibuya woman, female voice: ちょっと！ポイ捨てはダメよ！ / Hey! No littering!)",
+  "the wait (POV hands still with the can while the crowd walks on)",
+  "punchline: no bin? carry it anyway."
  ]
 }
