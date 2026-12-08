@@ -1,0 +1,168 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep61_miso_soup_spoon_voice/s1.mp3",
+   "dur": 2.121,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You ask for a spoon with your miso soup."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep61_miso_soup_spoon_voice/s2.mp3",
+   "dur": 2.564,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Miso soup has no spoon."
+    },
+    {
+     "t": 1.612,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep61_miso_soup_spoon_voice/s3.mp3",
+   "dur": 1.335,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Never ask for one."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep61_miso_soup_spoon_voice/s4.mp3",
+   "dur": 2.563,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Lift the bowl instead."
+    },
+    {
+     "t": 1.207,
+     "text": "Both hands, like this."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep61_miso_soup_spoon_voice/s5.mp3",
+   "dur": 1.542,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You lift the bowl, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep61_miso_soup_spoon_voice/s6.mp3",
+   "dur": 1.004,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She stops you—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep61_miso_soup_spoon_voice/s7.mp3",
+   "dur": 2.559,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, bowl in hand,"
+    },
+    {
+     "t": 1.427,
+     "text": "while the kitchen hums on."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep61_miso_soup_spoon_voice/s8.mp3",
+   "dur": 2.38,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Sip it straight from the bowl."
+    },
+    {
+     "t": 1.566,
+     "text": "You did it right."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep61_miso_soup_spoon_voice/s9.mp3",
+   "dur": 2.938,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "No spoon. The bowl is the spoon."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep61_miso_soup_spoon_voice/n1.mp3",
+   "dur": 2.169,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.704,
+     "text": "Lift the bowl, drink it."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep61_miso_soup_spoon_voice/n2.mp3",
+   "dur": 1.908,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE BOWL"
+    },
+    {
+     "t": 0.968,
+     "text": "It is the cup."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep61_miso_soup_spoon_voice/n3.mp3",
+   "dur": 1.918,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE SPOON"
+    },
+    {
+     "t": 0.727,
+     "text": "Leave it behind."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep61_miso_soup_spoon_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
