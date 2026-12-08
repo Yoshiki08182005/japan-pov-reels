@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep59_sumo_dohyo_voice/s1.mp3",
+   "dur": 1.715,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Sneakers on the sacred ring."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep59_sumo_dohyo_voice/s2.mp3",
+   "dur": 2.107,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The ring is sacred."
+    },
+    {
+     "t": 1.099,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep59_sumo_dohyo_voice/s3.mp3",
+   "dur": 1.183,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Never step on it."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep59_sumo_dohyo_voice/s4.mp3",
+   "dur": 2.477,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Watch from your seat."
+    },
+    {
+     "t": 1.138,
+     "text": "Salt purifies the ring."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep59_sumo_dohyo_voice/s5.mp3",
+   "dur": 1.418,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You sit down, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep59_sumo_dohyo_voice/s6.mp3",
+   "dur": 1.335,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The gyoji shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep59_sumo_dohyo_voice/s7.mp3",
+   "dur": 2.404,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands still,"
+    },
+    {
+     "t": 1.346,
+     "text": "while the wrestlers bow."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep59_sumo_dohyo_voice/s8.mp3",
+   "dur": 2.381,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "From your seat, the match begins."
+    },
+    {
+     "t": 1.798,
+     "text": "You watch."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep59_sumo_dohyo_voice/s9.mp3",
+   "dur": 1.982,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Feet off the ring."
+    },
+    {
+     "t": 1.069,
+     "text": "Eyes on the match."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep59_sumo_dohyo_voice/n1.mp3",
+   "dur": 2.548,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RING"
+    },
+    {
+     "t": 0.636,
+     "text": "Sacred ground, not a stage."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep59_sumo_dohyo_voice/n2.mp3",
+   "dur": 2.05,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.692,
+     "text": "Feet off the dohyo."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep59_sumo_dohyo_voice/n3.mp3",
+   "dur": 2.18,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE VIEW"
+    },
+    {
+     "t": 0.766,
+     "text": "Watch from your seat."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep59_sumo_dohyo_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
