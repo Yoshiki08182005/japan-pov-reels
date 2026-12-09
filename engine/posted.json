@@ -731,6 +731,25 @@
     "the wait (POV hands holding the empty skewer while the vendor grills and the street walks past)",
     "punchline: walk with empty hands."
    ]
+  },
+  {
+   "ep": "ep61_miso_soup_spoon",
+   "topic": "miso_soup_spoon",
+   "category": "food",
+   "url": "https://www.instagram.com/reel/Dgti8nfu_nB/",
+   "post_id": "18130118065905609",
+   "posted_at_jst": "2026-12-09T11:50:00+09:00",
+   "length_s": 38.0,
+   "hook": "You ask for a spoon with your miso soup.",
+   "hook_source": "hook_library #1 (mechanics adapted)",
+   "gags": [
+    "freeze snap inside a moving clip (the POV hand lowers the spoon while the waitress and three diners freeze mid-stare, steam and lanterns keep moving)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (waitress, female voice: スプーンはいらないわよ！ / No spoon needed!)",
+    "the wait (POV hands still with the bowl while the kitchen hums on)",
+    "punchline: no spoon. the bowl is the spoon."
+   ],
+   "note": "noon slot 2026-12-09: posted on retry with a fresh approval card. Morning slot same day was blocked (post-feed cut by exec restart, retries hit RC 3 connector-write lock, approval card expired). Previous post ep60 is etiquette, so the category changes (food). Queue-block rule applied: verified pending ep61 posted instead of producing a new retail/money/arrival episode (all topics in that slot's categories already used)."
   }
  ]
 }
