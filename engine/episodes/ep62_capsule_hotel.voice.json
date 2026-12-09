@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep62_capsule_hotel_voice/s1.mp3",
+   "dur": 2.638,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Your alarm goes off at 2 am"
+    },
+    {
+     "t": 1.491,
+     "text": "in a capsule hotel."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep62_capsule_hotel_voice/s2.mp3",
+   "dur": 3.65,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "One big room. Thin walls."
+    },
+    {
+     "t": 2.628,
+     "text": "That's the mistake."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep62_capsule_hotel_voice/s3.mp3",
+   "dur": 1.25,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Never let it ring."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep62_capsule_hotel_voice/s4.mp3",
+   "dur": 3.125,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Set it to vibrate instead."
+    },
+    {
+     "t": 1.636,
+     "text": "Under your pillow, like this."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep62_capsule_hotel_voice/s5.mp3",
+   "dur": 1.726,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You set it silent, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep62_capsule_hotel_voice/s6.mp3",
+   "dur": 1.004,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She stops you—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep62_capsule_hotel_voice/s7.mp3",
+   "dur": 3.122,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You lie still, phone silent,"
+    },
+    {
+     "t": 1.578,
+     "text": "while the floor settles back to sleep."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep62_capsule_hotel_voice/s8.mp3",
+   "dur": 3.821,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Morning. It buzzes, only for you."
+    },
+    {
+     "t": 3.009,
+     "text": "You did it right."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep62_capsule_hotel_voice/s9.mp3",
+   "dur": 1.802,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Your alarm is everyone's alarm."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep62_capsule_hotel_voice/n1.mp3",
+   "dur": 2.087,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.721,
+     "text": "Silent, not loud."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep62_capsule_hotel_voice/n2.mp3",
+   "dur": 2.054,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE POD"
+    },
+    {
+     "t": 0.565,
+     "text": "One room, thin walls."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep62_capsule_hotel_voice/n3.mp3",
+   "dur": 2.162,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE LOUNGE"
+    },
+    {
+     "t": 0.941,
+     "text": "Talk downstairs."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep62_capsule_hotel_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
