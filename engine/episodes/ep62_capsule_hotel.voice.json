@@ -4,11 +4,11 @@
  "lines": {
   "s1": {
    "file": "ep62_capsule_hotel_voice/s1.mp3",
-   "dur": 1.911,
+   "dur": 1.726,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Your alarm goes off at 2 am."
+     "text": "Your alarm rings at 2 am."
     }
    ]
   },
@@ -28,11 +28,11 @@
   },
   "s3": {
    "file": "ep62_capsule_hotel_voice/s3.mp3",
-   "dur": 1.25,
+   "dur": 1.149,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Never let it ring."
+     "text": "Don't let it ring."
     }
    ]
   },
@@ -52,7 +52,7 @@
   },
   "s5": {
    "file": "ep62_capsule_hotel_voice/s5.mp3",
-   "dur": 1.487,
+   "dur": 1.488,
    "chunks": [
     {
      "t": 0.0,
