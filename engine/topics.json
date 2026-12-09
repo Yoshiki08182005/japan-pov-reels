@@ -1,563 +1,572 @@
 {
- "_note": "UPDATE 2026-12-09 ~10:30 JST (PDCA): next production topic designated: capsule_hotel (stay, hook_library #67 near-copy — @thejapanlogic capsule-hotel alarm POV, posted 2026-12-08 17:01 JST, 1,052 likes at ~17.5h, the fastest designation-stage start of any recent watch copy, beating #58/#59/#62/#63/#65; new family: shared-space noise rule, NOT sacred-space violation — ep55 torii flopped at 227 Views and ep59 sumo is weak at 423 Views in 22.6h, so the sacred-space family is avoided for one slot). Production note: put the 2 am alarm plus the whole pod room waking in the first second, keep the explanation short (ep55 lesson). Queue-block rule still in force: NO new production until ep61 posts (noon slot retries post-feed with a fresh card; RC 3 connector-write lock blocked the morning attempt, stale card connector-attempt-03cd4a49... must NOT be approved). Next candidates after capsule: #65 Zen garden (12,770 likes, 0.10x, approaching Tier B), #54 Nozomi (0.64x Tier B). UPDATE 2026-12-09 ~06:15 JST (morning slot): ep61 miso_soup_spoon verification PASS (render-std 1st dispatch SUCCESS, motion audit PASS, 38.00s, payoff 19.4s/51.1%; opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + female voice ja-JP-NanamiNeural; audio mean -19.4dB). POSTING BLOCKED: 1st post-feed attempt was cut by an exec service restart and published nothing (verified not live); its approval card connector-attempt-03cd4a49... is STALE and still pending — approving it publishes nothing (ep51/ep52 precedent), do NOT approve it. Re-runs of post-feed fail with RC 3 'an equivalent connector write is already running for this request' (3 attempts, ~20 min apart) — the lock has not cleared. Noon slot must re-run post-feed for ep61 (fresh card) once the lock clears; NO new production until ep61 posts (queue-block rule). Next candidate: Zen garden #65 (watch) for the next non-food slot; #54 Nozomi (0.62x Tier B) stays a future candidate. UPDATE 2026-12-09 ~05:30 JST (morning slot): ep61 miso_soup_spoon IN PRODUCTION (food, NEW topic, hook_library #1 mechanics adapted; morning scan 05:24 JST: NEW @thejapanlogic POV Zen garden (2026-12-08 12:02 JST, 501 likes, 0.004x, hook_library #65 watch) — walking across raked gravel for a photo; sacred-space-violation family like torii/sumo, so NOT this slot (morning=food, previous two posts both etiquette). Kuchisake-onna #62 crossed Tier B (13,214 -> 35,690 likes, 0.29x, late breakout #27 confirmed); sumo #63 now 10,950 likes (0.088x, growing); onsen noren #61 23,586 (0.19x, Tier B, bathhouse-excluded); @dothisinjapan NEW Shinkansen seat-giving POV (2026-12-08 12:01 JST, 2 likes, watch) and #54 Nozomi 525 likes (0.62x Tier B maintained). Previous post ep60 is etiquette, so the category changes (food). Queue was empty (all 60 topics used; pour_beer/onsen retired). Zen garden #65 is the next non-food candidate. UPDATE 2026-12-08 ~20:51 JST (night slot): ep60 shibuya_littering POSTED https://www.instagram.com/reel/Dgr8GH4OJca/ (post_id 17923551342465709, caption verified exact match, single post, no duplicate) — post-feed published on approval, no approval wait this time; motion audit PASS, 38.08s, payoff 19.4s/50.9%. Queue is empty again (all 60 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. Next candidate: TBD by 2026-12-09 PDCA (watch: #54 Nozomi 0.62x Tier B, #61 onsen noren 0.19x Tier B but bathhouse-excluded). UPDATE 2026-12-08 ~20:50 JST (night slot): ep60 shibuya_littering verification PASS (render-std 2nd dispatch after 1 rework: shout bubble moved off the speaker's eye; motion audit PASS, 38.08s, payoff 19.4s/50.9%; opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + female voice ja-JP-NanamiNeural). Posting pending approval. UPDATE 2026-12-08 ~20:30 JST (night slot): ep60 shibuya_littering IN PRODUCTION (etiquette, hook_library #64 near-copy; night scan 20:24 JST: no NEW @thejapanlogic POV, latest still sumo 2026-12-07 17:03 JST now 7,840 likes; #62 kuchisake-onna now 28,910 likes (0.24x, Tier B crossed); #61 onsen noren 22,570 (0.19x, Tier B) but bathhouse-excluded; @dothisinjapan no new POV, #64 Shibuya littering now 32 likes. Previous post ep59 is etiquette, so the category repeats this once (copy-first priority, same precedent as ep35/ep45/ep58). Queue was empty (all 59 topics used; pour_beer/onsen retired). UPDATE 2026-12-08 ~13:05 JST (noon slot): ep59 sumo_dohyo POSTED https://www.instagram.com/reel/Dgq-TH7OlMs/ (post_id 18423846283087719, caption verified exact match, single post, no duplicate) — post-feed published on approval, no approval wait this time; motion audit PASS, 38.02s, payoff 19.4s/51.0%. Queue is empty again (all 59 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. Next candidate: Shibuya littering (hook_library #64, @dothisinjapan). (etiquette, hook_library #63 near-copy; noon scan 11:26 JST: no NEW @thejapanlogic POV, latest still sumo 2026-12-07 17:03 JST now 1,654 likes; no new @dothisinjapan POV, latest still Shibuya littering #64). Previous post ep58 is events, so the category changes. Queue was empty (all 58 topics used; pour_beer/onsen retired). UPDATE 2026-12-08 ~08:10 JST (morning slot): ep58 kuchisake_onna POSTED https://www.instagram.com/reel/Dgqo73uuigc/ (post_id 18122926165981182, caption verified exact match, single post, no duplicate) — 1st post-feed attempt was cut by an exec service restart and published nothing (verified not live, no pending card); the re-run published on approval but with an EMPTY caption because /tmp/ep58_caption.txt was lost in the restart (same empty-caption pattern as ep41/ep44); caption was set afterwards via edit-post (shell $() substitution dropped the multi-line caption — fixed by passing it via Python subprocess) and verified exact match. Motion audit PASS, 38.03s, payoff 19.4s/51.0%. Queue is empty again (all 58 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. UPDATE 2026-12-08 ~06:15 JST (morning slot): ep58 kuchisake_onna verification PASS (render-std 2nd dispatch; motion audit PASS, 38.03s, payoff 19.4s/51.0%; opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + female voice ja-JP-NanamiNeural; 1st dispatch failed on s3 overrun assert, s1/s3 shortened). Posting pending approval. UPDATE 2026-12-08 ~05:30 JST (morning slot): ep58 kuchisake_onna IN PRODUCTION (events, hook_library #62 near-copy; morning scan 05:25 JST: NEW @thejapanlogic POV Kuchisake-onna urban legend posted 2026-12-07 12:02 JST, 788 likes, 21 comments — 'Am I pretty? Say yes or no, ends badly; call her average and run'. @dothisinjapan: no new POV (latest 2026-12-06 16:04 ryokan onsen, 58 likes, bathhouse-excluded; bonenkai 119, bus 258, Nozomi 517 likes 0.63x Tier B maintained). Previous post ep57 is etiquette, so the category changes (events). Queue was empty (all 57 topics used; pour_beer/onsen retired). #61 onsen noren now 18,611 likes (0.15x, Tier B threshold crossed but bathhouse-excluded); #60 wasabi ball 20,073 likes; #59 torii 17,379; #58 chopsticks 69,414 (0.57x). UPDATE 2026-12-07 ~20:42 JST (night slot): ep57 ryokan_suitcase POSTED https://www.instagram.com/reel/18012982247782920/ (post_id 18012982247782920, caption verified exact match, single post, no duplicate) — post-feed published immediately, no approval wait this time; motion audit PASS, 38.00s, payoff 19.4s/51.1%. Queue is empty again (all 57 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. UPDATE 2026-12-07 ~20:30 JST (night slot): ep57 ryokan_suitcase IN PRODUCTION (etiquette, hook_library #57 Tier B near-copy; night scan 20:24 JST: no NEW @thejapanlogic POV today, latest still 2026-12-06 17:04 onsen noren #61 now 12,100 likes, bathhouse-excluded; #60 wasabi ball 9,842 likes, #58 chopsticks 67,856 likes Tier B confirmed). Previous post ep56 is food, so the category changes. UPDATE 2026-12-07 ~13:00 JST (noon slot): ep56 sushi_wasabi_ball POSTED https://www.instagram.com/reel/DgohHGOs-h7/ (post_id 18648360658022668, caption verified exact match, 40.55s). DUPLICATE: a second identical reel also went live, https://www.instagram.com/reel/DgohHNnseja/ (post_id 18064504748798527, same video + caption) — the 1st post-feed attempt was cut by an exec service restart and published belatedly, so the retry posted again (ep46/ep54 precedent). CLI cannot delete posts; the duplicate needs the user's deletion in the app (KEEP DgohHGOs-h7). Note: the morning approval card (connector-attempt-729d1639...) was Allowed at 12:57 JST but its process was already dead, so it published nothing; the noon re-run issued the fresh card that published. Previous post ep55 is etiquette, so the category changes (food). Next production: ryokan_suitcase (hook_library #57 Tier B near-copy, @dothisinjapan) for the next production slot. UPDATE 2026-12-07 ~05:30 JST (morning slot): ep56 sushi_wasabi_ball POSTED https://www.instagram.com/reel/DgohHGOs-h7/ (post_id 18648360658022668, caption verified exact match) — post-feed published on approval, no approval wait this time; motion audit PASS, 40.55s, payoff 19.4s/47.8%. DUPLICATE: a second identical reel also went live, https://www.instagram.com/reel/DgohHNnseja/ (same video + caption, created at the same second) — the 1st post-feed attempt was cut by an exec service restart and apparently published anyway, but the posts API lag hid it at the pre-retry check; the re-run published again. CLI cannot delete posts; the duplicate needs the user's deletion in the browser (KEEP DgohHGOs-h7). Total posts now 56 (incl. the ep11 duplicate and the ep54 duplicate, both still awaiting user deletion). Queue is empty again (all 56 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan.  morning scan 05:24 JST: NEW @thejapanlogic POV sushi wasabi ball posted 2026-12-06 12:02 JST, 603 likes, 0.005x, watch — 'ate the green ball like matcha ice cream'. Distinct from ep28 sushi_wasabi (don't stir wasabi into soy sauce) — different rule, same chopsticks_rice vs chopsticks_passing precedent. Copy-first rule; morning slot is food so no category conflict. Previous post ep55 is etiquette, so the category changes. @dothisinjapan NEW: bonenkai kanpai (2026-12-05 17:02 JST, 106 likes) and bus stand-up-early (2026-12-05 12:02 JST, 252 likes) — both watch only, not designated. #54 Nozomi 512 likes (0.62x Tier B) and #57 suitcase 246 likes (0.30x Tier B) maintained — future candidates. #58 chopsticks now 62,786 likes (0.52x Tier B); #59 torii 14,173 (0.12x); #55 toilet 13,134 (0.11x); #56 onsen swim trunks 6,693 (0.06x, production-excluded). Queue was empty (all 55 topics used; pour_beer/onsen retired). UPDATE 2026-12-06 ~21:10 JST (night slot): ep55 torii_pullups POSTED https://www.instagram.com/reel/DgmxhznOVCg/ (post_id 17918834142506841, caption verified exact match, single post, no duplicate) — post-feed published immediately, no approval wait this time; motion audit PASS, 39.39s, payoff 19.4s/49.3%. Queue is empty (all 55 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. UPDATE 2026-12-06 ~21:00 JST (night slot): ep55 torii_pullups IN PRODUCTION (etiquette, hook_library #59 near-copy; render-std 1st dispatch PASS, 39.39s, payoff 19.4s/49.3%, motion audit PASS, opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + female miko voice ja-JP-NanamiNeural). Posting pending approval. Previous post ep54 is food, so the category changes. Queue is empty again (all 55 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. UPDATE 2026-12-06 ~12:55 JST (noon slot): ep54 chopsticks_passing POSTED https://www.instagram.com/reel/Dgl76ejuZpe/ (post_id 17897798283437609, caption verified exact match) — queue-block rule: noon slot posted the morning's verification-PASS episode instead of new production. DUPLICATE: a second identical reel also went live, https://www.instagram.com/reel/Dgl76Pkuhpe/ (post_id 18123048740058599, same video + caption, created 1s later) — the 1st post-feed attempt was cut by an exec service restart and apparently published anyway; the re-run published again. CLI cannot delete posts; the duplicate needs the user's deletion in the browser (KEEP Dgl76ejuZpe). Total posts now 55 (incl. the ep11 duplicate). Next production: torii_pullups (hook_library #59) for the next slot. Competitor scan ~11:30 JST: no NEW @thejapanlogic POV; #58 chopsticks 792 -> 25,004 likes (0.21x, Tier B — late breakout #26); #59 torii pull-ups 689 -> 4,904 likes (0.043x); #56 onsen swim trunks 5,644 -> 6,145 (production-excluded). Next @thejapanlogic POV expected ~12:02 JST today. UPDATE 2026-12-06 ~10:30 JST (PDCA): NEW topic torii_pullups (etiquette) added and designated for the next production slot AFTER ep54 posts (queue-block rule) — near-copy of the @thejapanlogic torii pull-ups POV (posted 2026-12-05 17:03 JST, 689 likes, 0.006x, hook_library #59 watch; 47.83s). Queue is empty (all 54 topics used; pour_beer/onsen retired). Designation-stage start is on par with #58 chopsticks (792 likes), which has since surged 792 -> 16,415 likes (0.14x) in ~22h — late-breakout candidate #25, validating the watch-copy move once more. Previous post ep54 is food, so the category changes. Shrine exterior is producible (ep39 precedent); unlike ep45 temple_clap (Reels skip rate 51.6%, Average watch time 6.9s — worst on record), this is a visible physical violation gag, ep39-style. #54 Nozomi (491 likes, 0.62x) and #57 suitcase (240 likes, 0.30x) stay as future Tier B candidates; #56 onsen swim trunks (6,027 likes, 0.05x) stays production-excluded (bathhouse). ALSO: toilet_flush entry added as a bookkeeping catch-up — it was produced/posted as ep53 on 2026-12-05 but was never added to topics.json. UPDATE 2026-12-06 ~05:30 JST (morning slot): ep54 chopsticks_passing IN PRODUCTION (food, hook_library #58 near-copy; morning scan 05:24 JST: NEW @thejapanlogic POV family-dinner chopsticks-passing posted 2026-12-05 12:03 JST, 792 likes, 0.007x, watch status — copy-first rule, same as yakiniku/fried-chicken watch copies; @thejapanlogic followers 112,742 -> 117,231; #55 toilet 11,112 likes, 0.095x; #56 onsen swim trunks 5,644, 0.048x, bathhouse-excluded; @dothisinjapan #54 Nozomi 478 likes, 0.62x and #57 suitcase 223 likes, 0.29x, both Tier B — future candidates; NEW @dothisinjapan bus POV (2026-12-05 12:02 JST, 9 likes) watch only. Previous post ep53 is etiquette, so the category changes to food. Distinct from ep16 chopsticks_rice (upright chopsticks) — different rule.) UPDATE 2026-12-05 ~20:48 JST (night slot): ep53 toilet_flush POSTED 2026-12-05 ~20:48 JST (https://www.instagram.com/reel/DgkNRFZvwK0/, post_id 18118694663034026, caption verified exact match, single post, no duplicate) — post-feed published immediately, no approval wait this time; motion audit PASS, 39.16s. First render-std attempt failed on s3 overrun (6.71 > 6.55); s3 shortened to \"Flush is nagasu.\" and 2nd dispatch succeeded. Known imperfections: freeze clip attendant turns away ~1s (not a stare-freeze), hair black vs brown between beats. Queue cleared (ep51 + ep52 + ep53 all live). Next production: morning slot 2026-12-06 — rescan @thejapanlogic; @dothisinjapan #54 Nozomi (0.434x) and #57 suitcase (0.216x) are Tier B candidates. UPDATE 2026-12-05 ~20:40 JST (night slot): ep53 toilet_flush IN PRODUCTION (hook_library #55 near-copy; night scan 20:24 JST: #55 toilet 3,464 -> 8,463 likes, 0.073x, 2.4x in ~10h; no NEW @thejapanlogic POV at the expected ~12:02 JST today, latest still 2026-12-04 17:04 onsen swim trunks #56, now 4,224 likes, 0.036x, bathhouse-excluded; @dothisinjapan #54 Nozomi 72 -> 337 likes, 0.434x, and #57 suitcase 29 -> 168 likes, 0.216x, both crossed Tier B — future candidates, not tonight. Previous post ep52 is transit, so the category changes to etiquette.) UPDATE 2026-12-05 ~14:16 JST (noon slot): ep52 sleeper_train_shower POSTED 2026-12-05 ~14:16 JST (https://www.instagram.com/reel/DgjgaKSut9x/, post_id 18359731789168362, caption verified exact match, single post, no duplicate) — approval took ~109 min after the 12:27 re-run. Queue FULLY cleared (ep51 + ep52 both live). Next production: toilet_flush (hook_library #55 near-copy) for the next production slot. UPDATE 2026-12-05 ~12:27 JST (noon slot): ep52 post-feed 1st attempt DIED in a runtime restart (~12:26 JST) with no confirmed result — exec log empty, ep52 verified NOT live (latest post still ep51), old approval card (connector-attempt-9709ff24…) still pending but its process is dead so approving it publishes nothing. post-feed RE-RUN at ~12:27 JST with a fresh card; verify live once approved. If this also times out, the night slot must re-run post-feed for ep52 again. UPDATE 2026-12-05 ~11:44 JST (noon slot): ep51 gion_maiko POSTED 2026-12-05 ~11:44 JST (https://www.instagram.com/reel/DgjO_fPuLwd/, post_id 17872870203658151, caption intact, single post, no duplicate) — approval granted ~11:44 JST, queue-block partially cleared. ep52 sleeper_train_shower post-feed RE-RUN at ~11:44 JST, fresh approval card pending (connector-attempt-9709ff24…); post it once approved, verify live, then the queue is clear and the next production is toilet_flush (hook_library #55). UPDATE 2026-12-05 ~11:30 JST (noon slot): ep51 post-feed RE-RUN at 11:27 JST — fresh approval card issued (connector-attempt-9180ce20…), process alive and awaiting user approval. ep51 still NOT live (latest post ep50). If this times out again (~25 min), the night slot must re-run post-feed for ep51 again — do NOT approve the stale card, it publishes nothing. ep52 follows only after ep51 goes live (restore engine/out/ep52_sleeper_train_shower/next.json to engine/out/next.json first; ep51 caption saved at hidden_files/ep51_caption.txt). NO new production this slot (queue-block). Competitor re-scan ~11:30 JST confirms the 10:30 PDCA findings: toilet POV #55 now 4,023 likes (was 3,464 at 10:30) — toilet_flush already designated as next production topic; onsen swim-trunks #56 now 1,366 likes (watch only, bathhouse excluded); @dothisinjapan ryokan-suitcase #57 now 29 likes (was 7). Next @thejapanlogic POV expected ~12:02 JST today; re-scan at the night slot. UPDATE 2026-12-05 ~06:00 JST: ep51 post-feed process timed out after 25 min waiting on the approval card (subprocess TimeoutExpired) and died; ep51 still NOT live (latest post still ep50). The approval card (connector-attempt-2ea52b) remains pending, but approving it now will not publish anything because the process is dead — same pattern as yesterday's 22:26 approvals. The noon run must re-run post-feed for ep51 (fresh card) and verify live before touching ep52. PDCA 2026-12-05 morning: fresh scan 05:24 JST — no NEW @thejapanlogic POV (latest still 2026-12-03 17:03 JST yukata #52, now 75,357 likes, 0.66x; #51 maiko 24,499 likes, 0.21x, Tier B; #49 all-you-can-eat 34,032, 0.30x; #47 dango 48,128, 0.42x; followers 112,742 -> 114,536). NEW @dothisinjapan POV: Nozomi New Year all-reserved (2026-12-04 12:02 JST, 6 likes, hook_library #54 watch) — gag shape close to ep23 but rule differs (seasonal all-reserved + stand in the deck); watch only, not designated. Queue-block rule applies: ep51 gion_maiko (38.14s, verification-PASS) and ep52 sleeper_train_shower (38.98s, verification-PASS) are both still unposted — both post-feed approvals were granted 2026-12-04 22:26 JST but the runs had already ended so neither published. This run re-ran post-feed for ep51 (new approval card issued); ep52 follows after ep51 goes live. NO new production this slot. Note: ep51's caption was reconstructed from the template + the morning run's approval-history first line ('Chase her for the photo or let her pass') because next.json had been overwritten by ep52 at noon; ep52's next.json is backed up at engine/out/ep52_sleeper_train_shower/next.json — restore it before posting ep52. Next @thejapanlogic POV expected ~12:02 JST today; re-scan at the noon slot. PDCA 2026-12-04 noon: ep52 sleeper_train_shower POSTED-PENDING — produced + verification PASS (motion audit PASS, 38.98s, payoff at 19.4s/49.8%, opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + male conductor voice ja-JP-KeitaNeural). Render-std succeeded on the 3rd dispatch (1st: s3 overrun 6.91>6.55; 2nd: s3 6.67>6.55 after shortening s3 — root cause was s1 TTS 2.91s pushing the narration chain; 3rd: s1 shortened to a single sentence, 1.85s, s3 ends 6.17 PASS). Endcard SHOWER CARD / SIX MINUTES overflows the stamp ring the same way as ep50/ep51 (accepted precedent). Post-feed attempted 12:03 JST; Instagram approval card pending (ep51's morning approval is also still pending) — post goes live on user approval; verified NOT live yet (latest post still ep50). PDCA 2026-12-04 noon: ep52 sleeper_train_shower produced for the noon slot (transit, hook_library #50 watch) — near-copy of the @dothisinjapan sleeper-train shower POV (90 likes, 0.12x, still below Tier B but the only un-copied watch entry showing growth). Previous post ep51 is etiquette, so the category changes. ep51 (morning slot, #51 copy) is produced and verification-PASS, posting still pending the Instagram approval card. Queue for the Japan POV format (see ../FORMAT.md, ../TOPICS.md and ../marketing/strategy.md). Ordered by competitor-data priority (2026-11-15 PDCA: POV food/safety/retail rules win; see strategy.md). Each topic has a category; the daily run picks by time-slot rotation (morning=food, midday=retail/money/arrival, night=transit/safety) and never repeats a category within the same day. Set \"used\" to the episode id when produced. Fields: slug / category / scene / rule (the counter-intuitive one-liner the first narration line must state) / narration / title (the top label). PDCA 2026-11-20: transit deprioritized to the end of the queue (48h median 196 vs food 1,458, <60% of best for 4 cycles — cut rule). Tonight's night slot (2026-11-20 21:30 JST) = slurp_noodles (food) as the experiment slot, NOT train_silence. PDCA 2026-11-21: today's noon slot (12:30 JST) = matsuri_garbage (events) as the near-copy of thejapanlogic park-bottle breakout (4,446 -> 16,034 likes in a day, hook_library #26; adapt the park-bottle hook to the matsuri_garbage topic). Night slot stays FOOD (experiment verdict: ep18 slurp_noodles 963 Views at 21.7h with 12 likes is the best night-slot result yet, vs transit best 440; the night problem was category, not time) — tonight's night slot (21:30 JST) = pour_beer (food, the only unused food topic). PDCA 2026-11-22 morning: pour_beer is UNPRODUCIBLE — its freeze/payoff clip generation was refused by the media tool on 2026-11-21 night and again on the 2026-11-22 morning retry; morning slot switched to oshibori (ep21, etiquette fallback per daily.md). pour_beer stays used=null; do not spend further runs on its clips. PDCA 2026-11-22: today's noon slot (12:30 JST) = sumimasen (conversation) as the near-copy of the thejapanlogic izakaya-sumimasen breakout (348 -> 38,887 likes in a day, hook_library #28; adapt its hook — waiting silently while the server never comes, then call out sumimasen). Yesterday's 'hold off' on sumimasen is overturned by the breakout, as with e-gate/chopsticks/park-bottle before it. Night slot (21:30 JST) = shinkansen_seat (transit, NEW topic added today) as the near-copy of the bullet-train reserved-seat breakout (3,659 -> 11,853 likes, hook_library #27) — experiment slot: tests whether a proven transit breakout copy can beat our transit 48h median (318 Views, 22% of food). pour_beer stays retired (unproducible); food has no unused producible topic left, so the night experiment uses transit this once. PDCA 2026-11-23: next new production = maid_cafe (events, NEW topic added today) as the near-copy of the thejapanlogic maid-cafe breakout (12,515 likes in ~5h, hook_library #30; adapt its hook — photo of the maid forbidden, cheki on the menu). Produce it in the first open production slot AFTER ep21 (oshibori) and ep22 (sumimasen) are posted — both are verification-PASS and waiting on approval, and ep24 already went out ahead of them, so do NOT produce another new episode while they are still unposted (queue-block rule: no new production until the two pending episodes clear). Nara deer crackers (hook_library #31, 9,484 likes, 0.18x) is the following candidate. ep23 verdict: the transit experiment worked — shinkansen_seat reached 1,240 Views at 13.7h, 3.9x the transit 48h median (318); a proven transit breakout copy CAN beat the transit cut, so transit stays in rotation only as a breakout copy, never as a cold topic. PDCA 2026-11-23 noon: ep22 sumimasen POSTED 2026-11-23 11:35 JST (https://www.instagram.com/reel/DgEUXdKDl0s/) — queue-block partially cleared. ep21 oshibori is STILL unposted, so maid_cafe production stays blocked until ep21 clears; night slot 2026-11-23 should take ep21 (verification-PASS) rather than producing new. PDCA 2026-11-23 night: ep21 oshibori POSTED 2026-11-23 ~20:26 JST (https://www.instagram.com/reel/DgFRLtgidqW/) — queue-block fully cleared; maid_cafe production unblocked for the next production slot. PDCA 2026-11-24 morning: ep25 maid_cafe POSTED 2026-11-24 06:03 JST (https://www.instagram.com/reel/DgGTO2qj9Tz/) — near-copy of thejapanlogic maid-cafe breakout (hook_library #30). Next new production candidate: Nara deer crackers (hook_library #31, 9,484 likes, 0.18x). PDCA 2026-11-24: today's noon slot (12:30 JST) = solo_ramen_booth (food, NEW topic, near-copy of thejapanlogic solo ramen booth breakout — 12,362 likes in ~22h, hook_library #32; adapt the #32 hook). It jumps ahead of deer crackers (#31, next candidate — night slot 2026-11-24 if the noon production clears, else the next unproduced breakout copy). PDCA 2026-11-24 noon: ep26 solo_ramen_booth produced for the noon slot (near-copy of thejapanlogic solo ramen booth breakout, hook_library #32); payoff clip generation failed upstream (503) — payoff reuses the waiting clip so every beat stays a real clip. Next candidate: deer crackers (hook_library #31) for the night slot. PDCA 2026-11-24 night: ep27 deer_crackers POSTED 2026-11-24 21:41 JST (https://www.instagram.com/reel/DgH3wGYD03q/) — near-copy of thejapanlogic Nara deer crackers breakout (hook_library #31). Next candidate: TBD by 2026-11-25 PDCA (unused: train_silence / escalator_side / bus_pay — transit, cut rule applies; a new breakout copy is preferred). PDCA 2026-11-25 morning: ep28 sushi_wasabi (food, NEW topic) as the near-copy of the thejapanlogic sushi counter wasabi breakout (497 -> 67,590 likes, 1.07x followers, hook_library #33, late breakout #9). Food has no unused producible topic left (pour_beer retired), so the morning slot takes this new breakout copy; previous post ep27 was events, no clash. PDCA 2026-11-25: today's noon slot (12:30 JST) = udon_self_service (food, NEW topic added today) as the near-copy of the thejapanlogic udon self-service breakout (506 -> 17,297 likes, 0.27x, hook_library #34, late breakout #10; adapt the #34 hook — serving yourself straight from the kitchen, then THE RIGHT WAY: tray, order at the counter, tempura with tongs, pay at the end, return the tray). Morning slot is ep28 sushi_wasabi (already produced, verification-PASS, awaiting posting). Food is the only category with an unused producible topic left; transit stays cut except as breakout copies. PDCA 2026-11-25 noon: ep29 udon_self_service POSTED 2026-11-25 (https://www.instagram.com/reel/DgJgC71p8TN/) — near-copy of thejapanlogic udon breakout, hook_library #34. Next candidate: TBD by 2026-11-25 night PDCA (unused: train_silence / escalator_side / bus_pay — transit, cut rule applies; pour_beer retired; a new breakout copy is preferred). PDCA 2026-11-25 night: ep30 train_silence (transit) produced for the night slot (hook_library #24 mechanics) — previous post ep29 is food, so the category changes; no new transit breakout copy was available tonight (newest breakout is conveyor-sushi tea tap #35, food). Next candidate: conveyor_sushi_tea (food, NEW topic, near-copy of thejapanlogic tea-tap breakout 540 -> 14,490 likes, hook_library #35) for the next food slot. PDCA 2026-11-25 night: ep30 train_silence POSTED 2026-11-25 ~20:45 JST (https://www.instagram.com/reel/DgKdApUPTK0/) — transit, hook_library #24 mechanics. Next candidate: conveyor_sushi_tea (food, hook_library #35) for the next food slot. PDCA 2026-11-26 morning: ep31 conveyor_sushi_tea produced for the morning slot (food, hook_library #35); previous post ep30 is transit, so the category changes. Next candidate: TBD by 2026-11-26 PDCA (unused: escalator_side / bus_pay — transit, cut rule applies; pour_beer retired; a new breakout copy is preferred). PDCA 2026-11-26: NEW topic onsen (etiquette) added — near-copy of the thejapanlogic onsen breakout (59,024 likes at scan, 99,802 now, hook_library #21 Tier B, 1.46x followers); the only adaptable library breakout never copied, and the queue has no producible food left (pour_beer retired; escalator_side / bus_pay are cut transit). Designated as the next production AFTER ep31 posts (queue-block rule: no new production while ep31 is unposted). Escalator POV (thejapanlogic, 2026-11-25 17:02 JST, 494 likes) is watch-only — escalator_side stays unused until it breaks out. PDCA 2026-11-26 noon: ep31 conveyor_sushi_tea POSTED 2026-11-26 ~11:28 JST (https://www.instagram.com/reel/DgMDM1NuCSP/) — queue-block cleared; post approval was granted 09:05 JST but the morning run's wait had expired, so the noon run re-ran the identical approved post-feed command (first attempt interrupted by an exec service restart — verified not live before retrying; second attempt RC 0). onsen production attempted in the noon slot and ABANDONED: its freeze frame (f1) and freeze clip were both refused by the media tool, so the opening beat cannot be a real clip and the episode cannot meet the all-animation rule. onsen is RETIRED like pour_beer; do not spend further runs on its clips. Partial assets (frames f2-f9, clips chapter/accept/shout/waiting/payoff) remain untracked under engine/episodes/ep32_onsen_frames|_clips. No producible unused topic remains (escalator_side / bus_pay are cut transit; escalator POV watch-only 494 likes, no breakout) — the next production needs a new breakout copy or a new topic from a fresh competitor scan (PDCA to decide). PDCA 2026-11-26 night: ep33 escalator_side (transit) produced for the night slot — near-copy of the thejapanlogic escalator breakout (494 -> 11,067 likes, 0.16x, hook_library #36, late breakout #12); the escalator POV was watch-only at the morning scan and broke out the same day. Previous post ep31 is food, so the category changes. Unused left: bus_pay (transit, cut rule applies). PDCA 2026-11-27 morning: ep34 konbini_chicken (food, NEW topic) produced for the morning slot as the near-copy of the thejapanlogic konbini fried chicken POV (posted 2026-11-26 12:02 JST, 423 likes at ~17h, watch status — late-breakout pattern; hook_library #37). Previous post ep33 is transit, so the category changes. No producible food topic was left (pour_beer / onsen retired as unproducible). Unused left: bus_pay (transit, cut rule applies). PDCA 2026-11-27: new topic yakiniku (food) added and designated for today's noon slot (12:30 JST) — near-copy of the thejapanlogic yakiniku POV (newest post, 677 likes at scan, 0.0096x, hook_library #38 watch; grill-it-yourself rule, same Tier A template). Queue had no producible food topic left (pour_beer / onsen retired as unproducible; bus_pay is transit under the cut rule). Previous post ep34 is food, so the category repeats this once — the copy-first rule takes priority over the no-repeat rule for this slot. PDCA 2026-11-27 noon: ep35 yakiniku produced for the noon slot (near-copy of the thejapanlogic yakiniku POV, hook_library #38); previous post ep34 is food, so the category repeats this once — the copy-first rule takes priority over the no-repeat rule for this slot. Unused left: bus_pay (transit, cut rule applies). PDCA 2026-11-27 night: ep36 bus_pay produced/posted, hook #24 mechanics, previous post ep35 food so category changes. PDCA 2026-11-28 morning: fresh scan — no NEW @thejapanlogic POV since yakiniku (2026-11-26 17:04 JST); newest post is a non-POV 'Comment HOW' promo. Watch entries #37 fried chicken (4,005 -> 10,787 likes, 0.15x) and #38 yakiniku (677 -> 29,953 likes, 0.42x) both broke out late and are upgraded to Tier B — both already copied (ep34/ep35). Queue has no unused producible topic left, so the morning slot (food) takes NEW topic sushi_ginger (food) — same sushi-counter setting as hook_library #33 (wasabi), different rule; hook adapts #33 mechanics. Next candidate: TBD by 2026-11-28 PDCA (watch for the next @thejapanlogic POV, expected ~12:02 JST). PDCA 2026-11-28: new topic taxfree_bag (retail) added and designated for today's noon slot (12:30 JST). Queue had no unused producible topic left (pour_beer/onsen retired) and no new competitor breakout to copy; retail 48h median 1,456 is second-strongest and fits the noon slot. Hook adapts hook_library #1/#24 mechanics (immediate visible mistake in the first second + freeze + WRONG WAY -> RIGHT WAY), the same family as ep36 bus_pay, the fastest starter in account history (1,618 Views at 13.8h). Next @thejapanlogic POV expected ~12:02 JST today; re-scan it as the night-slot candidate. PDCA 2026-11-28 noon: ep38 taxfree_bag produced for the noon slot (retail, hook_library #1/#24 mechanics); previous posted ep36 is transit; ep37 sushi_ginger (food) produced this morning, verification-PASS, still unposted. PDCA 2026-11-28 night: ep38 taxfree_bag POSTED 2026-11-28 20:26 JST (https://www.instagram.com/reel/DgSJKrwvE3Y/) — night slot took the pending verification-PASS episode instead of new production (queue-block rule); previous post ep37 is food, so the category changes (retail). Next candidate: TBD by 2026-11-29 PDCA (no unused producible topic left; new topic gokart_redlight added below as a provisional transit candidate after the street go-kart red-light POV crossed Tier B at 0.17x — marginal, replace if a stronger breakout appears; morning food slot has no topic yet). PDCA 2026-11-29 morning: fresh scan 05:24 JST — NEW @thejapanlogic POV: shrine ladle (temizuya), posted 2026-11-28 12:02 JST, 475 likes at scan (~17h, watch status, hook_library #40 watch). No unused producible food topic left (pour_beer/onsen retired); morning slot takes NEW topic shrine_ladle (etiquette) as the near-copy of the newest competitor POV, per the copy-first rule (watch-status copies yakiniku/fried chicken broke out late). Previous post ep38 is retail, so the category changes. ep24 hatsumode_coins is a different shrine rule (bow/clap/coins), no duplication. gokart_redlight stays unused (transit, provisional). PDCA 2026-11-29: today's noon slot (12:30 JST) = gokart_redlight (transit, hook_library #39 Tier B) — the only producible unused topic in the queue; its source POV is a confirmed Tier B breakout (12,155 -> 18,548 -> 20,824 likes, 0.27x, still growing) and transit copies of proven breakouts work for us (ep36 bus_pay 1,618 Views at 13.8h, ep23 shinkansen 1,240 at 13.7h) while cold transit does not (ep30 216, ep04 176). Night slot (21:30 JST): wait for thejapanlogic's next POV (expected ~12:02 JST today) and re-scan it as the night candidate. Also note: ep38 taxfree_bag set new account records at 14.1h — Average watch time 16.0s and Reels skip rate 18.7%, both best ever; retail's 48h median (1,460) now exceeds food's (1,422), and ep38 is the fastest retail start yet. PDCA 2026-11-29 noon: ep40 gokart_redlight produced for the noon slot (transit, hook_library #39). PDCA 2026-11-29 night: ep40 gokart_redlight POSTED 2026-11-29 ~20:26 JST (https://www.instagram.com/reel/DgUt6rOuFFb/) — night slot took the pending verification-PASS episode instead of new production (queue-block rule); the noon post-feed attempt had been cut by a session break and retries were blocked by a connector-write lock (RC 3), which had cleared by the night slot. Previous post ep39 is etiquette, so the category changes (transit). Next candidate: TBD by 2026-11-30 PDCA — no unused producible topic remains (pour_beer/onsen retired); watch for thejapanlogic's next POV as the next breakout-copy candidate. PDCA 2026-11-30 morning: fresh scan 05:24 JST — NEW @thejapanlogic POV: ekiben (posted 2026-11-29 12:06 JST, 422 likes at ~17h, watch status, hook_library #41). No unused producible food topic left (pour_beer/onsen retired); morning slot (food) takes NEW topic ekiben as the near-copy, per the copy-first rule (watch-status copies yakiniku/fried chicken broke out late). Previous post ep40 is transit, so the category changes. Shrine ladle POV (#40) exploded to 265,482 likes (2.94x followers) — late breakout #16, our ep39 is its near-copy. PDCA 2026-11-30: NEW topic konbini_onigiri (food) added — near-copy of the thejapanlogic konbini onigiri POV (posted 2026-11-29 17:03 JST, 823 likes at ~17h, hook_library #42 watch; rip the wrapper like chips -> WRONG WAY -> pull tabs 1-2-3 -> RIGHT WAY). Designated as the next production AFTER ep41 posts (queue-block rule: no new production while ep41 is unposted; noon slot 2026-11-30 takes ep41). Queue has no other producible unused topic (pour_beer/onsen retired). PDCA 2026-11-30 night: ep42 konbini_onigiri produced for the night slot (food, hook_library #42) — near-copy of the thejapanlogic konbini onigiri POV (posted 2026-11-29 17:03 JST, 823 likes at ~17h, watch). ep41 ekiben posted 2026-11-30 ~18:24 JST, so the queue-block cleared; previous post ep41 is food, so the category repeats this once (copy-first rule priority, same precedent as ep35). PDCA 2026-11-30 noon: ep41 ekiben POSTED 2026-11-30 ~11:30 JST (https://www.instagram.com/reel/DgXEzwAz6SH/) — noon slot took the verification-PASS episode per the queue-block rule; previous post ep40 is transit, so the category changes (food). First post-feed attempt was cut by an exec service restart (verified not live before retrying); the retry posted with an empty caption (caption tmp file lost in the restart) and the caption was set afterwards via edit-post and verified live. Next production: konbini_onigiri (ep42, frames/spec/scripts already committed for the night slot). PDCA 2026-11-30 night: ep42 konbini_onigiri POSTED 2026-11-30 ~20:56 JST (https://www.instagram.com/reel/DgXWQRnTtPu/) — near-copy of the thejapanlogic konbini onigiri POV (hook_library #42). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female voice). Endcard lesson: line1 KONBINI ONIGIRI still overflows the stamp ring (builder fixed font 112) — same as ep40/ep41; keep endcard lines to 1-2 short words (e.g. ONIGIRI / PULL 1, 2, 3). No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-01 morning: fresh scan 05:24 JST — no NEW @thejapanlogic POV (latest still konbini onigiri 2026-11-29 17:03 JST; #42 now 20,053 likes, 0.21x -> Tier B; #41 ekiben 9,088 likes, 0.094x, watch continues). Queue had no unused producible topic (pour_beer/onsen retired), so the morning slot takes NEW topic shinkansen_luggage (transit) as the near-copy of the @dothisinjapan Shinkansen luggage POV (DgLV0rrtsXI, 2026-11-25, 2,126 likes / 664 followers = 3.2x, hook_library #43; mechanics from the #27 reserved-seat template). Previous post ep42 is food, so the category changes. Distinct from ep23 shinkansen_seat (wrong seat). PDCA 2026-12-01 morning: ep43 shinkansen_luggage POSTED 2026-12-01 ~07:06 JST (https://www.instagram.com/reel/18111893999631766/) — near-copy of the @dothisinjapan Shinkansen luggage POV (hook_library #43). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + male conductor voice). Reworks: s3 shortened by 0.01s (build assert), endcard lines shortened (ring overflow). No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-01: new topic ryokan_tatami (etiquette) added as near-copy of the thejapanlogic ryokan tatami-slippers POV (12,662 likes, 0.13x, hook_library #45 watch); designated for today's noon slot (12:30 JST) — queue had no unused producible topic left (pour_beer/onsen retired); #44 onsen-tattoo shares the retired onsen setting so watch only. Previous post ep43 is transit, so the category changes. PDCA 2026-12-01 noon: ep44 ryokan_tatami produced for the noon slot (etiquette, hook_library #45); previous post ep43 is transit, so the category changes. PDCA 2026-12-01 noon: ep44 ryokan_tatami POSTED 2026-12-01 ~12:30 JST (https://www.instagram.com/reel/DgZKTqSPcAN/) — etiquette, hook_library #45. Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female voice). Rework: s3/s5 shortened (build assert). Post went live with an empty caption (exec restart lost the caption tmp file, same as ep41) and the caption was set afterwards via edit-post and verified live. PDCA 2026-12-01 night: fresh scan 20:24 JST — NEW @thejapanlogic POV: temple (posted 2026-11-30 18:01 JST, 12,683 likes, 0.13x, hook_library #46 watch) — clapping at a temple like a shrine. Onsen-tattoo POV (#44) broke out to Tier B (5,027 -> 36,343 likes, 0.37x) but shares the retired onsen setting, so watch only. Night slot takes NEW topic temple_clap (etiquette) as the near-copy of #46 (copy-first rule takes priority over the transit/safety slot category and over the no-repeat rule — same precedent as ep35; previous post ep44 is etiquette). Queue had no unused producible topic (pour_beer/onsen retired). PDCA 2026-12-01 night: ep45 temple_clap POSTED 2026-12-01 ~21:30 JST (https://www.instagram.com/reel/DgZ5laqzVNX/) — near-copy of the thejapanlogic temple POV (hook_library #46). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female voice). Rework: f1 redrawn (first version showed praying hands instead of the clap). No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-02: ep46 food_street_dango は今朝レンダリング・検証PASS済みだが、10:40 JST時点でライブ投稿に未確認（posts API 45件に無し、投稿URLの記録も無し — 今朝のコミット題名「posted」は未確認）。昼枠（12:30 JST）は新規制作せず ep46 の投稿に充てる（キューブロック規則の適用 — ep46 が投稿されるまで新規制作しない）。夜枠（21:30 JST）は新規トピック ryokan_yukata（etiquette、hook_library #48 のニアコピー）を制作する。 PDCA 2026-12-02 noon: ep46 food_street_dango POSTED 2026-12-02 ~18:48 JST (https://www.instagram.com/reel/DgcRKSnuNW3/) — verification PASS (motion audit + opening frame pairs + JP/EN bubble + male vendor voice). First post-feed attempt was cut by an exec service restart and published belatedly, so the retry created a DUPLICATE reel https://www.instagram.com/reel/DgcRKgYu0lb/ (same video, empty caption) — CLI cannot delete posts; deletion needs the user's confirmation of that exact post in the browser. Kept post's caption was set afterwards via edit-post and verified live. Night slot (21:30 JST): ryokan_yukata (etiquette, hook_library #48). PDCA 2026-12-02 night: ep47 ryokan_yukata POSTED 2026-12-02 ~20:42 JST (https://www.instagram.com/reel/DgceL-fOKbW/) — near-copy of the @dothisinjapan ryokan yukata POV (hook_library #48). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female attendant voice). Single post, caption intact, no duplicate. Note: card2 sign_text 'LEFT OVER!' did not render — sign_text only works with the owner icon (build_2d_std.py line 239); use the owner icon for sign cards in future specs. No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-03 morning: fresh scan 05:24 JST — no NEW @thejapanlogic POV (latest still the 2026-12-02 12:02 JST 'Comment HOW' promo; #47 dango 7,904 -> 40,149 likes, 0.37x, Tier B upgrade — late breakout #21 confirmed; #46 temple 23,771 -> 25,372, 0.24x; #44 onsen-tattoo 64,323 -> 70,457, 0.65x, still watch-only; #42 onigiri 21,486 -> 24,409, 0.23x; #41 ekiben 10,867 -> 11,487, 0.11x, watch continues; #40 shrine ladle 323,986 -> 332,036, 3.08x; #39 gokart 28,349 -> 32,180, 0.30x; followers 104,515 -> 107,774). No new @dothisinjapan POV either (latest 2026-12-01 onigiri copy, 126 likes). Queue had no unused producible topic (pour_beer/onsen retired), so the morning slot (food) takes NEW topic konbini_bento_heat — same konbini setting as hook_library #1 (tray), different rule; hook adapts #1 mechanics (wrong action at t=0 + freeze + WRONG WAY -> THE RIGHT WAY). Previous post ep47 is etiquette, so the category changes. PDCA 2026-12-03 morning: ep48 konbini_bento_heat POSTED 2026-12-03 ~06:40 JST (https://www.instagram.com/reel/Dgd6RUkOb9x/) — verification PASS (motion audit + opening frame pairs + JP/EN bubble + female clerk voice). First post-feed attempt was cut by an exec service restart (verified not live before retrying); the retry posted once with caption intact, no duplicate. Next candidate: TBD by 2026-12-03 PDCA (no unused producible topic remains; watch for thejapanlogic's next POV, expected ~12:02 JST today). PDCA 2026-12-03: new topic all_you_can_eat (food) added and designated for today's noon slot (12:30 JST) — near-copy of the thejapanlogic all-you-can-eat POV (965 likes, 0.009x, hook_library #49 watch; order a little at a time, finish every plate). Queue had no unused producible topic left (pour_beer/onsen retired). Previous post ep48 is food, so the category repeats this once — the copy-first rule takes priority (same precedent as ep35). ep48 posted ~10:06 JST, ~3h late vs the 07:00 target (approval-card wait). Note: next.json's '~06:40 JST' posting time for ep48 is wrong; the live post timestamp is ~10:06 JST. ep46's accidental duplicate reel (DgcRKgYu0lb) is confirmed deleted — today's posts list has 48 posts, not 49. PDCA 2026-12-03 noon: ep49 all_you_can_eat POSTED 2026-12-03 ~12:05 JST (https://www.instagram.com/reel/DgeIVucvvVm/) — near-copy of the thejapanlogic all-you-can-eat POV (hook_library #49). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female waitress voice). Build asserts failed twice on s3 overrun — shortened s1/s2/s3/s5; render-std succeeded on the 3rd dispatch. Previous post ep48 is food, so the category repeats this once (copy-first rule priority). No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-03 night: ep50 taxi_door POSTED 2026-12-03 ~20:47 JST (https://www.instagram.com/reel/DgfEDtLpgB9/) — NEW topic, transit, hook_library #1/#24 mechanics; no new competitor POV to copy (latest @thejapanlogic POV is the all-you-can-eat one, already copied as ep49; #49 promoted to Tier B at 19,482 likes, 0.18x — late breakout #22). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + male driver voice). Build asserts failed twice on s3 overrun (6.67>6.55, then 6.55=6.55) — shortened s3/s4/s6; render-std succeeded on the 3rd dispatch. Previous post ep49 is food, so the category changes (transit). Single post, caption intact, no duplicate. No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-04 morning: fresh scan 05:25 JST — NEW @thejapanlogic POV: geisha/maiko in Gion (posted 2026-12-03 12:03 JST, 502 likes, 7 comments, 49.25s, hook_library #51 watch) — chase a maiko down an alley for a photo. Queue had no unused producible topic (pour_beer/onsen retired); morning slot takes NEW topic gion_maiko (etiquette) as the near-copy, per the copy-first rule (same precedent as ep39 shrine_ladle). Previous post ep50 is transit, so the category changes. #49 all-you-can-eat now 28,878 likes (0.26x, Tier B confirmed); #47 dango 46,030; #40 shrine ladle 333,593 (3.08x, Tier B strongest). @dothisinjapan #50 sleeper-train shower 54 likes, watch continues. PDCA 2026-12-04 morning (production): ep51 gion_maiko produced for the morning slot — frames f1-f9 + 6 clips (freeze/chapter/accept/shout/waiting/payoff) generated locally; render-std succeeded on the 1st dispatch (motion audit PASS, 38.14s, payoff at 19.4s/50.9%) but the viewer check found the endcard line1 GION MAIKO overflowing the stamp ring, so the endcard was shortened to MAIKO / NO PHOTOS and render-std re-dispatched (2nd dispatch also PASS; the new endcard matches the ep50 TAXI DOOR / DON'T TOUCH precedent, which overflows the ring the same way). Opening 0s/2s/4s frame pairs confirm character + background motion; bubble carries JP 写真はダメですよ！ with EN No photos here! underneath; female okami-san voiced by ja-JP-NanamiNeural. Posting is pending the Instagram approval card (requested 2026-12-04 08:16 JST); the first post-feed attempt was cut by an exec service restart before publishing (verified not live), the retry is awaiting approval. PDCA 2026-12-04 (10:30 JST): today noon slot (12:30 JST) = sleeper_train_shower (transit, NEW topic added today) as the near-copy of the @dothisinjapan sleeper-train shower POV (hook_library #50; 54 -> 90 likes, 0.12x, still below Tier B but the only un-copied watch entry showing growth). Rationale: usable Tier B hooks are all copied (#44 onsen-tattoo stays production-excluded); #52 yukata duplicates ep47 and #53 bike is transit at 0.05x with no growth data. Transit is the weakest category (48h median 590) but ep43 shinkansen_luggage — a direct transit breakout copy — is the account best (1,826 Views per post), so transit is tested with a direct copy, not a fresh invention. ep51 (morning slot, #51 copy) is produced and verification-PASS, posting still pending the approval card. PDCA 2026-12-04 night: fresh scan 20:24 JST — no NEW @thejapanlogic POV (latest still 2026-12-03 17:03 JST yukata #52, now 49,089 likes, 0.44x, Tier B — late breakout #24; duplicates ep47 so no new production); #51 maiko 8,813 -> 17,250 likes (0.15x, Tier B — late breakout #23 confirmed); #50 shower 90 -> 92 likes, #53 bike 39 -> 49 likes, both watch. Night slot produced NOTHING (queue-block rule): ep51 gion_maiko (38.14s, verification-PASS) and ep52 sleeper_train_shower (38.98s, verification-PASS) are both still unposted, each with a post-feed approval card pending since 08:16 JST (morning run) and 12:03 JST (noon run) respectively; latest live post is still ep50 taxi_door. Re-running post-feed now would create duplicate approval cards for the same episodes and risk a duplicate post if both are approved (ep46 precedent), so no re-attempt was made — post ep51 then ep52 in order once the user approves. Next candidate: TBD by 2026-12-05 PDCA after the morning re-scan (next @thejapanlogic POV expected ~12:02 JST). UPDATE 2026-12-07 ~10:30 JST (PDCA): ep56 sushi_wasabi_ball verification PASS re-confirmed independently (40.55s, motion audit PASS, opening 0s/0.5s-2s/2.5s-4s/4.5s frame pairs confirm real motion, full narration s1-s9 0.0-24.9s, audio mean -19.5dB, no 0.5s+ silence, JP/EN shout bubble, LED cards x3 + CASE No.54 end card; minor known flaw: end-card text overflows the stamp ring, same as ep50/51/53); still unposted, posting pending approval. ep54 ORIGINAL (Dgl76ejuZpe, 17897798283437609) is GONE — individual-post-insights returns media_not_found and post lookup returns count 0; the surviving copy is the former duplicate Dgl76Pkuhpe (18123048740058599), now the sole live ep54 (1,580 Views per-post at 21.6h). ep55 torii_pullups weak start (215 Views per-post at 13.3h, Average watch time 5.9s = new shortest, Reels skip rate 50.5%) — day-1 weakness carries no information per 26 late-break examples, watch until 48h. Next production topic designated: ryokan_suitcase (hook_library #57 Tier B near-copy, @dothisinjapan, 0.30x maintained) — added to topics.json; queue was empty (all 56 topics used; pour_beer/onsen retired). UPDATE 2026-12-08 ~10:35 JST (PDCA): next production topic designated: sumo_dohyo (etiquette, hook_library #63 near-copy — newest @thejapanlogic POV, sneakers on the dohyo for a selfie, 55.3s, 678 likes ~30min after posting); #64 Shibuya littering (@dothisinjapan) is the next candidate. Queue was empty (all 58 topics used; pour_beer/onsen retired). Caution: ep55 torii_pullups (same sacred-space-violation family) flopped on the self account — production must put the feet-on-the-ring violation + immediate shout in the first second and keep the explanation short.",
- "topics": [
-  {
-   "narration": "No waiter, no menu at the table. In Japan, you feed the machine first — then you sit down.",
-   "rule": "Buy your meal ticket first, then sit.",
-   "scene": "ramen shop entrance",
-   "slug": "ramen_ticket",
-   "title": "POV: your first ramen in Japan",
-   "used": "ep02_ramen_ticket",
-   "category": "food"
-  },
-  {
-   "narration": "A dish arrives that nobody ordered — and everyone pays for it. It's not a scam. It's the cover charge.",
-   "rule": "Everyone pays for a dish nobody ordered: the otoshi is the table charge.",
-   "scene": "izakaya table",
-   "slug": "izakaya_otoshi",
-   "title": "POV: your first izakaya in Japan",
-   "used": "ep03_izakaya_otoshi",
-   "category": "food"
-  },
-  {
-   "slug": "night_tout",
-   "category": "safety",
-   "scene": "night entertainment street",
-   "rule": "A friendly guy says he knows a cheap bar. Don't follow him.",
-   "narration": "He's friendly, he speaks English, and the bar is just over here. Follow him, and the cheap drink costs five hundred dollars.",
-   "title": "POV: your first night out in Tokyo",
-   "used": "ep06_night_tout"
-  },
-  {
-   "narration": "Don't drown the nigiri. Turn it over, dip the fish — just a touch — and eat it in one bite.",
-   "rule": "Don't drown the nigiri in soy sauce; dip the fish side, lightly.",
-   "scene": "sushi counter",
-   "slug": "sushi_soy",
-   "title": "POV: your first sushi in Japan",
-   "used": "ep07_sushi_soy",
-   "category": "food"
-  },
-  {
-   "narration": "In Japan, you don't hand cash to the clerk. It goes on the little blue tray — and your change comes back on it.",
-   "rule": "Cash goes on the tray, not in the clerk's hand.",
-   "scene": "konbini counter",
-   "slug": "konbini_tray",
-   "title": "POV: your first konbini in Japan",
-   "used": "ep01_konbini_tray",
-   "category": "retail"
-  },
-  {
-   "narration": "They ask one question before you pay: bag? Say yes and it costs 3 yen — and your warm and cold food never share a bag.",
-   "rule": "They ask \"bag?\" — a bag costs 3 yen; warm and cold items get separate bags.",
-   "scene": "konbini counter",
-   "slug": "konbini_bag",
-   "title": "POV: your first konbini in Japan",
-   "used": "ep05_konbini_bag",
-   "category": "retail"
-  },
-  {
-   "slug": "ic_card",
-   "category": "transit",
-   "scene": "station gate",
-   "rule": "Don't buy a ticket every ride. Get the card — or put it in your phone.",
-   "narration": "Every ride starts with a fare chart you can't read. One tap card ends all of it — trains, buses, even the konbini.",
-   "title": "POV: your first train ride in Japan",
-   "used": "ep04_ic_card"
-  },
-  {
-   "slug": "customs_qr",
-   "category": "arrival",
-   "scene": "airport arrival hall",
-   "rule": "Skip the customs line — the QR code is filled in before you land.",
-   "narration": "Everyone lands and starts writing on paper. You did it on the plane: one QR code, and you walk past the whole line.",
-   "title": "POV: your first arrival in Japan",
-   "used": "ep08_customs_qr"
-  },
-  {
-   "narration": "Don't insert the card. Tap it — and if the gate beeps red, you charge it here, not at the gate with a line behind you.",
-   "rule": "Tap, don't insert; charge before the gate, not at it.",
-   "scene": "station gate",
-   "slug": "suica_gate",
-   "title": "POV: your first train station in Japan",
-   "used": "ep09_suica_gate",
-   "category": "transit"
-  },
-  {
-   "slug": "conveyor_sushi",
-   "category": "food",
-   "scene": "conveyor sushi restaurant (kaiten-zushi), plates circling on the belt",
-   "rule": "A plate you take off the belt is yours — never put it back.",
-   "narration": "You grabbed a plate, changed your mind, and slid it back onto the belt. In Japan, the plate is yours the moment you touch it — cameras watch the belt, and a plate that looks tampered with gets pulled.",
-   "title": "POV: your first conveyor sushi in Japan",
-   "used": "ep11_conveyor_sushi"
-  },
-  {
-   "slug": "no_tipping",
-   "category": "money",
-   "scene": "restaurant checkout",
-   "rule": "Don't tip. Ever. There is no tip jar — service is already in the price.",
-   "narration": "You leave cash on the table and walk out. Seconds later the waiter runs after you — you forgot your money. Tipping doesn't exist here.",
-   "title": "POV: your first restaurant bill in Japan",
-   "used": "ep14_no_tipping"
-  },
-  {
-   "narration": "The water is free. The tea is free. And nobody is coming to take your order for them — help yourself.",
-   "rule": "Water and tea are free and often self-serve; nobody brings a bill for them.",
-   "scene": "restaurant table",
-   "slug": "water_free",
-   "title": "POV: your first restaurant in Japan",
-   "used": "ep10_water_free",
-   "category": "food"
-  },
-  {
-   "narration": "See those lines on the platform? Stand in them. And when the doors open — everyone gets off before anyone gets on.",
-   "rule": "Stand in the marked lines on the platform; let everyone off first.",
-   "scene": "station platform",
-   "slug": "train_line",
-   "title": "POV: your first train in Japan",
-   "used": "ep12_train_line",
-   "category": "transit"
-  },
-  {
-   "narration": "You tap your IC card and the gate slams shut — the balance is empty, and the whole rush-hour line is behind you. Charge it before the gate, not at it.",
-   "rule": "Charge your IC card before the gate — an empty balance slams it shut with the line behind you.",
-   "scene": "station gate",
-   "slug": "ic_empty",
-   "title": "POV: your first ticket gate in Japan",
-   "used": "ep15_ic_empty",
-   "category": "transit"
-  },
-  {
-   "narration": "At a Japanese buffet, the tray comes first — and every round gets a fresh plate. No exceptions.",
-   "rule": "At a buffet, take a tray first; new plate for each round.",
-   "scene": "hotel buffet",
-   "slug": "buffet_tray",
-   "title": "POV: your first buffet in Japan",
-   "used": "ep13_buffet_tray",
-   "category": "food"
-  },
-  {
-   "narration": "Before the total, before the money, comes the question: point card? Miss it, and the points are gone forever.",
-   "rule": "\"Point card?\" (ポイントカードはお持ちですか？) comes before you pay.",
-   "scene": "konbini counter",
-   "slug": "konbini_points",
-   "title": "POV: your first konbini in Japan",
-   "used": "ep17_konbini_points",
-   "category": "retail"
-  },
-  {
-   "narration": "Don't hand the cashier your basket. Put it on the stand, step back, and watch the system work.",
-   "rule": "In a supermarket, put your basket on the stand — don't hand it over.",
-   "scene": "supermarket checkout",
-   "slug": "supermarket_basket",
-   "title": "POV: your first supermarket in Japan",
-   "used": "ep19_supermarket_basket",
-   "category": "retail"
-  },
-  {
-   "narration": "Need the staff? Don't wait quietly. Call out sumimasen — nice and loud. It's not rude. It's the system.",
-   "rule": "To call staff, say sumimasen loudly — it's not rude, it's the system.",
-   "scene": "restaurant / shop",
-   "slug": "sumimasen",
-   "title": "POV: your first restaurant in Japan",
-   "used": "ep22_sumimasen",
-   "category": "conversation"
-  },
-  {
-   "narration": "The wet towel is for your hands — only your hands. Not your face, not the table, not your phone.",
-   "rule": "The wet towel is for your hands, not your face.",
-   "scene": "restaurant table",
-   "slug": "oshibori",
-   "title": "POV: your first restaurant in Japan",
-   "used": "ep21_oshibori",
-   "category": "etiquette"
-  },
-  {
-   "narration": "Ten thousand people eating street food — and almost no trash cans. Your garbage goes home in your bag.",
-   "rule": "At festivals there are almost no trash cans; carry your garbage home.",
-   "scene": "festival street",
-   "slug": "matsuri_garbage",
-   "title": "POV: your first festival in Japan",
-   "used": "ep20_matsuri_garbage",
-   "category": "events"
-  },
-  {
-   "narration": "Two bows, two claps, one wish, one bow. Get the order wrong and the whole shrine knows you're new here.",
-   "rule": "At the shrine: bow twice, clap twice, pray, bow once.",
-   "scene": "shrine grounds",
-   "slug": "hatsumode_coins",
-   "title": "POV: your first shrine visit in Japan",
-   "used": "ep24_hatsumode_coins",
-   "category": "events"
-  },
-  {
-   "slug": "chopsticks_rice",
-   "category": "food",
-   "scene": "Japanese family restaurant table, rice bowl",
-   "rule": "Never stick your chopsticks upright in rice — it looks like a funeral offering.",
-   "narration": "You stick your chopsticks upright in the rice bowl. Everyone freezes — upright chopsticks are only for the dead.",
-   "title": "POV: your first meal in Japan",
-   "used": "ep16_chopsticks_rice"
-  },
-  {
-   "slug": "slurp_noodles",
-   "category": "food",
-   "scene": "ramen shop counter",
-   "rule": "Slurp your noodles — loudly. Silence means you didn't like them.",
-   "narration": "You eat your ramen in silence, politely. The chef looks worried — in Japan, loud slurping means you love it.",
-   "title": "POV: your first ramen in Japan",
-   "used": "ep18_slurp_noodles"
-  },
-  {
-   "slug": "pour_beer",
-   "category": "food",
-   "scene": "izakaya table",
-   "rule": "Never pour your own beer — pour for others, and hold your glass with two hands.",
-   "narration": "You pour your own beer. Everyone stares — in Japan you pour for others, and they pour for you.",
-   "title": "POV: your first izakaya in Japan",
-   "used": null
-  },
-  {
-   "narration": "A full train, and you can hear a pin drop. Your phone goes on manner mode — and your calls wait for the platform.",
-   "rule": "Phone on silent (manner mode); no calls on the train.",
-   "scene": "train carriage",
-   "slug": "train_silence",
-   "title": "POV: your first train in Japan",
-   "used": "ep30_train_silence",
-   "category": "transit"
-  },
-  {
-   "slug": "escalator_side",
-   "category": "transit",
-   "scene": "station escalator",
-   "rule": "Stand on the left in Tokyo — the right in Osaka. One side stays open.",
-   "narration": "Stand on the wrong side and the whole city queues behind you in silence. Tokyo stands left, Osaka stands right — and one lane is always for walking.",
-   "title": "POV: your first escalator in Japan",
-   "used": "ep33_escalator_side"
-  },
-  {
-   "narration": "On this bus, you don't pay to get on. You pay to get off — one flat fare, at the front, on your way out.",
-   "rule": "On many city buses you pay when you get OFF — flat fare at the front.",
-   "scene": "city bus",
-   "slug": "bus_pay",
-   "title": "POV: your first bus in Japan",
-   "used": "ep36_bus_pay",
-   "category": "transit"
-  },
-  {
-   "slug": "shinkansen_seat",
-   "category": "transit",
-   "scene": "bullet train carriage",
-   "rule": "Check your seat number — a reserved seat belongs to someone.",
-   "narration": "You sit down on the bullet train. Then the real passenger arrives — and the whole car knows you're in the wrong seat.",
-   "title": "POV: your first bullet train in Japan",
-   "used": "ep23_shinkansen_seat"
-  },
-  {
-   "slug": "maid_cafe",
-   "category": "events",
-   "scene": "maid cafe in Akihabara",
-   "rule": "Photos of the maids are off limits — the photo is on the menu, a cheki you pay for.",
-   "narration": "You raise your camera at your maid. Then the whole cafe knows — her photo is on the menu, and you pay for it.",
-   "title": "POV: your first maid cafe in Japan",
-   "used": "ep25_maid_cafe"
-  },
-  {
-   "slug": "deer_crackers",
-   "category": "events",
-   "scene": "Nara park with deer",
-   "rule": "Don't hold deer crackers up high to make the deer bow — hold them low, and watch out for headbutts.",
-   "narration": "You hold the crackers up high to make the deer bow. Then the whole herd crowds in — hold them low, and the deer bows for you.",
-   "title": "POV: your first deer crackers in Nara",
-   "used": "ep27_deer_crackers"
-  },
-  {
-   "slug": "solo_ramen_booth",
-   "category": "food",
-   "scene": "solo ramen booth (ichiran-style)",
-   "rule": "Don't speak or stick your head through the window — circle your order, press the call button.",
-   "narration": "You stick your head through the kitchen window to order. Then the whole booth knows — at a solo ramen booth, you don't say a word.",
-   "title": "POV: your first solo ramen booth in Japan",
-   "used": "ep26_solo_ramen_booth"
-  },
-  {
-   "narration": "At a sushi counter, the chef has already put wasabi under the fish — there's no need to stir more into your soy sauce.",
-   "rule": "Don't stir wasabi into your soy sauce — the chef already put it under the fish.",
-   "scene": "sushi counter",
-   "slug": "sushi_wasabi",
-   "title": "POV: your first sushi counter in Japan",
-   "used": "ep28_sushi_wasabi",
-   "category": "food"
-  },
-  {
-   "slug": "udon_self_service",
-   "category": "food",
-   "scene": "udon shop counter",
-   "rule": "Udon shops are self-service — but not THAT self-service. Take a tray, order at the counter, add tempura with the tongs, pay at the end.",
-   "narration": "You served yourself straight from the kitchen. In Japan, udon is self-service — just not that self-service.",
-   "title": "POV: your first udon shop in Japan",
-   "used": "ep29_udon_self_service"
-  },
-  {
-   "slug": "conveyor_sushi_tea",
-   "category": "food",
-   "scene": "conveyor sushi restaurant (kaiten-zushi), green-tea hot-water tap at the seat",
-   "rule": "The little tap at your seat is hot water for green tea — not a sink for washing your hands.",
-   "narration": "You wash your hands under the little tap at your seat. Then the whole restaurant knows — that tap is very hot water for green tea, not a sink.",
-   "title": "POV: your first conveyor sushi in Japan",
-   "used": "ep31_conveyor_sushi_tea"
-  },
-  {
-   "slug": "onsen",
-   "category": "etiquette",
-   "scene": "onsen bathhouse",
-   "rule": "Wash before you get in — and the towel never touches the bath.",
-   "narration": "You run in and jump straight into the bath. Wash first — in Japan you sit on the little stool and scrub before you soak.",
-   "title": "POV: your first onsen in Japan",
-   "used": null
-  },
-  {
-   "slug": "konbini_chicken",
-   "category": "food",
-   "scene": "konbini counter, heated hot-snack case by the register",
-   "rule": "The hot snacks by the register aren't self-serve — ask the clerk, or just point.",
-   "narration": "The chicken's right there — so you open the hot case and grab it yourself. In Japan, the hot snacks by the register aren't self-serve. Point, and the clerk serves it.",
-   "title": "POV: your first konbini in Japan",
-   "used": "ep34_konbini_chicken"
-  },
-  {
-   "slug": "yakiniku",
-   "category": "food",
-   "scene": "yakiniku restaurant, table grill with tongs and a plate of raw meat",
-   "rule": "At yakiniku you grill it yourself — but a few pieces at a time, with the tongs for raw meat, never your own chopsticks.",
-   "narration": "You tip the whole plate of meat onto the grill. The fire flares up — at yakiniku you grill it yourself, but a few pieces at a time, with the tongs. A piece of ice calms the fire down.",
-   "title": "POV: your first yakiniku in Japan",
-   "used": "ep35_yakiniku"
-  },
-  {
-   "slug": "sushi_ginger",
-   "category": "food",
-   "scene": "sushi counter",
-   "rule": "The pink ginger is a palate cleanser between pieces — not a topping for your sushi.",
-   "narration": "You pile the pink ginger on your nigiri. The chef freezes — ginger cleans your palate between pieces, it's not a topping.",
-   "title": "POV: your first sushi counter in Japan",
-   "used": "ep37_sushi_ginger"
-  },
-  {
-   "slug": "taxfree_bag",
-   "category": "retail",
-   "scene": "drugstore / Don Quijote tax-free counter",
-   "rule": "Never open the sealed tax-free bag — it stays sealed until you leave Japan.",
-   "narration": "You rip open the sealed tax-free bag. The clerk freezes — in Japan that bag stays sealed until you leave.",
-   "title": "POV: your first tax-free shopping in Japan",
-   "used": "ep38_taxfree_bag"
-  },
-  {
-   "slug": "gokart_redlight",
-   "category": "transit",
-   "scene": "Tokyo street, go-kart tour on public road",
-   "rule": "Street go-karts are real traffic — a red light means stop, even on a tour.",
-   "narration": "You drive your go-kart through the red light. Then the whole tour knows — on Tokyo streets, a go-kart is a car, and red means stop.",
-   "title": "POV: your first go-kart in Tokyo",
-   "used": "ep40_gokart_redlight"
-  },
-  {
-   "slug": "shrine_ladle",
-   "category": "etiquette",
-   "scene": "shrine entrance temizuya (purification fountain with wooden ladles)",
-   "rule": "The ladle never touches your lips — rinse your hands, then your mouth from your palm, and rinse the handle last.",
-   "narration": "You drink straight from the ladle. The miko freezes — the ladle never touches your lips. Rinse your hands, then your mouth from your palm.",
-   "title": "POV: your first shrine in Japan",
-   "used": "ep39_shrine_ladle"
-  },
-  {
-   "slug": "ekiben",
-   "category": "food",
-   "scene": "packed commuter train, then Shinkansen",
-   "rule": "Don't eat your ekiben on a packed rush-hour train — save it for the Shinkansen, where eating at your seat is normal.",
-   "narration": "You open your ekiben on a packed rush-hour train. Everyone stares — eating here is bad manners. Save it for the Shinkansen, where eating at your seat is normal.",
-   "title": "POV: your first ekiben in Japan",
-   "used": "ep41_ekiben"
-  },
-  {
-   "slug": "konbini_onigiri",
-   "category": "food",
-   "scene": "konbini entrance, then eating area",
-   "rule": "Don't rip the onigiri open like a bag of chips — pull tab 1 down the middle, then corners 2 and 3 out to the sides, so the seaweed stays crisp.",
-   "narration": "You rip your onigiri open at the door like a bag of chips. The seaweed goes soggy — pull tab 1 down the middle, then 2 and 3 out to the sides.",
-   "title": "POV: your first konbini onigiri in Japan",
-   "used": "ep42_konbini_onigiri"
-  },
-  {
-   "slug": "shinkansen_luggage",
-   "category": "transit",
-   "scene": "shinkansen carriage and ticket machine, large suitcase",
-   "rule": "Bags over 160 cm total need a seat with an oversized baggage area — book it at the ticket machine, or pay ¥1,000 on board.",
-   "narration": "You squeeze your giant suitcase into the aisle. The conductor stops you — oversized bags need their own space, booked at the ticket machine.",
-   "title": "POV: your first bullet train in Japan",
-   "used": "ep43_shinkansen_luggage"
-  },
-  {
-   "slug": "ryokan_tatami",
-   "category": "etiquette",
-   "scene": "ryokan room entry",
-   "rule": "Slippers stay off the tatami — step onto the mats in socks.",
-   "narration": "You walk onto the tatami in slippers. Everyone stares — in Japan the slippers stay at the room's little entry, and you step onto the mats in socks.",
-   "title": "POV: your first ryokan in Japan",
-   "used": "ep44_ryokan_tatami"
-  },
-  {
-   "slug": "temple_clap",
-   "category": "etiquette",
-   "scene": "Buddhist temple hall, incense burner and altar",
-   "rule": "At a Buddhist temple you don't clap — waft the incense smoke, palms together, pray in silence.",
-   "narration": "You clap at the temple like it's a shrine. Everyone freezes — at a Buddhist temple you don't clap. Waft the incense smoke, palms together, pray in silence.",
-   "title": "POV: your first temple in Japan",
-   "used": "ep45_temple_clap"
-  },
-  {
-   "slug": "food_street_dango",
-   "category": "food",
-   "scene": "busy Japanese food street, dango stall with paper lanterns and steam",
-   "rule": "Don't eat while walking on a busy food street — eat it by the stall, then walk on.",
-   "narration": "You eat your dango as you walk down a busy food street. Everyone stares — in Japan, eating while you walk is frowned on. Eat it by the stall, then walk on.",
-   "title": "POV: your first food street in Japan",
-   "used": "ep46_food_street_dango"
-  },
-  {
-   "slug": "ryokan_yukata",
-   "category": "etiquette",
-   "scene": "ryokan dining room, evening, guests in yukata",
-   "rule": "Yukata goes left over right — right over left is how the dead are dressed.",
-   "narration": "You walk into dinner in your yukata, feeling great — and the whole room freezes. In Japan, the yukata goes left over right. Right over left is for funerals.",
-   "title": "POV: your first ryokan in Japan",
-   "used": "ep47_ryokan_yukata"
-  },
-  {
-   "slug": "konbini_bento_heat",
-   "category": "food",
-   "scene": "konbini counter, bento and microwave by the register",
-   "rule": "At the konbini, say yes when the clerk asks to heat your bento — don't walk off and eat it cold.",
-   "narration": "You grab your bento at the konbini and walk off to eat it cold. The clerk freezes — she was about to heat it for you. Say yes when she asks.",
-   "title": "POV: your first konbini in Japan",
-   "used": "ep48_konbini_bento_heat"
-  },
-  {
-   "slug": "all_you_can_eat",
-   "category": "food",
-   "scene": "all-you-can-eat restaurant table, plates piling up",
-   "rule": "At an all-you-can-eat place, order a little at a time and finish every plate — leftovers can cost extra.",
-   "narration": "You order everything at once at the all-you-can-eat — and the whole table freezes. In Japan, leaving food you took is seen as wasteful, and some places charge extra for leftovers.",
-   "title": "POV: your first all-you-can-eat in Japan",
-   "used": "ep49_all_you_can_eat"
-  },
-  {
-   "slug": "taxi_door",
-   "category": "transit",
-   "scene": "Tokyo street at dusk, taxi stopped at the curb",
-   "rule": "Don't touch the taxi door — it opens by itself.",
-   "narration": "You grab the taxi door handle. The driver freezes — in Japan, taxi doors open by themselves. Step back, let it swing open, and slide in.",
-   "title": "POV: your first taxi in Japan",
-   "used": "ep50_taxi_door"
-  },
-  {
-   "slug": "gion_maiko",
-   "category": "etiquette",
-   "scene": "Gion stone-paved alley in Kyoto at dusk, machiya townhouses, glowing red paper lanterns",
-   "rule": "Don't stop, follow or photograph the maiko in Gion — they're on their way to work. Stay on the main street and let them pass.",
-   "narration": "You chase a maiko down the alley for a photo. In Gion, the geiko and maiko you see are on their way to work — don't stop them, don't follow them, don't photograph them.",
-   "title": "POV: your first geisha in Kyoto",
-   "used": "ep51_gion_maiko"
-  },
-  {
-   "slug": "sleeper_train_shower",
-   "category": "transit",
-   "scene": "sleeper train corridor at night, shower room door with a card reader",
-   "rule": "The shower room on a sleeper train needs a card — you cannot just walk in.",
-   "narration": "You try the shower room on the sleeper train without a card — and the whole corridor freezes. In Japan, the shower room needs a card. Get one first, then wash.",
-   "title": "POV: your first night on a sleeper train in Japan",
-   "used": "ep52_sleeper_train_shower"
-  },
-  {
-   "slug": "chopsticks_passing",
-   "category": "food",
-   "scene": "Japanese family dinner table at home, hot pot steaming in the middle",
-   "rule": "Never pass food chopstick to chopstick — set it on their plate and let them pick it up.",
-   "narration": "You pass the shrimp from your chopsticks to Grandma's chopsticks. Everyone freezes — chopstick to chopstick is how bones are picked up after a cremation.",
-   "title": "POV: your first family dinner in Japan",
-   "used": "ep54_chopsticks_passing"
-  },
-  {
-   "slug": "toilet_flush",
-   "category": "etiquette",
-   "scene": "Japanese public toilet, wall panel with a big red button and two flush buttons (large/small)",
-   "rule": "The big red button is the emergency call, not the flush. Use the large button for a big flush and the small one for a small flush.",
-   "narration": "You hit the big red button to flush. That red button is the emergency call — use the large button for a big flush and the small one for a small flush.",
-   "title": "POV: your first toilet in Japan",
-   "used": "ep53_toilet_flush"
-  },
-  {
-   "slug": "torii_pullups",
-   "category": "etiquette",
-   "scene": "Shrine approach in Japan, vermilion torii gate, stone lanterns, gravel path",
-   "rule": "Don't hang on, climb or lean on a torii — it's the border of sacred ground. Pause, bow slightly, then walk through.",
-   "narration": "You do pull-ups on the torii for a video. A torii marks the border of a shrine's sacred ground — don't hang on it, climb it or lean on it.",
-   "title": "POV: your first shrine in Japan",
-   "used": "ep55_torii_pullups"
-  },
-  {
-   "slug": "sushi_wasabi_ball",
-   "category": "food",
-   "scene": "sushi counter",
-   "rule": "Don't eat the wasabi mound — it's not matcha ice cream. A dab on the fish at most; the chef already put some inside.",
-   "narration": "You scoop the green mound and eat it like matcha ice cream. The chef freezes — that green ball is wasabi, and he already put some inside your sushi.",
-   "title": "POV: your first sushi counter in Japan",
-   "used": "ep56_sushi_wasabi_ball"
-  },
-  {
-   "slug": "ryokan_suitcase",
-   "category": "etiquette",
-   "scene": "Japanese ryokan room, tatami floor, hanging scroll (kakemono) on the wall, low wooden shelf beneath it",
-   "rule": "Never roll a suitcase across the tatami or park it under the hanging scroll — carry it in, and keep the scroll's space clear.",
-   "narration": "You roll your suitcase across the tatami and park it under the hanging scroll. The room freezes — wheels dent the tatami, and the scroll's space is sacred.",
-   "title": "POV: your first ryokan room in Japan",
-   "used": "ep57_ryokan_suitcase"
-  },
-  {
-   "slug": "kuchisake_onna",
-   "category": "events",
-   "scene": "lantern-lit Tokyo alley at night",
-   "rule": "When Kuchisake-onna asks if she is pretty, never say yes or no — call her average, then run.",
-   "narration": "She asks if she's pretty. Say yes, and the mask comes off. Say no, and the story ends badly either way. Call her average — so-so — and run while she thinks.",
-   "title": "POV: your first urban legend in Japan",
-   "used": "ep58_kuchisake_onna"
-  },
-  {
-   "slug": "sumo_dohyo",
-   "category": "etiquette",
-   "scene": "sumo hall dohyo ring, clay ring, green canopy, banners, gyoji referee",
-   "rule": "Never step onto the dohyo in sneakers — the ring is sacred; watch from your seat.",
-   "narration": "You step onto the ring in your sneakers for a selfie. The hall freezes — the dohyo is sacred ground, purified with salt. Watch from your seat.",
-   "title": "POV: your first sumo practice in Japan",
-   "used": "ep59_sumo_dohyo"
-  },
-  {
-   "slug": "shibuya_littering",
-   "category": "etiquette",
-   "scene": "Shibuya street",
-   "rule": "No bin in sight? Carry the can — never drop it in Shibuya; littering costs 2,000 yen on the spot.",
-   "narration": "No bin in sight, so you drop the can. In Shibuya, that costs 2,000 yen on the spot.",
-   "title": "POV: your first day in Shibuya",
-   "used": "ep60_shibuya_littering"
-  },
-  {
-   "slug": "miso_soup_spoon",
-   "category": "food",
-   "scene": "set-meal restaurant counter",
-   "rule": "No spoon for miso soup — lift the bowl with both hands and drink it straight.",
-   "narration": "You ask for a spoon with your miso soup. The waitress freezes — in Japan, the bowl is the spoon.",
-   "title": "POV: your first miso soup in Japan",
-   "used": "ep61_miso_soup_spoon"
-  }
- ]
+  "_note": "UPDATE 2026-12-09 ~20:30 JST (night slot): fresh scan of @thejapanlogic (latest 10): NO new POV since the 10:30 scan — latest still the capsule-hotel POV (2026-12-08 17:01 JST). Capsule #67 EXPLODED: 1,052 -> 27,075 likes (0.22x, 87 comments) in ~27h — late breakout confirmed, Tier B reached. Zen garden #65: 12,770 -> 36,136 likes (0.29x) — Tier B confirmed, next candidate after capsule. Kuchisake-onna #62: 37,341 -> 40,763 (0.33x). Sumo #63: 11,967 -> 13,179 (0.11x). ep61 miso_soup_spoon POSTED at noon (Dgti8nfu_nB) — queue-block cleared. Tonight's production: ep62 capsule_hotel (stay, NEW topic, hook_library #67 near-copy; previous post ep61 is food, so category changes). Next candidates after capsule: #65 Zen garden (etiquette), #54 Nozomi. UPDATE 2026-12-09 ~10:30 JST (PDCA): next production topic designated: capsule_hotel (stay, hook_library #67 near-copy — @thejapanlogic capsule-hotel alarm POV, posted 2026-12-08 17:01 JST, 1,052 likes at ~17.5h, the fastest designation-stage start of any recent watch copy, beating #58/#59/#62/#63/#65; new family: shared-space noise rule, NOT sacred-space violation — ep55 torii flopped at 227 Views and ep59 sumo is weak at 423 Views in 22.6h, so the sacred-space family is avoided for one slot). Production note: put the 2 am alarm plus the whole pod room waking in the first second, keep the explanation short (ep55 lesson). Queue-block rule still in force: NO new production until ep61 posts (noon slot retries post-feed with a fresh card; RC 3 connector-write lock blocked the morning attempt, stale card connector-attempt-03cd4a49... must NOT be approved). Next candidates after capsule: #65 Zen garden (12,770 likes, 0.10x, approaching Tier B), #54 Nozomi (0.64x Tier B). UPDATE 2026-12-09 ~06:15 JST (morning slot): ep61 miso_soup_spoon verification PASS (render-std 1st dispatch SUCCESS, motion audit PASS, 38.00s, payoff 19.4s/51.1%; opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + female voice ja-JP-NanamiNeural; audio mean -19.4dB). POSTING BLOCKED: 1st post-feed attempt was cut by an exec service restart and published nothing (verified not live); its approval card connector-attempt-03cd4a49... is STALE and still pending — approving it publishes nothing (ep51/ep52 precedent), do NOT approve it. Re-runs of post-feed fail with RC 3 'an equivalent connector write is already running for this request' (3 attempts, ~20 min apart) — the lock has not cleared. Noon slot must re-run post-feed for ep61 (fresh card) once the lock clears; NO new production until ep61 posts (queue-block rule). Next candidate: Zen garden #65 (watch) for the next non-food slot; #54 Nozomi (0.62x Tier B) stays a future candidate. UPDATE 2026-12-09 ~05:30 JST (morning slot): ep61 miso_soup_spoon IN PRODUCTION (food, NEW topic, hook_library #1 mechanics adapted; morning scan 05:24 JST: NEW @thejapanlogic POV Zen garden (2026-12-08 12:02 JST, 501 likes, 0.004x, hook_library #65 watch) — walking across raked gravel for a photo; sacred-space-violation family like torii/sumo, so NOT this slot (morning=food, previous two posts both etiquette). Kuchisake-onna #62 crossed Tier B (13,214 -> 35,690 likes, 0.29x, late breakout #27 confirmed); sumo #63 now 10,950 likes (0.088x, growing); onsen noren #61 23,586 (0.19x, Tier B, bathhouse-excluded); @dothisinjapan NEW Shinkansen seat-giving POV (2026-12-08 12:01 JST, 2 likes, watch) and #54 Nozomi 525 likes (0.62x Tier B maintained). Previous post ep60 is etiquette, so the category changes (food). Queue was empty (all 60 topics used; pour_beer/onsen retired). Zen garden #65 is the next non-food candidate. UPDATE 2026-12-08 ~20:51 JST (night slot): ep60 shibuya_littering POSTED https://www.instagram.com/reel/Dgr8GH4OJca/ (post_id 17923551342465709, caption verified exact match, single post, no duplicate) — post-feed published on approval, no approval wait this time; motion audit PASS, 38.08s, payoff 19.4s/50.9%. Queue is empty again (all 60 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. Next candidate: TBD by 2026-12-09 PDCA (watch: #54 Nozomi 0.62x Tier B, #61 onsen noren 0.19x Tier B but bathhouse-excluded). UPDATE 2026-12-08 ~20:50 JST (night slot): ep60 shibuya_littering verification PASS (render-std 2nd dispatch after 1 rework: shout bubble moved off the speaker's eye; motion audit PASS, 38.08s, payoff 19.4s/50.9%; opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + female voice ja-JP-NanamiNeural). Posting pending approval. UPDATE 2026-12-08 ~20:30 JST (night slot): ep60 shibuya_littering IN PRODUCTION (etiquette, hook_library #64 near-copy; night scan 20:24 JST: no NEW @thejapanlogic POV, latest still sumo 2026-12-07 17:03 JST now 7,840 likes; #62 kuchisake-onna now 28,910 likes (0.24x, Tier B crossed); #61 onsen noren 22,570 (0.19x, Tier B) but bathhouse-excluded; @dothisinjapan no new POV, #64 Shibuya littering now 32 likes. Previous post ep59 is etiquette, so the category repeats this once (copy-first priority, same precedent as ep35/ep45/ep58). Queue was empty (all 59 topics used; pour_beer/onsen retired). UPDATE 2026-12-08 ~13:05 JST (noon slot): ep59 sumo_dohyo POSTED https://www.instagram.com/reel/Dgq-TH7OlMs/ (post_id 18423846283087719, caption verified exact match, single post, no duplicate) — post-feed published on approval, no approval wait this time; motion audit PASS, 38.02s, payoff 19.4s/51.0%. Queue is empty again (all 59 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. Next candidate: Shibuya littering (hook_library #64, @dothisinjapan). (etiquette, hook_library #63 near-copy; noon scan 11:26 JST: no NEW @thejapanlogic POV, latest still sumo 2026-12-07 17:03 JST now 1,654 likes; no new @dothisinjapan POV, latest still Shibuya littering #64). Previous post ep58 is events, so the category changes. Queue was empty (all 58 topics used; pour_beer/onsen retired). UPDATE 2026-12-08 ~08:10 JST (morning slot): ep58 kuchisake_onna POSTED https://www.instagram.com/reel/Dgqo73uuigc/ (post_id 18122926165981182, caption verified exact match, single post, no duplicate) — 1st post-feed attempt was cut by an exec service restart and published nothing (verified not live, no pending card); the re-run published on approval but with an EMPTY caption because /tmp/ep58_caption.txt was lost in the restart (same empty-caption pattern as ep41/ep44); caption was set afterwards via edit-post (shell $() substitution dropped the multi-line caption — fixed by passing it via Python subprocess) and verified exact match. Motion audit PASS, 38.03s, payoff 19.4s/51.0%. Queue is empty again (all 58 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. UPDATE 2026-12-08 ~06:15 JST (morning slot): ep58 kuchisake_onna verification PASS (render-std 2nd dispatch; motion audit PASS, 38.03s, payoff 19.4s/51.0%; opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + female voice ja-JP-NanamiNeural; 1st dispatch failed on s3 overrun assert, s1/s3 shortened). Posting pending approval. UPDATE 2026-12-08 ~05:30 JST (morning slot): ep58 kuchisake_onna IN PRODUCTION (events, hook_library #62 near-copy; morning scan 05:25 JST: NEW @thejapanlogic POV Kuchisake-onna urban legend posted 2026-12-07 12:02 JST, 788 likes, 21 comments — 'Am I pretty? Say yes or no, ends badly; call her average and run'. @dothisinjapan: no new POV (latest 2026-12-06 16:04 ryokan onsen, 58 likes, bathhouse-excluded; bonenkai 119, bus 258, Nozomi 517 likes 0.63x Tier B maintained). Previous post ep57 is etiquette, so the category changes (events). Queue was empty (all 57 topics used; pour_beer/onsen retired). #61 onsen noren now 18,611 likes (0.15x, Tier B threshold crossed but bathhouse-excluded); #60 wasabi ball 20,073 likes; #59 torii 17,379; #58 chopsticks 69,414 (0.57x). UPDATE 2026-12-07 ~20:42 JST (night slot): ep57 ryokan_suitcase POSTED https://www.instagram.com/reel/18012982247782920/ (post_id 18012982247782920, caption verified exact match, single post, no duplicate) — post-feed published immediately, no approval wait this time; motion audit PASS, 38.00s, payoff 19.4s/51.1%. Queue is empty again (all 57 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. UPDATE 2026-12-07 ~20:30 JST (night slot): ep57 ryokan_suitcase IN PRODUCTION (etiquette, hook_library #57 Tier B near-copy; night scan 20:24 JST: no NEW @thejapanlogic POV today, latest still 2026-12-06 17:04 onsen noren #61 now 12,100 likes, bathhouse-excluded; #60 wasabi ball 9,842 likes, #58 chopsticks 67,856 likes Tier B confirmed). Previous post ep56 is food, so the category changes. UPDATE 2026-12-07 ~13:00 JST (noon slot): ep56 sushi_wasabi_ball POSTED https://www.instagram.com/reel/DgohHGOs-h7/ (post_id 18648360658022668, caption verified exact match, 40.55s). DUPLICATE: a second identical reel also went live, https://www.instagram.com/reel/DgohHNnseja/ (post_id 18064504748798527, same video + caption) — the 1st post-feed attempt was cut by an exec service restart and published belatedly, so the retry posted again (ep46/ep54 precedent). CLI cannot delete posts; the duplicate needs the user's deletion in the app (KEEP DgohHGOs-h7). Note: the morning approval card (connector-attempt-729d1639...) was Allowed at 12:57 JST but its process was already dead, so it published nothing; the noon re-run issued the fresh card that published. Previous post ep55 is etiquette, so the category changes (food). Next production: ryokan_suitcase (hook_library #57 Tier B near-copy, @dothisinjapan) for the next production slot. UPDATE 2026-12-07 ~05:30 JST (morning slot): ep56 sushi_wasabi_ball POSTED https://www.instagram.com/reel/DgohHGOs-h7/ (post_id 18648360658022668, caption verified exact match) — post-feed published on approval, no approval wait this time; motion audit PASS, 40.55s, payoff 19.4s/47.8%. DUPLICATE: a second identical reel also went live, https://www.instagram.com/reel/DgohHNnseja/ (same video + caption, created at the same second) — the 1st post-feed attempt was cut by an exec service restart and apparently published anyway, but the posts API lag hid it at the pre-retry check; the re-run published again. CLI cannot delete posts; the duplicate needs the user's deletion in the browser (KEEP DgohHGOs-h7). Total posts now 56 (incl. the ep11 duplicate and the ep54 duplicate, both still awaiting user deletion). Queue is empty again (all 56 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan.  morning scan 05:24 JST: NEW @thejapanlogic POV sushi wasabi ball posted 2026-12-06 12:02 JST, 603 likes, 0.005x, watch — 'ate the green ball like matcha ice cream'. Distinct from ep28 sushi_wasabi (don't stir wasabi into soy sauce) — different rule, same chopsticks_rice vs chopsticks_passing precedent. Copy-first rule; morning slot is food so no category conflict. Previous post ep55 is etiquette, so the category changes. @dothisinjapan NEW: bonenkai kanpai (2026-12-05 17:02 JST, 106 likes) and bus stand-up-early (2026-12-05 12:02 JST, 252 likes) — both watch only, not designated. #54 Nozomi 512 likes (0.62x Tier B) and #57 suitcase 246 likes (0.30x Tier B) maintained — future candidates. #58 chopsticks now 62,786 likes (0.52x Tier B); #59 torii 14,173 (0.12x); #55 toilet 13,134 (0.11x); #56 onsen swim trunks 6,693 (0.06x, production-excluded). Queue was empty (all 55 topics used; pour_beer/onsen retired). UPDATE 2026-12-06 ~21:10 JST (night slot): ep55 torii_pullups POSTED https://www.instagram.com/reel/DgmxhznOVCg/ (post_id 17918834142506841, caption verified exact match, single post, no duplicate) — post-feed published immediately, no approval wait this time; motion audit PASS, 39.39s, payoff 19.4s/49.3%. Queue is empty (all 55 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. UPDATE 2026-12-06 ~21:00 JST (night slot): ep55 torii_pullups IN PRODUCTION (etiquette, hook_library #59 near-copy; render-std 1st dispatch PASS, 39.39s, payoff 19.4s/49.3%, motion audit PASS, opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + female miko voice ja-JP-NanamiNeural). Posting pending approval. Previous post ep54 is food, so the category changes. Queue is empty again (all 55 topics used; pour_beer/onsen retired) — next production needs a new breakout copy or a new topic from a fresh competitor scan. UPDATE 2026-12-06 ~12:55 JST (noon slot): ep54 chopsticks_passing POSTED https://www.instagram.com/reel/Dgl76ejuZpe/ (post_id 17897798283437609, caption verified exact match) — queue-block rule: noon slot posted the morning's verification-PASS episode instead of new production. DUPLICATE: a second identical reel also went live, https://www.instagram.com/reel/Dgl76Pkuhpe/ (post_id 18123048740058599, same video + caption, created 1s later) — the 1st post-feed attempt was cut by an exec service restart and apparently published anyway; the re-run published again. CLI cannot delete posts; the duplicate needs the user's deletion in the browser (KEEP Dgl76ejuZpe). Total posts now 55 (incl. the ep11 duplicate). Next production: torii_pullups (hook_library #59) for the next slot. Competitor scan ~11:30 JST: no NEW @thejapanlogic POV; #58 chopsticks 792 -> 25,004 likes (0.21x, Tier B — late breakout #26); #59 torii pull-ups 689 -> 4,904 likes (0.043x); #56 onsen swim trunks 5,644 -> 6,145 (production-excluded). Next @thejapanlogic POV expected ~12:02 JST today. UPDATE 2026-12-06 ~10:30 JST (PDCA): NEW topic torii_pullups (etiquette) added and designated for the next production slot AFTER ep54 posts (queue-block rule) — near-copy of the @thejapanlogic torii pull-ups POV (posted 2026-12-05 17:03 JST, 689 likes, 0.006x, hook_library #59 watch; 47.83s). Queue is empty (all 54 topics used; pour_beer/onsen retired). Designation-stage start is on par with #58 chopsticks (792 likes), which has since surged 792 -> 16,415 likes (0.14x) in ~22h — late-breakout candidate #25, validating the watch-copy move once more. Previous post ep54 is food, so the category changes. Shrine exterior is producible (ep39 precedent); unlike ep45 temple_clap (Reels skip rate 51.6%, Average watch time 6.9s — worst on record), this is a visible physical violation gag, ep39-style. #54 Nozomi (491 likes, 0.62x) and #57 suitcase (240 likes, 0.30x) stay as future Tier B candidates; #56 onsen swim trunks (6,027 likes, 0.05x) stays production-excluded (bathhouse). ALSO: toilet_flush entry added as a bookkeeping catch-up — it was produced/posted as ep53 on 2026-12-05 but was never added to topics.json. UPDATE 2026-12-06 ~05:30 JST (morning slot): ep54 chopsticks_passing IN PRODUCTION (food, hook_library #58 near-copy; morning scan 05:24 JST: NEW @thejapanlogic POV family-dinner chopsticks-passing posted 2026-12-05 12:03 JST, 792 likes, 0.007x, watch status — copy-first rule, same as yakiniku/fried-chicken watch copies; @thejapanlogic followers 112,742 -> 117,231; #55 toilet 11,112 likes, 0.095x; #56 onsen swim trunks 5,644, 0.048x, bathhouse-excluded; @dothisinjapan #54 Nozomi 478 likes, 0.62x and #57 suitcase 223 likes, 0.29x, both Tier B — future candidates; NEW @dothisinjapan bus POV (2026-12-05 12:02 JST, 9 likes) watch only. Previous post ep53 is etiquette, so the category changes to food. Distinct from ep16 chopsticks_rice (upright chopsticks) — different rule.) UPDATE 2026-12-05 ~20:48 JST (night slot): ep53 toilet_flush POSTED 2026-12-05 ~20:48 JST (https://www.instagram.com/reel/DgkNRFZvwK0/, post_id 18118694663034026, caption verified exact match, single post, no duplicate) — post-feed published immediately, no approval wait this time; motion audit PASS, 39.16s. First render-std attempt failed on s3 overrun (6.71 > 6.55); s3 shortened to \"Flush is nagasu.\" and 2nd dispatch succeeded. Known imperfections: freeze clip attendant turns away ~1s (not a stare-freeze), hair black vs brown between beats. Queue cleared (ep51 + ep52 + ep53 all live). Next production: morning slot 2026-12-06 — rescan @thejapanlogic; @dothisinjapan #54 Nozomi (0.434x) and #57 suitcase (0.216x) are Tier B candidates. UPDATE 2026-12-05 ~20:40 JST (night slot): ep53 toilet_flush IN PRODUCTION (hook_library #55 near-copy; night scan 20:24 JST: #55 toilet 3,464 -> 8,463 likes, 0.073x, 2.4x in ~10h; no NEW @thejapanlogic POV at the expected ~12:02 JST today, latest still 2026-12-04 17:04 onsen swim trunks #56, now 4,224 likes, 0.036x, bathhouse-excluded; @dothisinjapan #54 Nozomi 72 -> 337 likes, 0.434x, and #57 suitcase 29 -> 168 likes, 0.216x, both crossed Tier B — future candidates, not tonight. Previous post ep52 is transit, so the category changes to etiquette.) UPDATE 2026-12-05 ~14:16 JST (noon slot): ep52 sleeper_train_shower POSTED 2026-12-05 ~14:16 JST (https://www.instagram.com/reel/DgjgaKSut9x/, post_id 18359731789168362, caption verified exact match, single post, no duplicate) — approval took ~109 min after the 12:27 re-run. Queue FULLY cleared (ep51 + ep52 both live). Next production: toilet_flush (hook_library #55 near-copy) for the next production slot. UPDATE 2026-12-05 ~12:27 JST (noon slot): ep52 post-feed 1st attempt DIED in a runtime restart (~12:26 JST) with no confirmed result — exec log empty, ep52 verified NOT live (latest post still ep51), old approval card (connector-attempt-9709ff24…) still pending but its process is dead so approving it publishes nothing. post-feed RE-RUN at ~12:27 JST with a fresh card; verify live once approved. If this also times out, the night slot must re-run post-feed for ep52 again. UPDATE 2026-12-05 ~11:44 JST (noon slot): ep51 gion_maiko POSTED 2026-12-05 ~11:44 JST (https://www.instagram.com/reel/DgjO_fPuLwd/, post_id 17872870203658151, caption intact, single post, no duplicate) — approval granted ~11:44 JST, queue-block partially cleared. ep52 sleeper_train_shower post-feed RE-RUN at ~11:44 JST, fresh approval card pending (connector-attempt-9709ff24…); post it once approved, verify live, then the queue is clear and the next production is toilet_flush (hook_library #55). UPDATE 2026-12-05 ~11:30 JST (noon slot): ep51 post-feed RE-RUN at 11:27 JST — fresh approval card issued (connector-attempt-9180ce20…), process alive and awaiting user approval. ep51 still NOT live (latest post ep50). If this times out again (~25 min), the night slot must re-run post-feed for ep51 again — do NOT approve the stale card, it publishes nothing. ep52 follows only after ep51 goes live (restore engine/out/ep52_sleeper_train_shower/next.json to engine/out/next.json first; ep51 caption saved at hidden_files/ep51_caption.txt). NO new production this slot (queue-block). Competitor re-scan ~11:30 JST confirms the 10:30 PDCA findings: toilet POV #55 now 4,023 likes (was 3,464 at 10:30) — toilet_flush already designated as next production topic; onsen swim-trunks #56 now 1,366 likes (watch only, bathhouse excluded); @dothisinjapan ryokan-suitcase #57 now 29 likes (was 7). Next @thejapanlogic POV expected ~12:02 JST today; re-scan at the night slot. UPDATE 2026-12-05 ~06:00 JST: ep51 post-feed process timed out after 25 min waiting on the approval card (subprocess TimeoutExpired) and died; ep51 still NOT live (latest post still ep50). The approval card (connector-attempt-2ea52b) remains pending, but approving it now will not publish anything because the process is dead — same pattern as yesterday's 22:26 approvals. The noon run must re-run post-feed for ep51 (fresh card) and verify live before touching ep52. PDCA 2026-12-05 morning: fresh scan 05:24 JST — no NEW @thejapanlogic POV (latest still 2026-12-03 17:03 JST yukata #52, now 75,357 likes, 0.66x; #51 maiko 24,499 likes, 0.21x, Tier B; #49 all-you-can-eat 34,032, 0.30x; #47 dango 48,128, 0.42x; followers 112,742 -> 114,536). NEW @dothisinjapan POV: Nozomi New Year all-reserved (2026-12-04 12:02 JST, 6 likes, hook_library #54 watch) — gag shape close to ep23 but rule differs (seasonal all-reserved + stand in the deck); watch only, not designated. Queue-block rule applies: ep51 gion_maiko (38.14s, verification-PASS) and ep52 sleeper_train_shower (38.98s, verification-PASS) are both still unposted — both post-feed approvals were granted 2026-12-04 22:26 JST but the runs had already ended so neither published. This run re-ran post-feed for ep51 (new approval card issued); ep52 follows after ep51 goes live. NO new production this slot. Note: ep51's caption was reconstructed from the template + the morning run's approval-history first line ('Chase her for the photo or let her pass') because next.json had been overwritten by ep52 at noon; ep52's next.json is backed up at engine/out/ep52_sleeper_train_shower/next.json — restore it before posting ep52. Next @thejapanlogic POV expected ~12:02 JST today; re-scan at the noon slot. PDCA 2026-12-04 noon: ep52 sleeper_train_shower POSTED-PENDING — produced + verification PASS (motion audit PASS, 38.98s, payoff at 19.4s/49.8%, opening 0s/2s/4s frame pairs confirm character + background motion; JP/EN bubble + male conductor voice ja-JP-KeitaNeural). Render-std succeeded on the 3rd dispatch (1st: s3 overrun 6.91>6.55; 2nd: s3 6.67>6.55 after shortening s3 — root cause was s1 TTS 2.91s pushing the narration chain; 3rd: s1 shortened to a single sentence, 1.85s, s3 ends 6.17 PASS). Endcard SHOWER CARD / SIX MINUTES overflows the stamp ring the same way as ep50/ep51 (accepted precedent). Post-feed attempted 12:03 JST; Instagram approval card pending (ep51's morning approval is also still pending) — post goes live on user approval; verified NOT live yet (latest post still ep50). PDCA 2026-12-04 noon: ep52 sleeper_train_shower produced for the noon slot (transit, hook_library #50 watch) — near-copy of the @dothisinjapan sleeper-train shower POV (90 likes, 0.12x, still below Tier B but the only un-copied watch entry showing growth). Previous post ep51 is etiquette, so the category changes. ep51 (morning slot, #51 copy) is produced and verification-PASS, posting still pending the Instagram approval card. Queue for the Japan POV format (see ../FORMAT.md, ../TOPICS.md and ../marketing/strategy.md). Ordered by competitor-data priority (2026-11-15 PDCA: POV food/safety/retail rules win; see strategy.md). Each topic has a category; the daily run picks by time-slot rotation (morning=food, midday=retail/money/arrival, night=transit/safety) and never repeats a category within the same day. Set \"used\" to the episode id when produced. Fields: slug / category / scene / rule (the counter-intuitive one-liner the first narration line must state) / narration / title (the top label). PDCA 2026-11-20: transit deprioritized to the end of the queue (48h median 196 vs food 1,458, <60% of best for 4 cycles — cut rule). Tonight's night slot (2026-11-20 21:30 JST) = slurp_noodles (food) as the experiment slot, NOT train_silence. PDCA 2026-11-21: today's noon slot (12:30 JST) = matsuri_garbage (events) as the near-copy of thejapanlogic park-bottle breakout (4,446 -> 16,034 likes in a day, hook_library #26; adapt the park-bottle hook to the matsuri_garbage topic). Night slot stays FOOD (experiment verdict: ep18 slurp_noodles 963 Views at 21.7h with 12 likes is the best night-slot result yet, vs transit best 440; the night problem was category, not time) — tonight's night slot (21:30 JST) = pour_beer (food, the only unused food topic). PDCA 2026-11-22 morning: pour_beer is UNPRODUCIBLE — its freeze/payoff clip generation was refused by the media tool on 2026-11-21 night and again on the 2026-11-22 morning retry; morning slot switched to oshibori (ep21, etiquette fallback per daily.md). pour_beer stays used=null; do not spend further runs on its clips. PDCA 2026-11-22: today's noon slot (12:30 JST) = sumimasen (conversation) as the near-copy of the thejapanlogic izakaya-sumimasen breakout (348 -> 38,887 likes in a day, hook_library #28; adapt its hook — waiting silently while the server never comes, then call out sumimasen). Yesterday's 'hold off' on sumimasen is overturned by the breakout, as with e-gate/chopsticks/park-bottle before it. Night slot (21:30 JST) = shinkansen_seat (transit, NEW topic added today) as the near-copy of the bullet-train reserved-seat breakout (3,659 -> 11,853 likes, hook_library #27) — experiment slot: tests whether a proven transit breakout copy can beat our transit 48h median (318 Views, 22% of food). pour_beer stays retired (unproducible); food has no unused producible topic left, so the night experiment uses transit this once. PDCA 2026-11-23: next new production = maid_cafe (events, NEW topic added today) as the near-copy of the thejapanlogic maid-cafe breakout (12,515 likes in ~5h, hook_library #30; adapt its hook — photo of the maid forbidden, cheki on the menu). Produce it in the first open production slot AFTER ep21 (oshibori) and ep22 (sumimasen) are posted — both are verification-PASS and waiting on approval, and ep24 already went out ahead of them, so do NOT produce another new episode while they are still unposted (queue-block rule: no new production until the two pending episodes clear). Nara deer crackers (hook_library #31, 9,484 likes, 0.18x) is the following candidate. ep23 verdict: the transit experiment worked — shinkansen_seat reached 1,240 Views at 13.7h, 3.9x the transit 48h median (318); a proven transit breakout copy CAN beat the transit cut, so transit stays in rotation only as a breakout copy, never as a cold topic. PDCA 2026-11-23 noon: ep22 sumimasen POSTED 2026-11-23 11:35 JST (https://www.instagram.com/reel/DgEUXdKDl0s/) — queue-block partially cleared. ep21 oshibori is STILL unposted, so maid_cafe production stays blocked until ep21 clears; night slot 2026-11-23 should take ep21 (verification-PASS) rather than producing new. PDCA 2026-11-23 night: ep21 oshibori POSTED 2026-11-23 ~20:26 JST (https://www.instagram.com/reel/DgFRLtgidqW/) — queue-block fully cleared; maid_cafe production unblocked for the next production slot. PDCA 2026-11-24 morning: ep25 maid_cafe POSTED 2026-11-24 06:03 JST (https://www.instagram.com/reel/DgGTO2qj9Tz/) — near-copy of thejapanlogic maid-cafe breakout (hook_library #30). Next new production candidate: Nara deer crackers (hook_library #31, 9,484 likes, 0.18x). PDCA 2026-11-24: today's noon slot (12:30 JST) = solo_ramen_booth (food, NEW topic, near-copy of thejapanlogic solo ramen booth breakout — 12,362 likes in ~22h, hook_library #32; adapt the #32 hook). It jumps ahead of deer crackers (#31, next candidate — night slot 2026-11-24 if the noon production clears, else the next unproduced breakout copy). PDCA 2026-11-24 noon: ep26 solo_ramen_booth produced for the noon slot (near-copy of thejapanlogic solo ramen booth breakout, hook_library #32); payoff clip generation failed upstream (503) — payoff reuses the waiting clip so every beat stays a real clip. Next candidate: deer crackers (hook_library #31) for the night slot. PDCA 2026-11-24 night: ep27 deer_crackers POSTED 2026-11-24 21:41 JST (https://www.instagram.com/reel/DgH3wGYD03q/) — near-copy of thejapanlogic Nara deer crackers breakout (hook_library #31). Next candidate: TBD by 2026-11-25 PDCA (unused: train_silence / escalator_side / bus_pay — transit, cut rule applies; a new breakout copy is preferred). PDCA 2026-11-25 morning: ep28 sushi_wasabi (food, NEW topic) as the near-copy of the thejapanlogic sushi counter wasabi breakout (497 -> 67,590 likes, 1.07x followers, hook_library #33, late breakout #9). Food has no unused producible topic left (pour_beer retired), so the morning slot takes this new breakout copy; previous post ep27 was events, no clash. PDCA 2026-11-25: today's noon slot (12:30 JST) = udon_self_service (food, NEW topic added today) as the near-copy of the thejapanlogic udon self-service breakout (506 -> 17,297 likes, 0.27x, hook_library #34, late breakout #10; adapt the #34 hook — serving yourself straight from the kitchen, then THE RIGHT WAY: tray, order at the counter, tempura with tongs, pay at the end, return the tray). Morning slot is ep28 sushi_wasabi (already produced, verification-PASS, awaiting posting). Food is the only category with an unused producible topic left; transit stays cut except as breakout copies. PDCA 2026-11-25 noon: ep29 udon_self_service POSTED 2026-11-25 (https://www.instagram.com/reel/DgJgC71p8TN/) — near-copy of thejapanlogic udon breakout, hook_library #34. Next candidate: TBD by 2026-11-25 night PDCA (unused: train_silence / escalator_side / bus_pay — transit, cut rule applies; pour_beer retired; a new breakout copy is preferred). PDCA 2026-11-25 night: ep30 train_silence (transit) produced for the night slot (hook_library #24 mechanics) — previous post ep29 is food, so the category changes; no new transit breakout copy was available tonight (newest breakout is conveyor-sushi tea tap #35, food). Next candidate: conveyor_sushi_tea (food, NEW topic, near-copy of thejapanlogic tea-tap breakout 540 -> 14,490 likes, hook_library #35) for the next food slot. PDCA 2026-11-25 night: ep30 train_silence POSTED 2026-11-25 ~20:45 JST (https://www.instagram.com/reel/DgKdApUPTK0/) — transit, hook_library #24 mechanics. Next candidate: conveyor_sushi_tea (food, hook_library #35) for the next food slot. PDCA 2026-11-26 morning: ep31 conveyor_sushi_tea produced for the morning slot (food, hook_library #35); previous post ep30 is transit, so the category changes. Next candidate: TBD by 2026-11-26 PDCA (unused: escalator_side / bus_pay — transit, cut rule applies; pour_beer retired; a new breakout copy is preferred). PDCA 2026-11-26: NEW topic onsen (etiquette) added — near-copy of the thejapanlogic onsen breakout (59,024 likes at scan, 99,802 now, hook_library #21 Tier B, 1.46x followers); the only adaptable library breakout never copied, and the queue has no producible food left (pour_beer retired; escalator_side / bus_pay are cut transit). Designated as the next production AFTER ep31 posts (queue-block rule: no new production while ep31 is unposted). Escalator POV (thejapanlogic, 2026-11-25 17:02 JST, 494 likes) is watch-only — escalator_side stays unused until it breaks out. PDCA 2026-11-26 noon: ep31 conveyor_sushi_tea POSTED 2026-11-26 ~11:28 JST (https://www.instagram.com/reel/DgMDM1NuCSP/) — queue-block cleared; post approval was granted 09:05 JST but the morning run's wait had expired, so the noon run re-ran the identical approved post-feed command (first attempt interrupted by an exec service restart — verified not live before retrying; second attempt RC 0). onsen production attempted in the noon slot and ABANDONED: its freeze frame (f1) and freeze clip were both refused by the media tool, so the opening beat cannot be a real clip and the episode cannot meet the all-animation rule. onsen is RETIRED like pour_beer; do not spend further runs on its clips. Partial assets (frames f2-f9, clips chapter/accept/shout/waiting/payoff) remain untracked under engine/episodes/ep32_onsen_frames|_clips. No producible unused topic remains (escalator_side / bus_pay are cut transit; escalator POV watch-only 494 likes, no breakout) — the next production needs a new breakout copy or a new topic from a fresh competitor scan (PDCA to decide). PDCA 2026-11-26 night: ep33 escalator_side (transit) produced for the night slot — near-copy of the thejapanlogic escalator breakout (494 -> 11,067 likes, 0.16x, hook_library #36, late breakout #12); the escalator POV was watch-only at the morning scan and broke out the same day. Previous post ep31 is food, so the category changes. Unused left: bus_pay (transit, cut rule applies). PDCA 2026-11-27 morning: ep34 konbini_chicken (food, NEW topic) produced for the morning slot as the near-copy of the thejapanlogic konbini fried chicken POV (posted 2026-11-26 12:02 JST, 423 likes at ~17h, watch status — late-breakout pattern; hook_library #37). Previous post ep33 is transit, so the category changes. No producible food topic was left (pour_beer / onsen retired as unproducible). Unused left: bus_pay (transit, cut rule applies). PDCA 2026-11-27: new topic yakiniku (food) added and designated for today's noon slot (12:30 JST) — near-copy of the thejapanlogic yakiniku POV (newest post, 677 likes at scan, 0.0096x, hook_library #38 watch; grill-it-yourself rule, same Tier A template). Queue had no producible food topic left (pour_beer / onsen retired as unproducible; bus_pay is transit under the cut rule). Previous post ep34 is food, so the category repeats this once — the copy-first rule takes priority over the no-repeat rule for this slot. PDCA 2026-11-27 noon: ep35 yakiniku produced for the noon slot (near-copy of the thejapanlogic yakiniku POV, hook_library #38); previous post ep34 is food, so the category repeats this once — the copy-first rule takes priority over the no-repeat rule for this slot. Unused left: bus_pay (transit, cut rule applies). PDCA 2026-11-27 night: ep36 bus_pay produced/posted, hook #24 mechanics, previous post ep35 food so category changes. PDCA 2026-11-28 morning: fresh scan — no NEW @thejapanlogic POV since yakiniku (2026-11-26 17:04 JST); newest post is a non-POV 'Comment HOW' promo. Watch entries #37 fried chicken (4,005 -> 10,787 likes, 0.15x) and #38 yakiniku (677 -> 29,953 likes, 0.42x) both broke out late and are upgraded to Tier B — both already copied (ep34/ep35). Queue has no unused producible topic left, so the morning slot (food) takes NEW topic sushi_ginger (food) — same sushi-counter setting as hook_library #33 (wasabi), different rule; hook adapts #33 mechanics. Next candidate: TBD by 2026-11-28 PDCA (watch for the next @thejapanlogic POV, expected ~12:02 JST). PDCA 2026-11-28: new topic taxfree_bag (retail) added and designated for today's noon slot (12:30 JST). Queue had no unused producible topic left (pour_beer/onsen retired) and no new competitor breakout to copy; retail 48h median 1,456 is second-strongest and fits the noon slot. Hook adapts hook_library #1/#24 mechanics (immediate visible mistake in the first second + freeze + WRONG WAY -> RIGHT WAY), the same family as ep36 bus_pay, the fastest starter in account history (1,618 Views at 13.8h). Next @thejapanlogic POV expected ~12:02 JST today; re-scan it as the night-slot candidate. PDCA 2026-11-28 noon: ep38 taxfree_bag produced for the noon slot (retail, hook_library #1/#24 mechanics); previous posted ep36 is transit; ep37 sushi_ginger (food) produced this morning, verification-PASS, still unposted. PDCA 2026-11-28 night: ep38 taxfree_bag POSTED 2026-11-28 20:26 JST (https://www.instagram.com/reel/DgSJKrwvE3Y/) — night slot took the pending verification-PASS episode instead of new production (queue-block rule); previous post ep37 is food, so the category changes (retail). Next candidate: TBD by 2026-11-29 PDCA (no unused producible topic left; new topic gokart_redlight added below as a provisional transit candidate after the street go-kart red-light POV crossed Tier B at 0.17x — marginal, replace if a stronger breakout appears; morning food slot has no topic yet). PDCA 2026-11-29 morning: fresh scan 05:24 JST — NEW @thejapanlogic POV: shrine ladle (temizuya), posted 2026-11-28 12:02 JST, 475 likes at scan (~17h, watch status, hook_library #40 watch). No unused producible food topic left (pour_beer/onsen retired); morning slot takes NEW topic shrine_ladle (etiquette) as the near-copy of the newest competitor POV, per the copy-first rule (watch-status copies yakiniku/fried chicken broke out late). Previous post ep38 is retail, so the category changes. ep24 hatsumode_coins is a different shrine rule (bow/clap/coins), no duplication. gokart_redlight stays unused (transit, provisional). PDCA 2026-11-29: today's noon slot (12:30 JST) = gokart_redlight (transit, hook_library #39 Tier B) — the only producible unused topic in the queue; its source POV is a confirmed Tier B breakout (12,155 -> 18,548 -> 20,824 likes, 0.27x, still growing) and transit copies of proven breakouts work for us (ep36 bus_pay 1,618 Views at 13.8h, ep23 shinkansen 1,240 at 13.7h) while cold transit does not (ep30 216, ep04 176). Night slot (21:30 JST): wait for thejapanlogic's next POV (expected ~12:02 JST today) and re-scan it as the night candidate. Also note: ep38 taxfree_bag set new account records at 14.1h — Average watch time 16.0s and Reels skip rate 18.7%, both best ever; retail's 48h median (1,460) now exceeds food's (1,422), and ep38 is the fastest retail start yet. PDCA 2026-11-29 noon: ep40 gokart_redlight produced for the noon slot (transit, hook_library #39). PDCA 2026-11-29 night: ep40 gokart_redlight POSTED 2026-11-29 ~20:26 JST (https://www.instagram.com/reel/DgUt6rOuFFb/) — night slot took the pending verification-PASS episode instead of new production (queue-block rule); the noon post-feed attempt had been cut by a session break and retries were blocked by a connector-write lock (RC 3), which had cleared by the night slot. Previous post ep39 is etiquette, so the category changes (transit). Next candidate: TBD by 2026-11-30 PDCA — no unused producible topic remains (pour_beer/onsen retired); watch for thejapanlogic's next POV as the next breakout-copy candidate. PDCA 2026-11-30 morning: fresh scan 05:24 JST — NEW @thejapanlogic POV: ekiben (posted 2026-11-29 12:06 JST, 422 likes at ~17h, watch status, hook_library #41). No unused producible food topic left (pour_beer/onsen retired); morning slot (food) takes NEW topic ekiben as the near-copy, per the copy-first rule (watch-status copies yakiniku/fried chicken broke out late). Previous post ep40 is transit, so the category changes. Shrine ladle POV (#40) exploded to 265,482 likes (2.94x followers) — late breakout #16, our ep39 is its near-copy. PDCA 2026-11-30: NEW topic konbini_onigiri (food) added — near-copy of the thejapanlogic konbini onigiri POV (posted 2026-11-29 17:03 JST, 823 likes at ~17h, hook_library #42 watch; rip the wrapper like chips -> WRONG WAY -> pull tabs 1-2-3 -> RIGHT WAY). Designated as the next production AFTER ep41 posts (queue-block rule: no new production while ep41 is unposted; noon slot 2026-11-30 takes ep41). Queue has no other producible unused topic (pour_beer/onsen retired). PDCA 2026-11-30 night: ep42 konbini_onigiri produced for the night slot (food, hook_library #42) — near-copy of the thejapanlogic konbini onigiri POV (posted 2026-11-29 17:03 JST, 823 likes at ~17h, watch). ep41 ekiben posted 2026-11-30 ~18:24 JST, so the queue-block cleared; previous post ep41 is food, so the category repeats this once (copy-first rule priority, same precedent as ep35). PDCA 2026-11-30 noon: ep41 ekiben POSTED 2026-11-30 ~11:30 JST (https://www.instagram.com/reel/DgXEzwAz6SH/) — noon slot took the verification-PASS episode per the queue-block rule; previous post ep40 is transit, so the category changes (food). First post-feed attempt was cut by an exec service restart (verified not live before retrying); the retry posted with an empty caption (caption tmp file lost in the restart) and the caption was set afterwards via edit-post and verified live. Next production: konbini_onigiri (ep42, frames/spec/scripts already committed for the night slot). PDCA 2026-11-30 night: ep42 konbini_onigiri POSTED 2026-11-30 ~20:56 JST (https://www.instagram.com/reel/DgXWQRnTtPu/) — near-copy of the thejapanlogic konbini onigiri POV (hook_library #42). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female voice). Endcard lesson: line1 KONBINI ONIGIRI still overflows the stamp ring (builder fixed font 112) — same as ep40/ep41; keep endcard lines to 1-2 short words (e.g. ONIGIRI / PULL 1, 2, 3). No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-01 morning: fresh scan 05:24 JST — no NEW @thejapanlogic POV (latest still konbini onigiri 2026-11-29 17:03 JST; #42 now 20,053 likes, 0.21x -> Tier B; #41 ekiben 9,088 likes, 0.094x, watch continues). Queue had no unused producible topic (pour_beer/onsen retired), so the morning slot takes NEW topic shinkansen_luggage (transit) as the near-copy of the @dothisinjapan Shinkansen luggage POV (DgLV0rrtsXI, 2026-11-25, 2,126 likes / 664 followers = 3.2x, hook_library #43; mechanics from the #27 reserved-seat template). Previous post ep42 is food, so the category changes. Distinct from ep23 shinkansen_seat (wrong seat). PDCA 2026-12-01 morning: ep43 shinkansen_luggage POSTED 2026-12-01 ~07:06 JST (https://www.instagram.com/reel/18111893999631766/) — near-copy of the @dothisinjapan Shinkansen luggage POV (hook_library #43). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + male conductor voice). Reworks: s3 shortened by 0.01s (build assert), endcard lines shortened (ring overflow). No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-01: new topic ryokan_tatami (etiquette) added as near-copy of the thejapanlogic ryokan tatami-slippers POV (12,662 likes, 0.13x, hook_library #45 watch); designated for today's noon slot (12:30 JST) — queue had no unused producible topic left (pour_beer/onsen retired); #44 onsen-tattoo shares the retired onsen setting so watch only. Previous post ep43 is transit, so the category changes. PDCA 2026-12-01 noon: ep44 ryokan_tatami produced for the noon slot (etiquette, hook_library #45); previous post ep43 is transit, so the category changes. PDCA 2026-12-01 noon: ep44 ryokan_tatami POSTED 2026-12-01 ~12:30 JST (https://www.instagram.com/reel/DgZKTqSPcAN/) — etiquette, hook_library #45. Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female voice). Rework: s3/s5 shortened (build assert). Post went live with an empty caption (exec restart lost the caption tmp file, same as ep41) and the caption was set afterwards via edit-post and verified live. PDCA 2026-12-01 night: fresh scan 20:24 JST — NEW @thejapanlogic POV: temple (posted 2026-11-30 18:01 JST, 12,683 likes, 0.13x, hook_library #46 watch) — clapping at a temple like a shrine. Onsen-tattoo POV (#44) broke out to Tier B (5,027 -> 36,343 likes, 0.37x) but shares the retired onsen setting, so watch only. Night slot takes NEW topic temple_clap (etiquette) as the near-copy of #46 (copy-first rule takes priority over the transit/safety slot category and over the no-repeat rule — same precedent as ep35; previous post ep44 is etiquette). Queue had no unused producible topic (pour_beer/onsen retired). PDCA 2026-12-01 night: ep45 temple_clap POSTED 2026-12-01 ~21:30 JST (https://www.instagram.com/reel/DgZ5laqzVNX/) — near-copy of the thejapanlogic temple POV (hook_library #46). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female voice). Rework: f1 redrawn (first version showed praying hands instead of the clap). No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-02: ep46 food_street_dango は今朝レンダリング・検証PASS済みだが、10:40 JST時点でライブ投稿に未確認（posts API 45件に無し、投稿URLの記録も無し — 今朝のコミット題名「posted」は未確認）。昼枠（12:30 JST）は新規制作せず ep46 の投稿に充てる（キューブロック規則の適用 — ep46 が投稿されるまで新規制作しない）。夜枠（21:30 JST）は新規トピック ryokan_yukata（etiquette、hook_library #48 のニアコピー）を制作する。 PDCA 2026-12-02 noon: ep46 food_street_dango POSTED 2026-12-02 ~18:48 JST (https://www.instagram.com/reel/DgcRKSnuNW3/) — verification PASS (motion audit + opening frame pairs + JP/EN bubble + male vendor voice). First post-feed attempt was cut by an exec service restart and published belatedly, so the retry created a DUPLICATE reel https://www.instagram.com/reel/DgcRKgYu0lb/ (same video, empty caption) — CLI cannot delete posts; deletion needs the user's confirmation of that exact post in the browser. Kept post's caption was set afterwards via edit-post and verified live. Night slot (21:30 JST): ryokan_yukata (etiquette, hook_library #48). PDCA 2026-12-02 night: ep47 ryokan_yukata POSTED 2026-12-02 ~20:42 JST (https://www.instagram.com/reel/DgceL-fOKbW/) — near-copy of the @dothisinjapan ryokan yukata POV (hook_library #48). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female attendant voice). Single post, caption intact, no duplicate. Note: card2 sign_text 'LEFT OVER!' did not render — sign_text only works with the owner icon (build_2d_std.py line 239); use the owner icon for sign cards in future specs. No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-03 morning: fresh scan 05:24 JST — no NEW @thejapanlogic POV (latest still the 2026-12-02 12:02 JST 'Comment HOW' promo; #47 dango 7,904 -> 40,149 likes, 0.37x, Tier B upgrade — late breakout #21 confirmed; #46 temple 23,771 -> 25,372, 0.24x; #44 onsen-tattoo 64,323 -> 70,457, 0.65x, still watch-only; #42 onigiri 21,486 -> 24,409, 0.23x; #41 ekiben 10,867 -> 11,487, 0.11x, watch continues; #40 shrine ladle 323,986 -> 332,036, 3.08x; #39 gokart 28,349 -> 32,180, 0.30x; followers 104,515 -> 107,774). No new @dothisinjapan POV either (latest 2026-12-01 onigiri copy, 126 likes). Queue had no unused producible topic (pour_beer/onsen retired), so the morning slot (food) takes NEW topic konbini_bento_heat — same konbini setting as hook_library #1 (tray), different rule; hook adapts #1 mechanics (wrong action at t=0 + freeze + WRONG WAY -> THE RIGHT WAY). Previous post ep47 is etiquette, so the category changes. PDCA 2026-12-03 morning: ep48 konbini_bento_heat POSTED 2026-12-03 ~06:40 JST (https://www.instagram.com/reel/Dgd6RUkOb9x/) — verification PASS (motion audit + opening frame pairs + JP/EN bubble + female clerk voice). First post-feed attempt was cut by an exec service restart (verified not live before retrying); the retry posted once with caption intact, no duplicate. Next candidate: TBD by 2026-12-03 PDCA (no unused producible topic remains; watch for thejapanlogic's next POV, expected ~12:02 JST today). PDCA 2026-12-03: new topic all_you_can_eat (food) added and designated for today's noon slot (12:30 JST) — near-copy of the thejapanlogic all-you-can-eat POV (965 likes, 0.009x, hook_library #49 watch; order a little at a time, finish every plate). Queue had no unused producible topic left (pour_beer/onsen retired). Previous post ep48 is food, so the category repeats this once — the copy-first rule takes priority (same precedent as ep35). ep48 posted ~10:06 JST, ~3h late vs the 07:00 target (approval-card wait). Note: next.json's '~06:40 JST' posting time for ep48 is wrong; the live post timestamp is ~10:06 JST. ep46's accidental duplicate reel (DgcRKgYu0lb) is confirmed deleted — today's posts list has 48 posts, not 49. PDCA 2026-12-03 noon: ep49 all_you_can_eat POSTED 2026-12-03 ~12:05 JST (https://www.instagram.com/reel/DgeIVucvvVm/) — near-copy of the thejapanlogic all-you-can-eat POV (hook_library #49). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + female waitress voice). Build asserts failed twice on s3 overrun — shortened s1/s2/s3/s5; render-std succeeded on the 3rd dispatch. Previous post ep48 is food, so the category repeats this once (copy-first rule priority). No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-03 night: ep50 taxi_door POSTED 2026-12-03 ~20:47 JST (https://www.instagram.com/reel/DgfEDtLpgB9/) — NEW topic, transit, hook_library #1/#24 mechanics; no new competitor POV to copy (latest @thejapanlogic POV is the all-you-can-eat one, already copied as ep49; #49 promoted to Tier B at 19,482 likes, 0.18x — late breakout #22). Verification PASS (motion audit + opening frame pairs + JP/EN bubble + male driver voice). Build asserts failed twice on s3 overrun (6.67>6.55, then 6.55=6.55) — shortened s3/s4/s6; render-std succeeded on the 3rd dispatch. Previous post ep49 is food, so the category changes (transit). Single post, caption intact, no duplicate. No unused producible topic remains (pour_beer/onsen retired); next production needs a new breakout copy or new topic from a fresh competitor scan. PDCA 2026-12-04 morning: fresh scan 05:25 JST — NEW @thejapanlogic POV: geisha/maiko in Gion (posted 2026-12-03 12:03 JST, 502 likes, 7 comments, 49.25s, hook_library #51 watch) — chase a maiko down an alley for a photo. Queue had no unused producible topic (pour_beer/onsen retired); morning slot takes NEW topic gion_maiko (etiquette) as the near-copy, per the copy-first rule (same precedent as ep39 shrine_ladle). Previous post ep50 is transit, so the category changes. #49 all-you-can-eat now 28,878 likes (0.26x, Tier B confirmed); #47 dango 46,030; #40 shrine ladle 333,593 (3.08x, Tier B strongest). @dothisinjapan #50 sleeper-train shower 54 likes, watch continues. PDCA 2026-12-04 morning (production): ep51 gion_maiko produced for the morning slot — frames f1-f9 + 6 clips (freeze/chapter/accept/shout/waiting/payoff) generated locally; render-std succeeded on the 1st dispatch (motion audit PASS, 38.14s, payoff at 19.4s/50.9%) but the viewer check found the endcard line1 GION MAIKO overflowing the stamp ring, so the endcard was shortened to MAIKO / NO PHOTOS and render-std re-dispatched (2nd dispatch also PASS; the new endcard matches the ep50 TAXI DOOR / DON'T TOUCH precedent, which overflows the ring the same way). Opening 0s/2s/4s frame pairs confirm character + background motion; bubble carries JP 写真はダメですよ！ with EN No photos here! underneath; female okami-san voiced by ja-JP-NanamiNeural. Posting is pending the Instagram approval card (requested 2026-12-04 08:16 JST); the first post-feed attempt was cut by an exec service restart before publishing (verified not live), the retry is awaiting approval. PDCA 2026-12-04 (10:30 JST): today noon slot (12:30 JST) = sleeper_train_shower (transit, NEW topic added today) as the near-copy of the @dothisinjapan sleeper-train shower POV (hook_library #50; 54 -> 90 likes, 0.12x, still below Tier B but the only un-copied watch entry showing growth). Rationale: usable Tier B hooks are all copied (#44 onsen-tattoo stays production-excluded); #52 yukata duplicates ep47 and #53 bike is transit at 0.05x with no growth data. Transit is the weakest category (48h median 590) but ep43 shinkansen_luggage — a direct transit breakout copy — is the account best (1,826 Views per post), so transit is tested with a direct copy, not a fresh invention. ep51 (morning slot, #51 copy) is produced and verification-PASS, posting still pending the approval card. PDCA 2026-12-04 night: fresh scan 20:24 JST — no NEW @thejapanlogic POV (latest still 2026-12-03 17:03 JST yukata #52, now 49,089 likes, 0.44x, Tier B — late breakout #24; duplicates ep47 so no new production); #51 maiko 8,813 -> 17,250 likes (0.15x, Tier B — late breakout #23 confirmed); #50 shower 90 -> 92 likes, #53 bike 39 -> 49 likes, both watch. Night slot produced NOTHING (queue-block rule): ep51 gion_maiko (38.14s, verification-PASS) and ep52 sleeper_train_shower (38.98s, verification-PASS) are both still unposted, each with a post-feed approval card pending since 08:16 JST (morning run) and 12:03 JST (noon run) respectively; latest live post is still ep50 taxi_door. Re-running post-feed now would create duplicate approval cards for the same episodes and risk a duplicate post if both are approved (ep46 precedent), so no re-attempt was made — post ep51 then ep52 in order once the user approves. Next candidate: TBD by 2026-12-05 PDCA after the morning re-scan (next @thejapanlogic POV expected ~12:02 JST). UPDATE 2026-12-07 ~10:30 JST (PDCA): ep56 sushi_wasabi_ball verification PASS re-confirmed independently (40.55s, motion audit PASS, opening 0s/0.5s-2s/2.5s-4s/4.5s frame pairs confirm real motion, full narration s1-s9 0.0-24.9s, audio mean -19.5dB, no 0.5s+ silence, JP/EN shout bubble, LED cards x3 + CASE No.54 end card; minor known flaw: end-card text overflows the stamp ring, same as ep50/51/53); still unposted, posting pending approval. ep54 ORIGINAL (Dgl76ejuZpe, 17897798283437609) is GONE — individual-post-insights returns media_not_found and post lookup returns count 0; the surviving copy is the former duplicate Dgl76Pkuhpe (18123048740058599), now the sole live ep54 (1,580 Views per-post at 21.6h). ep55 torii_pullups weak start (215 Views per-post at 13.3h, Average watch time 5.9s = new shortest, Reels skip rate 50.5%) — day-1 weakness carries no information per 26 late-break examples, watch until 48h. Next production topic designated: ryokan_suitcase (hook_library #57 Tier B near-copy, @dothisinjapan, 0.30x maintained) — added to topics.json; queue was empty (all 56 topics used; pour_beer/onsen retired). UPDATE 2026-12-08 ~10:35 JST (PDCA): next production topic designated: sumo_dohyo (etiquette, hook_library #63 near-copy — newest @thejapanlogic POV, sneakers on the dohyo for a selfie, 55.3s, 678 likes ~30min after posting); #64 Shibuya littering (@dothisinjapan) is the next candidate. Queue was empty (all 58 topics used; pour_beer/onsen retired). Caution: ep55 torii_pullups (same sacred-space-violation family) flopped on the self account — production must put the feet-on-the-ring violation + immediate shout in the first second and keep the explanation short.",
+  "topics": [
+    {
+      "narration": "No waiter, no menu at the table. In Japan, you feed the machine first — then you sit down.",
+      "rule": "Buy your meal ticket first, then sit.",
+      "scene": "ramen shop entrance",
+      "slug": "ramen_ticket",
+      "title": "POV: your first ramen in Japan",
+      "used": "ep02_ramen_ticket",
+      "category": "food"
+    },
+    {
+      "narration": "A dish arrives that nobody ordered — and everyone pays for it. It's not a scam. It's the cover charge.",
+      "rule": "Everyone pays for a dish nobody ordered: the otoshi is the table charge.",
+      "scene": "izakaya table",
+      "slug": "izakaya_otoshi",
+      "title": "POV: your first izakaya in Japan",
+      "used": "ep03_izakaya_otoshi",
+      "category": "food"
+    },
+    {
+      "slug": "night_tout",
+      "category": "safety",
+      "scene": "night entertainment street",
+      "rule": "A friendly guy says he knows a cheap bar. Don't follow him.",
+      "narration": "He's friendly, he speaks English, and the bar is just over here. Follow him, and the cheap drink costs five hundred dollars.",
+      "title": "POV: your first night out in Tokyo",
+      "used": "ep06_night_tout"
+    },
+    {
+      "narration": "Don't drown the nigiri. Turn it over, dip the fish — just a touch — and eat it in one bite.",
+      "rule": "Don't drown the nigiri in soy sauce; dip the fish side, lightly.",
+      "scene": "sushi counter",
+      "slug": "sushi_soy",
+      "title": "POV: your first sushi in Japan",
+      "used": "ep07_sushi_soy",
+      "category": "food"
+    },
+    {
+      "narration": "In Japan, you don't hand cash to the clerk. It goes on the little blue tray — and your change comes back on it.",
+      "rule": "Cash goes on the tray, not in the clerk's hand.",
+      "scene": "konbini counter",
+      "slug": "konbini_tray",
+      "title": "POV: your first konbini in Japan",
+      "used": "ep01_konbini_tray",
+      "category": "retail"
+    },
+    {
+      "narration": "They ask one question before you pay: bag? Say yes and it costs 3 yen — and your warm and cold food never share a bag.",
+      "rule": "They ask \"bag?\" — a bag costs 3 yen; warm and cold items get separate bags.",
+      "scene": "konbini counter",
+      "slug": "konbini_bag",
+      "title": "POV: your first konbini in Japan",
+      "used": "ep05_konbini_bag",
+      "category": "retail"
+    },
+    {
+      "slug": "ic_card",
+      "category": "transit",
+      "scene": "station gate",
+      "rule": "Don't buy a ticket every ride. Get the card — or put it in your phone.",
+      "narration": "Every ride starts with a fare chart you can't read. One tap card ends all of it — trains, buses, even the konbini.",
+      "title": "POV: your first train ride in Japan",
+      "used": "ep04_ic_card"
+    },
+    {
+      "slug": "customs_qr",
+      "category": "arrival",
+      "scene": "airport arrival hall",
+      "rule": "Skip the customs line — the QR code is filled in before you land.",
+      "narration": "Everyone lands and starts writing on paper. You did it on the plane: one QR code, and you walk past the whole line.",
+      "title": "POV: your first arrival in Japan",
+      "used": "ep08_customs_qr"
+    },
+    {
+      "narration": "Don't insert the card. Tap it — and if the gate beeps red, you charge it here, not at the gate with a line behind you.",
+      "rule": "Tap, don't insert; charge before the gate, not at it.",
+      "scene": "station gate",
+      "slug": "suica_gate",
+      "title": "POV: your first train station in Japan",
+      "used": "ep09_suica_gate",
+      "category": "transit"
+    },
+    {
+      "slug": "conveyor_sushi",
+      "category": "food",
+      "scene": "conveyor sushi restaurant (kaiten-zushi), plates circling on the belt",
+      "rule": "A plate you take off the belt is yours — never put it back.",
+      "narration": "You grabbed a plate, changed your mind, and slid it back onto the belt. In Japan, the plate is yours the moment you touch it — cameras watch the belt, and a plate that looks tampered with gets pulled.",
+      "title": "POV: your first conveyor sushi in Japan",
+      "used": "ep11_conveyor_sushi"
+    },
+    {
+      "slug": "no_tipping",
+      "category": "money",
+      "scene": "restaurant checkout",
+      "rule": "Don't tip. Ever. There is no tip jar — service is already in the price.",
+      "narration": "You leave cash on the table and walk out. Seconds later the waiter runs after you — you forgot your money. Tipping doesn't exist here.",
+      "title": "POV: your first restaurant bill in Japan",
+      "used": "ep14_no_tipping"
+    },
+    {
+      "narration": "The water is free. The tea is free. And nobody is coming to take your order for them — help yourself.",
+      "rule": "Water and tea are free and often self-serve; nobody brings a bill for them.",
+      "scene": "restaurant table",
+      "slug": "water_free",
+      "title": "POV: your first restaurant in Japan",
+      "used": "ep10_water_free",
+      "category": "food"
+    },
+    {
+      "narration": "See those lines on the platform? Stand in them. And when the doors open — everyone gets off before anyone gets on.",
+      "rule": "Stand in the marked lines on the platform; let everyone off first.",
+      "scene": "station platform",
+      "slug": "train_line",
+      "title": "POV: your first train in Japan",
+      "used": "ep12_train_line",
+      "category": "transit"
+    },
+    {
+      "narration": "You tap your IC card and the gate slams shut — the balance is empty, and the whole rush-hour line is behind you. Charge it before the gate, not at it.",
+      "rule": "Charge your IC card before the gate — an empty balance slams it shut with the line behind you.",
+      "scene": "station gate",
+      "slug": "ic_empty",
+      "title": "POV: your first ticket gate in Japan",
+      "used": "ep15_ic_empty",
+      "category": "transit"
+    },
+    {
+      "narration": "At a Japanese buffet, the tray comes first — and every round gets a fresh plate. No exceptions.",
+      "rule": "At a buffet, take a tray first; new plate for each round.",
+      "scene": "hotel buffet",
+      "slug": "buffet_tray",
+      "title": "POV: your first buffet in Japan",
+      "used": "ep13_buffet_tray",
+      "category": "food"
+    },
+    {
+      "narration": "Before the total, before the money, comes the question: point card? Miss it, and the points are gone forever.",
+      "rule": "\"Point card?\" (ポイントカードはお持ちですか？) comes before you pay.",
+      "scene": "konbini counter",
+      "slug": "konbini_points",
+      "title": "POV: your first konbini in Japan",
+      "used": "ep17_konbini_points",
+      "category": "retail"
+    },
+    {
+      "narration": "Don't hand the cashier your basket. Put it on the stand, step back, and watch the system work.",
+      "rule": "In a supermarket, put your basket on the stand — don't hand it over.",
+      "scene": "supermarket checkout",
+      "slug": "supermarket_basket",
+      "title": "POV: your first supermarket in Japan",
+      "used": "ep19_supermarket_basket",
+      "category": "retail"
+    },
+    {
+      "narration": "Need the staff? Don't wait quietly. Call out sumimasen — nice and loud. It's not rude. It's the system.",
+      "rule": "To call staff, say sumimasen loudly — it's not rude, it's the system.",
+      "scene": "restaurant / shop",
+      "slug": "sumimasen",
+      "title": "POV: your first restaurant in Japan",
+      "used": "ep22_sumimasen",
+      "category": "conversation"
+    },
+    {
+      "narration": "The wet towel is for your hands — only your hands. Not your face, not the table, not your phone.",
+      "rule": "The wet towel is for your hands, not your face.",
+      "scene": "restaurant table",
+      "slug": "oshibori",
+      "title": "POV: your first restaurant in Japan",
+      "used": "ep21_oshibori",
+      "category": "etiquette"
+    },
+    {
+      "narration": "Ten thousand people eating street food — and almost no trash cans. Your garbage goes home in your bag.",
+      "rule": "At festivals there are almost no trash cans; carry your garbage home.",
+      "scene": "festival street",
+      "slug": "matsuri_garbage",
+      "title": "POV: your first festival in Japan",
+      "used": "ep20_matsuri_garbage",
+      "category": "events"
+    },
+    {
+      "narration": "Two bows, two claps, one wish, one bow. Get the order wrong and the whole shrine knows you're new here.",
+      "rule": "At the shrine: bow twice, clap twice, pray, bow once.",
+      "scene": "shrine grounds",
+      "slug": "hatsumode_coins",
+      "title": "POV: your first shrine visit in Japan",
+      "used": "ep24_hatsumode_coins",
+      "category": "events"
+    },
+    {
+      "slug": "chopsticks_rice",
+      "category": "food",
+      "scene": "Japanese family restaurant table, rice bowl",
+      "rule": "Never stick your chopsticks upright in rice — it looks like a funeral offering.",
+      "narration": "You stick your chopsticks upright in the rice bowl. Everyone freezes — upright chopsticks are only for the dead.",
+      "title": "POV: your first meal in Japan",
+      "used": "ep16_chopsticks_rice"
+    },
+    {
+      "slug": "slurp_noodles",
+      "category": "food",
+      "scene": "ramen shop counter",
+      "rule": "Slurp your noodles — loudly. Silence means you didn't like them.",
+      "narration": "You eat your ramen in silence, politely. The chef looks worried — in Japan, loud slurping means you love it.",
+      "title": "POV: your first ramen in Japan",
+      "used": "ep18_slurp_noodles"
+    },
+    {
+      "slug": "pour_beer",
+      "category": "food",
+      "scene": "izakaya table",
+      "rule": "Never pour your own beer — pour for others, and hold your glass with two hands.",
+      "narration": "You pour your own beer. Everyone stares — in Japan you pour for others, and they pour for you.",
+      "title": "POV: your first izakaya in Japan",
+      "used": null
+    },
+    {
+      "narration": "A full train, and you can hear a pin drop. Your phone goes on manner mode — and your calls wait for the platform.",
+      "rule": "Phone on silent (manner mode); no calls on the train.",
+      "scene": "train carriage",
+      "slug": "train_silence",
+      "title": "POV: your first train in Japan",
+      "used": "ep30_train_silence",
+      "category": "transit"
+    },
+    {
+      "slug": "escalator_side",
+      "category": "transit",
+      "scene": "station escalator",
+      "rule": "Stand on the left in Tokyo — the right in Osaka. One side stays open.",
+      "narration": "Stand on the wrong side and the whole city queues behind you in silence. Tokyo stands left, Osaka stands right — and one lane is always for walking.",
+      "title": "POV: your first escalator in Japan",
+      "used": "ep33_escalator_side"
+    },
+    {
+      "narration": "On this bus, you don't pay to get on. You pay to get off — one flat fare, at the front, on your way out.",
+      "rule": "On many city buses you pay when you get OFF — flat fare at the front.",
+      "scene": "city bus",
+      "slug": "bus_pay",
+      "title": "POV: your first bus in Japan",
+      "used": "ep36_bus_pay",
+      "category": "transit"
+    },
+    {
+      "slug": "shinkansen_seat",
+      "category": "transit",
+      "scene": "bullet train carriage",
+      "rule": "Check your seat number — a reserved seat belongs to someone.",
+      "narration": "You sit down on the bullet train. Then the real passenger arrives — and the whole car knows you're in the wrong seat.",
+      "title": "POV: your first bullet train in Japan",
+      "used": "ep23_shinkansen_seat"
+    },
+    {
+      "slug": "maid_cafe",
+      "category": "events",
+      "scene": "maid cafe in Akihabara",
+      "rule": "Photos of the maids are off limits — the photo is on the menu, a cheki you pay for.",
+      "narration": "You raise your camera at your maid. Then the whole cafe knows — her photo is on the menu, and you pay for it.",
+      "title": "POV: your first maid cafe in Japan",
+      "used": "ep25_maid_cafe"
+    },
+    {
+      "slug": "deer_crackers",
+      "category": "events",
+      "scene": "Nara park with deer",
+      "rule": "Don't hold deer crackers up high to make the deer bow — hold them low, and watch out for headbutts.",
+      "narration": "You hold the crackers up high to make the deer bow. Then the whole herd crowds in — hold them low, and the deer bows for you.",
+      "title": "POV: your first deer crackers in Nara",
+      "used": "ep27_deer_crackers"
+    },
+    {
+      "slug": "solo_ramen_booth",
+      "category": "food",
+      "scene": "solo ramen booth (ichiran-style)",
+      "rule": "Don't speak or stick your head through the window — circle your order, press the call button.",
+      "narration": "You stick your head through the kitchen window to order. Then the whole booth knows — at a solo ramen booth, you don't say a word.",
+      "title": "POV: your first solo ramen booth in Japan",
+      "used": "ep26_solo_ramen_booth"
+    },
+    {
+      "narration": "At a sushi counter, the chef has already put wasabi under the fish — there's no need to stir more into your soy sauce.",
+      "rule": "Don't stir wasabi into your soy sauce — the chef already put it under the fish.",
+      "scene": "sushi counter",
+      "slug": "sushi_wasabi",
+      "title": "POV: your first sushi counter in Japan",
+      "used": "ep28_sushi_wasabi",
+      "category": "food"
+    },
+    {
+      "slug": "udon_self_service",
+      "category": "food",
+      "scene": "udon shop counter",
+      "rule": "Udon shops are self-service — but not THAT self-service. Take a tray, order at the counter, add tempura with the tongs, pay at the end.",
+      "narration": "You served yourself straight from the kitchen. In Japan, udon is self-service — just not that self-service.",
+      "title": "POV: your first udon shop in Japan",
+      "used": "ep29_udon_self_service"
+    },
+    {
+      "slug": "conveyor_sushi_tea",
+      "category": "food",
+      "scene": "conveyor sushi restaurant (kaiten-zushi), green-tea hot-water tap at the seat",
+      "rule": "The little tap at your seat is hot water for green tea — not a sink for washing your hands.",
+      "narration": "You wash your hands under the little tap at your seat. Then the whole restaurant knows — that tap is very hot water for green tea, not a sink.",
+      "title": "POV: your first conveyor sushi in Japan",
+      "used": "ep31_conveyor_sushi_tea"
+    },
+    {
+      "slug": "onsen",
+      "category": "etiquette",
+      "scene": "onsen bathhouse",
+      "rule": "Wash before you get in — and the towel never touches the bath.",
+      "narration": "You run in and jump straight into the bath. Wash first — in Japan you sit on the little stool and scrub before you soak.",
+      "title": "POV: your first onsen in Japan",
+      "used": null
+    },
+    {
+      "slug": "konbini_chicken",
+      "category": "food",
+      "scene": "konbini counter, heated hot-snack case by the register",
+      "rule": "The hot snacks by the register aren't self-serve — ask the clerk, or just point.",
+      "narration": "The chicken's right there — so you open the hot case and grab it yourself. In Japan, the hot snacks by the register aren't self-serve. Point, and the clerk serves it.",
+      "title": "POV: your first konbini in Japan",
+      "used": "ep34_konbini_chicken"
+    },
+    {
+      "slug": "yakiniku",
+      "category": "food",
+      "scene": "yakiniku restaurant, table grill with tongs and a plate of raw meat",
+      "rule": "At yakiniku you grill it yourself — but a few pieces at a time, with the tongs for raw meat, never your own chopsticks.",
+      "narration": "You tip the whole plate of meat onto the grill. The fire flares up — at yakiniku you grill it yourself, but a few pieces at a time, with the tongs. A piece of ice calms the fire down.",
+      "title": "POV: your first yakiniku in Japan",
+      "used": "ep35_yakiniku"
+    },
+    {
+      "slug": "sushi_ginger",
+      "category": "food",
+      "scene": "sushi counter",
+      "rule": "The pink ginger is a palate cleanser between pieces — not a topping for your sushi.",
+      "narration": "You pile the pink ginger on your nigiri. The chef freezes — ginger cleans your palate between pieces, it's not a topping.",
+      "title": "POV: your first sushi counter in Japan",
+      "used": "ep37_sushi_ginger"
+    },
+    {
+      "slug": "taxfree_bag",
+      "category": "retail",
+      "scene": "drugstore / Don Quijote tax-free counter",
+      "rule": "Never open the sealed tax-free bag — it stays sealed until you leave Japan.",
+      "narration": "You rip open the sealed tax-free bag. The clerk freezes — in Japan that bag stays sealed until you leave.",
+      "title": "POV: your first tax-free shopping in Japan",
+      "used": "ep38_taxfree_bag"
+    },
+    {
+      "slug": "gokart_redlight",
+      "category": "transit",
+      "scene": "Tokyo street, go-kart tour on public road",
+      "rule": "Street go-karts are real traffic — a red light means stop, even on a tour.",
+      "narration": "You drive your go-kart through the red light. Then the whole tour knows — on Tokyo streets, a go-kart is a car, and red means stop.",
+      "title": "POV: your first go-kart in Tokyo",
+      "used": "ep40_gokart_redlight"
+    },
+    {
+      "slug": "shrine_ladle",
+      "category": "etiquette",
+      "scene": "shrine entrance temizuya (purification fountain with wooden ladles)",
+      "rule": "The ladle never touches your lips — rinse your hands, then your mouth from your palm, and rinse the handle last.",
+      "narration": "You drink straight from the ladle. The miko freezes — the ladle never touches your lips. Rinse your hands, then your mouth from your palm.",
+      "title": "POV: your first shrine in Japan",
+      "used": "ep39_shrine_ladle"
+    },
+    {
+      "slug": "ekiben",
+      "category": "food",
+      "scene": "packed commuter train, then Shinkansen",
+      "rule": "Don't eat your ekiben on a packed rush-hour train — save it for the Shinkansen, where eating at your seat is normal.",
+      "narration": "You open your ekiben on a packed rush-hour train. Everyone stares — eating here is bad manners. Save it for the Shinkansen, where eating at your seat is normal.",
+      "title": "POV: your first ekiben in Japan",
+      "used": "ep41_ekiben"
+    },
+    {
+      "slug": "konbini_onigiri",
+      "category": "food",
+      "scene": "konbini entrance, then eating area",
+      "rule": "Don't rip the onigiri open like a bag of chips — pull tab 1 down the middle, then corners 2 and 3 out to the sides, so the seaweed stays crisp.",
+      "narration": "You rip your onigiri open at the door like a bag of chips. The seaweed goes soggy — pull tab 1 down the middle, then 2 and 3 out to the sides.",
+      "title": "POV: your first konbini onigiri in Japan",
+      "used": "ep42_konbini_onigiri"
+    },
+    {
+      "slug": "shinkansen_luggage",
+      "category": "transit",
+      "scene": "shinkansen carriage and ticket machine, large suitcase",
+      "rule": "Bags over 160 cm total need a seat with an oversized baggage area — book it at the ticket machine, or pay ¥1,000 on board.",
+      "narration": "You squeeze your giant suitcase into the aisle. The conductor stops you — oversized bags need their own space, booked at the ticket machine.",
+      "title": "POV: your first bullet train in Japan",
+      "used": "ep43_shinkansen_luggage"
+    },
+    {
+      "slug": "ryokan_tatami",
+      "category": "etiquette",
+      "scene": "ryokan room entry",
+      "rule": "Slippers stay off the tatami — step onto the mats in socks.",
+      "narration": "You walk onto the tatami in slippers. Everyone stares — in Japan the slippers stay at the room's little entry, and you step onto the mats in socks.",
+      "title": "POV: your first ryokan in Japan",
+      "used": "ep44_ryokan_tatami"
+    },
+    {
+      "slug": "temple_clap",
+      "category": "etiquette",
+      "scene": "Buddhist temple hall, incense burner and altar",
+      "rule": "At a Buddhist temple you don't clap — waft the incense smoke, palms together, pray in silence.",
+      "narration": "You clap at the temple like it's a shrine. Everyone freezes — at a Buddhist temple you don't clap. Waft the incense smoke, palms together, pray in silence.",
+      "title": "POV: your first temple in Japan",
+      "used": "ep45_temple_clap"
+    },
+    {
+      "slug": "food_street_dango",
+      "category": "food",
+      "scene": "busy Japanese food street, dango stall with paper lanterns and steam",
+      "rule": "Don't eat while walking on a busy food street — eat it by the stall, then walk on.",
+      "narration": "You eat your dango as you walk down a busy food street. Everyone stares — in Japan, eating while you walk is frowned on. Eat it by the stall, then walk on.",
+      "title": "POV: your first food street in Japan",
+      "used": "ep46_food_street_dango"
+    },
+    {
+      "slug": "ryokan_yukata",
+      "category": "etiquette",
+      "scene": "ryokan dining room, evening, guests in yukata",
+      "rule": "Yukata goes left over right — right over left is how the dead are dressed.",
+      "narration": "You walk into dinner in your yukata, feeling great — and the whole room freezes. In Japan, the yukata goes left over right. Right over left is for funerals.",
+      "title": "POV: your first ryokan in Japan",
+      "used": "ep47_ryokan_yukata"
+    },
+    {
+      "slug": "konbini_bento_heat",
+      "category": "food",
+      "scene": "konbini counter, bento and microwave by the register",
+      "rule": "At the konbini, say yes when the clerk asks to heat your bento — don't walk off and eat it cold.",
+      "narration": "You grab your bento at the konbini and walk off to eat it cold. The clerk freezes — she was about to heat it for you. Say yes when she asks.",
+      "title": "POV: your first konbini in Japan",
+      "used": "ep48_konbini_bento_heat"
+    },
+    {
+      "slug": "all_you_can_eat",
+      "category": "food",
+      "scene": "all-you-can-eat restaurant table, plates piling up",
+      "rule": "At an all-you-can-eat place, order a little at a time and finish every plate — leftovers can cost extra.",
+      "narration": "You order everything at once at the all-you-can-eat — and the whole table freezes. In Japan, leaving food you took is seen as wasteful, and some places charge extra for leftovers.",
+      "title": "POV: your first all-you-can-eat in Japan",
+      "used": "ep49_all_you_can_eat"
+    },
+    {
+      "slug": "taxi_door",
+      "category": "transit",
+      "scene": "Tokyo street at dusk, taxi stopped at the curb",
+      "rule": "Don't touch the taxi door — it opens by itself.",
+      "narration": "You grab the taxi door handle. The driver freezes — in Japan, taxi doors open by themselves. Step back, let it swing open, and slide in.",
+      "title": "POV: your first taxi in Japan",
+      "used": "ep50_taxi_door"
+    },
+    {
+      "slug": "gion_maiko",
+      "category": "etiquette",
+      "scene": "Gion stone-paved alley in Kyoto at dusk, machiya townhouses, glowing red paper lanterns",
+      "rule": "Don't stop, follow or photograph the maiko in Gion — they're on their way to work. Stay on the main street and let them pass.",
+      "narration": "You chase a maiko down the alley for a photo. In Gion, the geiko and maiko you see are on their way to work — don't stop them, don't follow them, don't photograph them.",
+      "title": "POV: your first geisha in Kyoto",
+      "used": "ep51_gion_maiko"
+    },
+    {
+      "slug": "sleeper_train_shower",
+      "category": "transit",
+      "scene": "sleeper train corridor at night, shower room door with a card reader",
+      "rule": "The shower room on a sleeper train needs a card — you cannot just walk in.",
+      "narration": "You try the shower room on the sleeper train without a card — and the whole corridor freezes. In Japan, the shower room needs a card. Get one first, then wash.",
+      "title": "POV: your first night on a sleeper train in Japan",
+      "used": "ep52_sleeper_train_shower"
+    },
+    {
+      "slug": "chopsticks_passing",
+      "category": "food",
+      "scene": "Japanese family dinner table at home, hot pot steaming in the middle",
+      "rule": "Never pass food chopstick to chopstick — set it on their plate and let them pick it up.",
+      "narration": "You pass the shrimp from your chopsticks to Grandma's chopsticks. Everyone freezes — chopstick to chopstick is how bones are picked up after a cremation.",
+      "title": "POV: your first family dinner in Japan",
+      "used": "ep54_chopsticks_passing"
+    },
+    {
+      "slug": "toilet_flush",
+      "category": "etiquette",
+      "scene": "Japanese public toilet, wall panel with a big red button and two flush buttons (large/small)",
+      "rule": "The big red button is the emergency call, not the flush. Use the large button for a big flush and the small one for a small flush.",
+      "narration": "You hit the big red button to flush. That red button is the emergency call — use the large button for a big flush and the small one for a small flush.",
+      "title": "POV: your first toilet in Japan",
+      "used": "ep53_toilet_flush"
+    },
+    {
+      "slug": "torii_pullups",
+      "category": "etiquette",
+      "scene": "Shrine approach in Japan, vermilion torii gate, stone lanterns, gravel path",
+      "rule": "Don't hang on, climb or lean on a torii — it's the border of sacred ground. Pause, bow slightly, then walk through.",
+      "narration": "You do pull-ups on the torii for a video. A torii marks the border of a shrine's sacred ground — don't hang on it, climb it or lean on it.",
+      "title": "POV: your first shrine in Japan",
+      "used": "ep55_torii_pullups"
+    },
+    {
+      "slug": "sushi_wasabi_ball",
+      "category": "food",
+      "scene": "sushi counter",
+      "rule": "Don't eat the wasabi mound — it's not matcha ice cream. A dab on the fish at most; the chef already put some inside.",
+      "narration": "You scoop the green mound and eat it like matcha ice cream. The chef freezes — that green ball is wasabi, and he already put some inside your sushi.",
+      "title": "POV: your first sushi counter in Japan",
+      "used": "ep56_sushi_wasabi_ball"
+    },
+    {
+      "slug": "ryokan_suitcase",
+      "category": "etiquette",
+      "scene": "Japanese ryokan room, tatami floor, hanging scroll (kakemono) on the wall, low wooden shelf beneath it",
+      "rule": "Never roll a suitcase across the tatami or park it under the hanging scroll — carry it in, and keep the scroll's space clear.",
+      "narration": "You roll your suitcase across the tatami and park it under the hanging scroll. The room freezes — wheels dent the tatami, and the scroll's space is sacred.",
+      "title": "POV: your first ryokan room in Japan",
+      "used": "ep57_ryokan_suitcase"
+    },
+    {
+      "slug": "kuchisake_onna",
+      "category": "events",
+      "scene": "lantern-lit Tokyo alley at night",
+      "rule": "When Kuchisake-onna asks if she is pretty, never say yes or no — call her average, then run.",
+      "narration": "She asks if she's pretty. Say yes, and the mask comes off. Say no, and the story ends badly either way. Call her average — so-so — and run while she thinks.",
+      "title": "POV: your first urban legend in Japan",
+      "used": "ep58_kuchisake_onna"
+    },
+    {
+      "slug": "sumo_dohyo",
+      "category": "etiquette",
+      "scene": "sumo hall dohyo ring, clay ring, green canopy, banners, gyoji referee",
+      "rule": "Never step onto the dohyo in sneakers — the ring is sacred; watch from your seat.",
+      "narration": "You step onto the ring in your sneakers for a selfie. The hall freezes — the dohyo is sacred ground, purified with salt. Watch from your seat.",
+      "title": "POV: your first sumo practice in Japan",
+      "used": "ep59_sumo_dohyo"
+    },
+    {
+      "slug": "shibuya_littering",
+      "category": "etiquette",
+      "scene": "Shibuya street",
+      "rule": "No bin in sight? Carry the can — never drop it in Shibuya; littering costs 2,000 yen on the spot.",
+      "narration": "No bin in sight, so you drop the can. In Shibuya, that costs 2,000 yen on the spot.",
+      "title": "POV: your first day in Shibuya",
+      "used": "ep60_shibuya_littering"
+    },
+    {
+      "slug": "miso_soup_spoon",
+      "category": "food",
+      "scene": "set-meal restaurant counter",
+      "rule": "No spoon for miso soup — lift the bowl with both hands and drink it straight.",
+      "narration": "You ask for a spoon with your miso soup. The waitress freezes — in Japan, the bowl is the spoon.",
+      "title": "POV: your first miso soup in Japan",
+      "used": "ep61_miso_soup_spoon"
+    },
+    {
+      "narration": "Your alarm goes off at 2 am in a capsule hotel — and the whole pod room wakes up.",
+      "rule": "In a capsule hotel, keep your phone on silent — your alarm is everyone's alarm.",
+      "scene": "capsule hotel pod room at night",
+      "slug": "capsule_hotel",
+      "title": "POV: your first capsule hotel in Japan",
+      "used": null,
+      "category": "stay"
+    }
+  ]
 }
