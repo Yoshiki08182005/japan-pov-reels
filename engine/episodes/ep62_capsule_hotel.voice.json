@@ -4,28 +4,24 @@
  "lines": {
   "s1": {
    "file": "ep62_capsule_hotel_voice/s1.mp3",
-   "dur": 2.638,
+   "dur": 1.911,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Your alarm goes off at 2 am"
-    },
-    {
-     "t": 1.491,
-     "text": "in a capsule hotel."
+     "text": "Your alarm goes off at 2 am."
     }
    ]
   },
   "s2": {
    "file": "ep62_capsule_hotel_voice/s2.mp3",
-   "dur": 3.65,
+   "dur": 2.662,
    "chunks": [
     {
      "t": 0.0,
-     "text": "One big room. Thin walls."
+     "text": "Thin walls, one big room."
     },
     {
-     "t": 2.628,
+     "t": 1.697,
      "text": "That's the mistake."
     }
    ]
@@ -56,11 +52,11 @@
   },
   "s5": {
    "file": "ep62_capsule_hotel_voice/s5.mp3",
-   "dur": 1.726,
+   "dur": 1.487,
    "chunks": [
     {
      "t": 0.0,
-     "text": "You set it silent, and—"
+     "text": "You tuck it away, and—"
     }
    ]
   },
