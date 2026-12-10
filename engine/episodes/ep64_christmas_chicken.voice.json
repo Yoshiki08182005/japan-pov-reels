@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep64_christmas_chicken_voice/s1.mp3",
+   "dur": 1.643,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You walk in on Christmas Eve."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep64_christmas_chicken_voice/s2.mp3",
+   "dur": 1.846,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Cash out."
+    },
+    {
+     "t": 0.744,
+     "text": "Every barrel is gone."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep64_christmas_chicken_voice/s3.mp3",
+   "dur": 1.732,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Christmas chicken is reserved."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep64_christmas_chicken_voice/s4.mp3",
+   "dur": 2.187,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Book weeks ahead,"
+    },
+    {
+     "t": 1.08,
+     "text": "pick your pickup time."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep64_christmas_chicken_voice/s5.mp3",
+   "dur": 1.717,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You hand over the slip, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep64_christmas_chicken_voice/s6.mp3",
+   "dur": 1.004,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She stops you—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep64_christmas_chicken_voice/s7.mp3",
+   "dur": 2.175,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait with your slip"
+    },
+    {
+     "t": 0.977,
+     "text": "while barrels fly out."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep64_christmas_chicken_voice/s8.mp3",
+   "dur": 2.014,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Your barrel lands."
+    },
+    {
+     "t": 1.184,
+     "text": "You did it right."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep64_christmas_chicken_voice/s9.mp3",
+   "dur": 2.034,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Christmas dinner."
+    },
+    {
+     "t": 1.045,
+     "text": "Booked like a flight."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep64_christmas_chicken_voice/n1.mp3",
+   "dur": 2.021,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.644,
+     "text": "Reserve weeks ahead."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep64_christmas_chicken_voice/n2.mp3",
+   "dur": 1.833,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE SLIP"
+    },
+    {
+     "t": 0.675,
+     "text": "Keep it for pickup."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep64_christmas_chicken_voice/n3.mp3",
+   "dur": 1.967,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE DAY"
+    },
+    {
+     "t": 0.536,
+     "text": "Cash alone won't save you."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep64_christmas_chicken_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
