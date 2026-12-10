@@ -576,6 +576,15 @@
    "rule": "At a cat cafe, never pick up a cat or wake a sleeping one — wash your hands, sit down, and let them come to you.",
    "scene": "cat cafe interior, sleeping cat on a cushion",
    "used": "ep63_cat_cafe"
+  },
+  {
+   "slug": "christmas_chicken",
+   "category": "food",
+   "scene": "fried chicken shop at Christmas",
+   "rule": "Christmas fried chicken in Japan is pre-ordered weeks ahead — reserve early, pick your pickup time, and keep the slip; cash on Christmas Eve gets you nothing.",
+   "narration": "You walk in on Christmas Eve with cash. Every barrel is gone — Christmas chicken is reserved weeks ahead.",
+   "title": "POV: your first Christmas in Japan",
+   "used": "ep64_christmas_chicken"
   }
  ]
 }
