@@ -769,6 +769,25 @@
     "punchline: your alarm is everyone's alarm."
    ],
    "note": "morning slot 2026-12-10: ep62 was produced in the 2026-12-09 night slot (frames/clips/spec/scripts) and render-std succeeded on its 3rd dispatch (run 48294244412); this run downloaded the artifact, re-ran the verification gate (motion audit PASS, 0 static 1s windows; opening 0s/2s/4s frame pairs confirm character + background motion; JP bubble carries EN translation underneath; female voice ja-JP-NanamiNeural for the female neighbor), then posted. First post-feed attempt was cut by an exec service restart (no post created, no approval pending); retry succeeded with a fresh approval. Previous post ep61 is food, so the category changes (stay)."
+  },
+  {
+   "ep": "ep63_cat_cafe",
+   "topic": "cat_cafe",
+   "category": "etiquette",
+   "url": "https://www.instagram.com/reel/DgxClZIOnGm/",
+   "post_id": "18189009172439113",
+   "posted_at_jst": "2026-12-10T20:25:00+09:00",
+   "length_s": 38.0,
+   "hook": "You scoop up the sleeping cat.",
+   "hook_source": "hook_library #69 (near-copy)",
+   "gags": [
+    "freeze snap inside a moving clip (POV hands lift the sleeping cat while the staff woman and two customers freeze mid-stare, background cats keep wandering and tails swish)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (female staff: 猫が決めるのよ！ / The cat decides!)",
+    "the wait (POV hands lie still in the lap while cats wander past)",
+    "punchline: the cat decides, not you."
+   ],
+   "note": "2026-12-10 night slot: ep63 produced+verified in noon slot; noon post-feed approval card went stale after exec restart and published nothing (verified latest post was ep62 before retry). Night slot re-ran post-feed with a fresh card; published and verified live, caption exact match, single post. Motion audit PASS, opening 0s/2s/4s frame pairs confirm character+background motion, JP/EN bubble + female voice ja-JP-NanamiNeural (noon verification). Queue-block cleared. Next candidates: #65 zen garden (Tier B, sacred-space family held back once), #54 nozomi (0.62x Tier B, transit)."
   }
  ]
 }
