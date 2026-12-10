@@ -750,6 +750,25 @@
     "punchline: no spoon. the bowl is the spoon."
    ],
    "note": "noon slot 2026-12-09: posted on retry with a fresh approval card. Morning slot same day was blocked (post-feed cut by exec restart, retries hit RC 3 connector-write lock, approval card expired). Previous post ep60 is etiquette, so the category changes (food). Queue-block rule applied: verified pending ep61 posted instead of producing a new retail/money/arrival episode (all topics in that slot's categories already used)."
+  },
+  {
+   "ep": "ep62_capsule_hotel",
+   "topic": "capsule_hotel",
+   "category": "stay",
+   "url": "https://www.instagram.com/reel/Dgv9bDexDms/",
+   "post_id": "18028355543938836",
+   "posted_at_jst": "2026-12-10T10:21:36+09:00",
+   "length_s": 38.0,
+   "hook": "Your alarm rings at 2 am.",
+   "hook_source": "hook_library #67 (near-copy)",
+   "gags": [
+    "freeze snap inside a moving clip (the phone alarm rings at 2 am while the woman neighbor and the salaryman freeze mid-stare, pod curtains swaying and LED strips flickering)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (female neighbor: うるさいわよ！ / Too loud!)",
+    "the wait (POV hands lie still while the corridor settles back to sleep)",
+    "punchline: your alarm is everyone's alarm."
+   ],
+   "note": "morning slot 2026-12-10: ep62 was produced in the 2026-12-09 night slot (frames/clips/spec/scripts) and render-std succeeded on its 3rd dispatch (run 48294244412); this run downloaded the artifact, re-ran the verification gate (motion audit PASS, 0 static 1s windows; opening 0s/2s/4s frame pairs confirm character + background motion; JP bubble carries EN translation underneath; female voice ja-JP-NanamiNeural for the female neighbor), then posted. First post-feed attempt was cut by an exec service restart (no post created, no approval pending); retry succeeded with a fresh approval. Previous post ep61 is food, so the category changes (stay)."
   }
  ]
 }

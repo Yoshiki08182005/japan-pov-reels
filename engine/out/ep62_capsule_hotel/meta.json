@@ -1,0 +1,73 @@
+{
+ "ep": "ep62_capsule_hotel",
+ "version": "std-v4-format",
+ "duration": 38.0,
+ "starts": {
+  "freeze_in": 0.0,
+  "verdict": 2.2,
+  "chapter": 4.4,
+  "accept": 6.6,
+  "shout": 10.2,
+  "waiting": 14.2,
+  "payoff": 19.4,
+  "card1": 25.4,
+  "card2": 28.4,
+  "card3": 31.4,
+  "endcard": 34.4
+ },
+ "narration": {
+  "s1": [
+   0.0,
+   1.73
+  ],
+  "s2": [
+   2.5,
+   5.16
+  ],
+  "s3": [
+   5.31,
+   6.46
+  ],
+  "s5": [
+   8.55,
+   10.04
+  ],
+  "s6": [
+   10.32,
+   11.32
+  ],
+  "s4": [
+   6.75,
+   9.88
+  ],
+  "s7": [
+   14.55,
+   17.67
+  ],
+  "s8": [
+   20.3,
+   24.12
+  ],
+  "s9": [
+   22.7,
+   24.5
+  ]
+ },
+ "freeze_snap_at": 1.5,
+ "shout_at": 11.7,
+ "pdca": {
+  "category": "stay",
+  "gags": [
+   "freeze snap inside a moving clip (the phone alarm rings at 2 am while the woman neighbor and the salaryman freeze mid-stare, pod curtains swaying and LED strips flickering)",
+   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+   "silence-to-shout (female neighbor: うるさいわよ！ / Too loud!)",
+   "the wait (POV hands lie still while the corridor settles back to sleep)",
+   "punchline: your alarm is everyone's alarm."
+  ],
+  "hook": "Your alarm rings at 2 am.",
+  "hook_source": "hook_library #67 (near-copy)",
+  "note": "2026-12-09 night slot: NEW topic capsule_hotel — queue was empty (all 62 topics used; pour_beer/onsen retired) and PDCA 10:30 designated capsule as next production. Fresh 20:24 JST scan: NO new @thejapanlogic POV since 10:30; capsule #67 exploded 1,052 -> 27,075 likes (0.22x, 87 comments) in ~27h — late breakout confirmed, Tier B reached. Zen garden #65 also Tier B (36,136 likes, 0.29x) — next candidate. Previous post ep61 is food, so the category changes (stay). Production note followed: the 2 am alarm plus the whole pod room waking is in the first second; explanation kept short (ep55 lesson). JP shout is the female neighbor, voiced by ja-JP-NanamiNeural (female voice for a female character, per the 2026-11-24 gender rule); the bubble carries its EN translation directly underneath. Feminine JP speech style (わよ ending). Render-std 1st dispatch failed on the s3 overrun assert (ends 7.84 > 6.55); s1/s2/s5 shortened and re-dispatched (2nd dispatch). 2nd dispatch failed again on s3 by 0.01s (ends 6.56 > 6.55); s1/s3 shortened further and re-dispatched (3rd dispatch).",
+  "rule": "In a capsule hotel, keep your phone on silent — your alarm is everyone's alarm.",
+  "topic": "capsule_hotel"
+ }
+}
