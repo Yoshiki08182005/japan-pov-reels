@@ -4,7 +4,7 @@
  "lines": {
   "s1": {
    "file": "ep65_nozomi_reserved_voice/s1.mp3",
-   "dur": 1.597,
+   "dur": 1.596,
    "chunks": [
     {
      "t": 0.0,
@@ -28,15 +28,11 @@
   },
   "s3": {
    "file": "ep65_nozomi_reserved_voice/s3.mp3",
-   "dur": 2.052,
+   "dur": 1.298,
    "chunks": [
     {
      "t": 0.0,
-     "text": "New Year Nozomi"
-    },
-    {
-     "t": 1.008,
-     "text": "is all reserved."
+     "text": "All seats reserved."
     }
    ]
   },
@@ -90,21 +86,21 @@
   },
   "s8": {
    "file": "ep65_nozomi_reserved_voice/s8.mp3",
-   "dur": 4.444,
+   "dur": 1.741,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Your booked seat."
+     "text": "Your seat."
     },
     {
-     "t": 0.988,
-     "text": "Bento. Tangerine. Peace."
+     "t": 0.791,
+     "text": "Bento and peace."
     }
    ]
   },
   "s9": {
    "file": "ep65_nozomi_reserved_voice/s9.mp3",
-   "dur": 1.841,
+   "dur": 1.842,
    "chunks": [
     {
      "t": 0.0,
