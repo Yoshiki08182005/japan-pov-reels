@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-KeitaNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep65_nozomi_reserved_jp_voice/shout.mp3",
+   "dur": 1.241,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "全席指定だぞ！"
+    }
+   ]
+  }
+ }
+}

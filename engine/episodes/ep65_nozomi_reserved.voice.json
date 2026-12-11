@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep65_nozomi_reserved_voice/s1.mp3",
+   "dur": 1.597,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You sit in the empty seat."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep65_nozomi_reserved_voice/s2.mp3",
+   "dur": 2.274,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Unreserved ticket."
+    },
+    {
+     "t": 1.092,
+     "text": "The whole car freezes."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep65_nozomi_reserved_voice/s3.mp3",
+   "dur": 2.052,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "New Year Nozomi"
+    },
+    {
+     "t": 1.008,
+     "text": "is all reserved."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep65_nozomi_reserved_voice/s4.mp3",
+   "dur": 2.358,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Book your seat,"
+    },
+    {
+     "t": 0.964,
+     "text": "or ride Hikari instead."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep65_nozomi_reserved_voice/s5.mp3",
+   "dur": 1.535,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You flash your ticket, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep65_nozomi_reserved_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He stops you—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep65_nozomi_reserved_voice/s7.mp3",
+   "dur": 2.07,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You stand in the deck"
+    },
+    {
+     "t": 0.981,
+     "text": "while she relaxes."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep65_nozomi_reserved_voice/s8.mp3",
+   "dur": 4.444,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Your booked seat."
+    },
+    {
+     "t": 0.988,
+     "text": "Bento. Tangerine. Peace."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep65_nozomi_reserved_voice/s9.mp3",
+   "dur": 1.841,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Empty seat."
+    },
+    {
+     "t": 0.872,
+     "text": "Still not yours."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep65_nozomi_reserved_voice/n1.mp3",
+   "dur": 2.251,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.687,
+     "text": "Nozomi is all reserved."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep65_nozomi_reserved_voice/n2.mp3",
+   "dur": 2.357,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE DECK"
+    },
+    {
+     "t": 0.617,
+     "text": "Unreserved means standing."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep65_nozomi_reserved_voice/n3.mp3",
+   "dur": 2.366,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE FIX"
+    },
+    {
+     "t": 0.526,
+     "text": "Book ahead, or take Hikari."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep65_nozomi_reserved_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
