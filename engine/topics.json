@@ -585,6 +585,15 @@
    "narration": "You walk in on Christmas Eve with cash. Every barrel is gone — Christmas chicken is reserved weeks ahead.",
    "title": "POV: your first Christmas in Japan",
    "used": "ep64_christmas_chicken"
+  },
+  {
+   "slug": "wagyu",
+   "category": "food",
+   "scene": "teppanyaki steakhouse",
+   "rule": "Wagyu fat melts at low heat — eat it rare or medium rare with salt, never well done with ketchup.",
+   "narration": "You send the wagyu back well done, with ketchup. Everyone freezes.",
+   "title": "POV: your first wagyu in Japan",
+   "used": "ep66_wagyu"
   }
  ]
 }

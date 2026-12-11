@@ -1,0 +1,58 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "You send the wagyu back."
+  },
+  {
+   "id": "s2",
+   "text": "Well done.|With ketchup."
+  },
+  {
+   "id": "s3",
+   "text": "Wagyu is eaten rare here."
+  },
+  {
+   "id": "s4",
+   "text": "Just salt,|maybe a little wasabi."
+  },
+  {
+   "id": "s5",
+   "text": "You reach for ketchup, and—"
+  },
+  {
+   "id": "s6",
+   "text": "He stops you—"
+  },
+  {
+   "id": "s7",
+   "text": "You wait, hands still,|while it sears."
+  },
+  {
+   "id": "s8",
+   "text": "Pink inside.|You did it right."
+  },
+  {
+   "id": "s9",
+   "text": "The fat is the flavor.|Don't cook it out."
+  },
+  {
+   "id": "n1",
+   "text": "THE RULE|Rare or medium rare."
+  },
+  {
+   "id": "n2",
+   "text": "THE FAT|It melts at low heat."
+  },
+  {
+   "id": "n3",
+   "text": "NO KETCHUP|Salt is enough."
+  },
+  {
+   "id": "n4",
+   "text": "That's Japan first times.|Follow for more."
+  }
+ ],
+ "rate": "+8%",
+ "voice": "en-US-GuyNeural"
+}
