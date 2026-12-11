@@ -65,6 +65,7 @@ jobs:
         with: { node-version: '22' }
       - name: Install render deps
         run: |
+          grep -rl packages.microsoft.com /etc/apt/sources.list.d/ 2>/dev/null | xargs -r sudo rm -f
           for i in 1 2 3 4; do
             sudo apt-get update -q -o Acquire::Retries=3 && sudo apt-get install -y -q -o Acquire::Retries=3 ffmpeg fonts-noto-cjk fonts-noto-cjk-extra && break
             [ $i = 4 ] && exit 1; echo "apt failed, retry $i"; sleep 45
