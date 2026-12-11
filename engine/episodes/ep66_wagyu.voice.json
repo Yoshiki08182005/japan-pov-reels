@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep66_wagyu_voice/s1.mp3",
+   "dur": 1.506,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You send the wagyu back."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep66_wagyu_voice/s2.mp3",
+   "dur": 1.435,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Well done."
+    },
+    {
+     "t": 0.733,
+     "text": "With ketchup."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep66_wagyu_voice/s3.mp3",
+   "dur": 1.632,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Wagyu is eaten rare here."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep66_wagyu_voice/s4.mp3",
+   "dur": 2.04,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Just salt,"
+    },
+    {
+     "t": 0.86,
+     "text": "maybe a little wasabi."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep66_wagyu_voice/s5.mp3",
+   "dur": 1.614,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You reach for ketchup, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep66_wagyu_voice/s6.mp3",
+   "dur": 0.939,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He stops you—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep66_wagyu_voice/s7.mp3",
+   "dur": 2.114,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wait, hands still,"
+    },
+    {
+     "t": 1.312,
+     "text": "while it sears."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep66_wagyu_voice/s8.mp3",
+   "dur": 1.768,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Pink inside."
+    },
+    {
+     "t": 0.953,
+     "text": "You did it right."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep66_wagyu_voice/s9.mp3",
+   "dur": 2.279,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The fat is the flavor."
+    },
+    {
+     "t": 1.301,
+     "text": "Don't cook it out."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep66_wagyu_voice/n1.mp3",
+   "dur": 2.119,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.739,
+     "text": "Rare or medium rare."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep66_wagyu_voice/n2.mp3",
+   "dur": 1.883,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE FAT"
+    },
+    {
+     "t": 0.631,
+     "text": "It melts at low heat."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep66_wagyu_voice/n3.mp3",
+   "dur": 2.357,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "NO KETCHUP"
+    },
+    {
+     "t": 1.294,
+     "text": "Salt is enough."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep66_wagyu_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
