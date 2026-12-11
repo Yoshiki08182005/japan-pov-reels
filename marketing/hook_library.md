@@ -658,7 +658,7 @@
 - 根拠：キャプション全文＋2026-12-09の posts スキャン。URL: https://www.instagram.com/reel/DgtWZ3LI9ds/
 - **2026-12-10 10:30 JSTスキャンで 6 → 259いいね（0.31x、コメント1）に約24時間で43倍に急伸し Tier B に昇格 — 小母数アカウントでの遅れてくるブレイク。**
 
-### #69 [watch] @thejapanlogic — 猫カフェで寝ている猫を抱き上げるな（0.067x）
+### #69 [B] @thejapanlogic — 猫カフェで寝ている猫を抱き上げるな（0.067x）
 - **冒頭3秒**：タイトルピル「POV: your first cat cafe in Japan」の下で、POVが寝ている猫を抱き上げる間違いが即座に始まる。
 - **最初の発話**：「POV: your first cat cafe in Japan, and you scooped up the sleeping cat.」
 - **構成**：間違い（寝ている猫を抱き上げる）→ WRONG WAY → THE RIGHT WAY（猫が決める。抱き上げるな、寝ている猫を起こすな、フラッシュ禁止。手を洗い、座って、猫が来るのを待つ）→ 締め。#1/#3 と同じ Tier A テンプレート。
@@ -685,9 +685,16 @@
 - Tier B は題材カテゴリが Tier A に無いときの候補プール。使う場合は「候補」と自覚し、実績が出たら格上げする。
 - 更新：日次 PDCA で競合を再スキャンし、新規アウトライヤーを追加、倍率を更新する。Views が取得できる手段が将来できたら倍率を Views ベースに切り替える。
 
-### #72 [watch] @thejapanlogic — クリスマスイブに現金でチキンを買いに来るな（0.005x）
+### #72 [watch] @thejapanlogic — クリスマスイブに現金でチキンを買いに来るな（0.052x）
 - **冒頭3秒**：タイトルピル「POV: your first Christmas in Japan」の下で、POVがクリスマスイブに現金を持って店に来る間違いが即座に始まる。
 - **最初の発話**：「POV: your first Christmas in Japan, and you walk up to KFC on Christmas Eve with cash.」
 - **構成**：間違い（イブに現金で来る）→ WRONG WAY → THE RIGHT WAY（クリスマスのチキンは数週間前に予約。日と時刻を選んで伝票を保管し受け取る）→ 締め。#1/#3 と同じ Tier A テンプレート。
 - **備考**：2026-12-11 05:24 JSTスキャンの新規POV（2026-12-10 12:02 JST投稿、688いいね・コメント6）。食カテゴリで時季性が強く、朝枠（食）の新規トピック christmas_chicken として制作に指定。自アカでは実在店舗名・商標を使わず一般的なフライドチキン店で制作。
 - 根拠：キャプション全文＋2026-12-11の posts スキャン。URL: https://www.instagram.com/reel/Dgx9xwABVER/
+
+### #73 [watch] @thejapanlogic — 和牛をウェルダンで返してケチャップをかけるな（0.006x）
+- **冒頭3秒**：タイトルピル「POV: your first wagyu in Japan」の下で、POVが和牛をウェルダンで焼き直させケチャップを求める間違いが即座に始まる。
+- **最初の発話**：「POV: your first wagyu in Japan, and you sent it back well done. With ketchup.」
+- **構成**：間違い（ウェルダン＋ケチャップ）→ WRONG WAY → THE RIGHT WAY（和牛の脂は低温で溶ける。レア〜ミディアムレアのまま、ケチャップなしで食べる）→ 締め。#1/#3 と同じ Tier A テンプレート。
+- **備考**：2026-12-11 10:30 JSTスキャンの新規POV（2026-12-10 17:02 JST投稿、822いいね・0.006x、コメント9、フォロワー数131,493で計算）。食カテゴリの最新POVで、ep64投稿後の次回制作トピック wagyu に指定。あわせて #69 猫カフェは 8,601 → 20,475いいね（0.156x）で Tier B に昇格、#70 渋谷自撮りは 722 → 11,556いいね（0.088x）、#72 クリスマスチキンは 688 → 6,833いいね（0.052x）、#63 相撲は 19,900いいね（0.151x）で Tier B に昇格（ただし神聖空間違反ファミリーは自アカで2連続外れのため制作対象外）。
+- 根拠：キャプション全文＋2026-12-11の posts スキャン。URL: https://www.instagram.com/reel/DgygCHXBQUH/
