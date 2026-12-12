@@ -614,6 +614,27 @@
    "title": "POV: your first Shibuya Scramble",
    "used": "ep67_shibuya_selfie",
    "hook_source": "hook_library #70 (near-copy)"
+  },
+  {
+   "slug": "kanpai_beer",
+   "category": "food",
+   "scene": "izakaya drinking party table",
+   "rule": "At a Japanese drinking party, nobody drinks until everyone has a glass and someone calls kanpai — pour for the people beside you first.",
+   "narration": "You drink half your beer before the toast. Nobody drinks until everyone has a glass and someone calls kanpai.",
+   "title": "POV: your first drinking party in Japan",
+   "hook_source": "hook_library #74 (near-copy, watch)",
+   "used": null,
+   "pdca_note": "2026-12-13 morning: drinking/pouring clips could not be generated; draft ep68_kanpai_beer kept locally, pivoted to apple_quarantine."
+  },
+  {
+   "slug": "apple_quarantine",
+   "category": "food",
+   "scene": "airport baggage claim, quarantine beagle",
+   "rule": "Fruit from the plane can't enter Japan — eat it on board or bin it before baggage claim; the quarantine beagles can smell it.",
+   "narration": "You saved the apple from your in-flight meal. Fruit from the plane can't enter Japan, and the quarantine beagles can smell it.",
+   "title": "POV: your first landing in Japan",
+   "hook_source": "hook_library #75 (near-copy, watch)",
+   "used": "ep68_apple_quarantine"
   }
  ]
 }

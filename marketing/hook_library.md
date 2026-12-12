@@ -698,3 +698,17 @@
 - **構成**：間違い（ウェルダン＋ケチャップ）→ WRONG WAY → THE RIGHT WAY（和牛の脂は低温で溶ける。レア〜ミディアムレアのまま、ケチャップなしで食べる）→ 締め。#1/#3 と同じ Tier A テンプレート。
 - **備考**：2026-12-11 10:30 JSTスキャンの新規POV（2026-12-10 17:02 JST投稿、822いいね・0.006x、コメント9、フォロワー数131,493で計算）。食カテゴリの最新POVで、ep64投稿後の次回制作トピック wagyu に指定。あわせて #69 猫カフェは 8,601 → 20,475いいね（0.156x）で Tier B に昇格、#70 渋谷自撮りは 722 → 11,556いいね（0.088x）、#72 クリスマスチキンは 688 → 6,833いいね（0.052x）、#63 相撲は 19,900いいね（0.151x）で Tier B に昇格（ただし神聖空間違反ファミリーは自アカで2連続外れのため制作対象外）。
 - 根拠：キャプション全文＋2026-12-11の posts スキャン。URL: https://www.instagram.com/reel/DgygCHXBQUH/
+
+### #74 [watch] @thejapanlogic — 乾杯の前にビールを半分飲むな（0.044x）
+- **冒頭3秒**：タイトルピル「POV: your first drinking party in Japan」の下で、POVが乾杯前にビールを半分飲む間違いが即座に始まる。
+- **最初の発話**：「POV: your first drinking party in Japan, and you drank half your beer before the toast.」
+- **構成**：間違い（乾杯前に飲む）→ WRONG WAY → THE RIGHT WAY（全員にグラスが行き渡り、誰かが乾杯をかけるまで飲まない。隣の人に注ぎ、注ぎ返してもらう）→ 締め。#1/#3 と同じ Tier A テンプレート。
+- **備考**：2026-12-13 05:24 JSTスキャンの新規POV（2026-12-11 12:02 JST投稿、5,902いいね・0.044x、コメント21、フォロワー数134,755で計算）。食カテゴリの最新POVで、本日朝枠の題材 kanpai_beer（ep68）に指定。あわせて新規POV2本を確認：機内食のリンゴ持ち込み（2026-12-11 17:01 JST投稿、14,366いいね・0.107x）と赤ペンで名前（2026-12-12 12:01 JST投稿、682いいね・0.005x）— 次回以降の候補として様子見。
+- 根拠：キャプション全文＋2026-12-13の posts スキャン。URL: https://www.instagram.com/reel/Dg0imcYBLsF/
+
+### #75 [watch] @thejapanlogic — 機内食のリンゴを日本に持ち込むな（0.107x）
+- **冒頭3秒**：タイトルピル「POV: your first landing in Japan」の下で、機内食のリンゴを後で食べようと持ち込む間違いが即座に始まる。
+- **最初の発話**：「POV: your first landing in Japan, and you saved the apple from your in-flight meal for later.」
+- **構成**：間違い（リンゴを持ち込む）→ WRONG WAY → THE RIGHT WAY（果物は持ち込み不可。機内で食べるか捨てる。検疫ビーグルが嗅ぎ当てる）→ 締め。#1/#3 と同じ Tier A テンプレート。
+- **備考**：2026-12-13 05:24 JSTスキャンの新規POV（2026-12-11 17:01 JST投稿、14,366いいね・0.107x、コメント60、フォロワー数134,755で計算）。本日朝枠は当初 #74 乾杯ビールで制作したが飲酒クリップが生成できず、本題材 apple_quarantine（ep68）に切り替え。
+- 根拠：キャプション全文＋2026-12-13の posts スキャン。URL: https://www.instagram.com/reel/Dg1EyhYTsN0/

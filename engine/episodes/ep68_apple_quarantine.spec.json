@@ -1,0 +1,326 @@
+{
+ "art": {
+  "bubble": "りんごはダメよ！",
+  "bubble_en": "No apples!",
+  "title": "POV: your first landing in Japan"
+ },
+ "cards": [
+  {
+   "icon": "dish",
+   "line": "n1",
+   "sign_text": "NO FRUIT",
+   "title": "THE RULE"
+  },
+  {
+   "icon": "owner",
+   "line": "n2",
+   "sign_text": "THE BEAGLE",
+   "title": "THE DOG"
+  },
+  {
+   "icon": "ticket",
+   "line": "n3",
+   "sign_text": "EAT OR BIN",
+   "title": "THE CHOICE"
+  }
+ ],
+ "endcard": {
+  "case": "CASE No.66",
+  "line1": "EAT IT",
+  "line2": "OR BIN IT",
+  "line_id": "n4"
+ },
+ "narration": {
+  "chains": [
+   [
+    [
+     "s1",
+     "freeze_in",
+     0.0
+    ],
+    [
+     "s2",
+     "verdict",
+     0.3
+    ],
+    [
+     "s3",
+     "chapter",
+     0.15
+    ]
+   ],
+   [
+    [
+     "s5",
+     "accept",
+     1.95
+    ],
+    [
+     "s6",
+     "shout",
+     0.12
+    ]
+   ]
+  ],
+  "constraints": [
+   {
+    "end_before": {
+     "off": 0.0,
+     "seg": "accept"
+    },
+    "line": "s3",
+    "margin": 0.05
+   },
+   {
+    "end_before": {
+     "off": 1.5,
+     "seg": "shout"
+    },
+    "line": "s6",
+    "margin": 0.15
+   }
+  ],
+  "order": [
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7",
+   "s8",
+   "s9"
+  ],
+  "singles": [
+   [
+    "s4",
+    "accept",
+    0.15
+   ],
+   [
+    "s7",
+    "waiting",
+    0.35
+   ],
+   [
+    "s8",
+    "payoff",
+    0.9
+   ],
+   [
+    "s9",
+    "payoff",
+    3.3
+   ]
+  ]
+ },
+ "overlays": [
+  {
+   "cx": 540,
+   "cy": 990,
+   "file": "stamp_wrong.png",
+   "off": 0.35,
+   "seg": "verdict",
+   "type": "stamp",
+   "until_seg": "verdict",
+   "w": 1290
+  },
+  {
+   "cx": 540,
+   "cy": 880,
+   "dur": 1.8,
+   "file": "pill_rightway.png",
+   "off": 0.2,
+   "seg": "chapter",
+   "type": "pop"
+  },
+  {
+   "file": "bubble_shout.png",
+   "off": 1.45,
+   "pos": [
+    90,
+    350
+   ],
+   "seg": "shout",
+   "type": "bubble",
+   "until_seg": "shout"
+  },
+  {
+   "cx": 540,
+   "cy": 920,
+   "file": "stamp_right.png",
+   "off": 0.6,
+   "seg": "payoff",
+   "type": "stamp",
+   "until_seg": "payoff",
+   "w": 1240
+  }
+ ],
+ "pdca": {
+  "category": "food",
+  "gags": [
+   "freeze snap inside a moving clip (quarantine beagle sits by the bag while officers and travelers freeze mid-stare, conveyor and crowd keep moving)",
+   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+   "silence-to-shout (female quarantine officer: りんごはダメよ！ / No apples!)",
+   "the wait (POV stands still while the beagle sits and stares)",
+   "punchline: The dog knew. Before you did."
+  ],
+  "hook": "You saved the apple.",
+  "hook_source": "hook_library #75 (near-copy)",
+  "note": "2026-12-13 morning slot (food): PIVOT from kanpai_beer (hook #74) after its drinking/pouring clips could not be generated (only chapter/payoff succeeded), so the all-clips rule could not be met; kanpai draft kept locally, topic returned to queue. NEW topic apple_quarantine — near-copy of @thejapanlogic landing/apple POV posted 2026-12-11 17:01 JST (14,366 likes, 0.107x at 2026-12-13 05:24 JST scan, hook_library #75 watch). Previous post ep67 shibuya_selfie is transit, so category changes. JP shout is the female quarantine officer, voiced ja-JP-NanamiNeural (female voice, feminine よ ending); bubble carries EN translation underneath. Four clips generated text-to-video (freeze/chapter/accept/payoff); shout and waiting reuse later parts of accept/freeze clips as animated footage.",
+  "rule": "Fruit from the plane can't enter Japan — eat it on board or bin it before baggage claim; the quarantine beagles can smell it.",
+  "topic": "apple_quarantine"
+ },
+ "segments": [
+  {
+   "dur": 2.2,
+   "file": "freeze.mp4",
+   "in": 0.0,
+   "kind": "clip",
+   "name": "freeze_in",
+   "snap_off": 1.5
+  },
+  {
+   "dur": 2.2,
+   "file": "freeze.mp4",
+   "in": 1.0,
+   "kind": "clip",
+   "name": "verdict"
+  },
+  {
+   "dur": 2.2,
+   "file": "chapter.mp4",
+   "in": 0.2,
+   "kind": "clip",
+   "name": "chapter"
+  },
+  {
+   "dur": 3.6,
+   "file": "accept.mp4",
+   "in": 0.3,
+   "kind": "clip",
+   "name": "accept"
+  },
+  {
+   "dur": 4.0,
+   "file": "accept.mp4",
+   "in": 4.2,
+   "kind": "clip",
+   "name": "shout"
+  },
+  {
+   "dur": 5.2,
+   "file": "freeze.mp4",
+   "in": 3.8,
+   "kind": "clip",
+   "name": "waiting"
+  },
+  {
+   "dur": 6.0,
+   "file": "payoff.mp4",
+   "in": 0.3,
+   "kind": "clip",
+   "name": "payoff"
+  }
+ ],
+ "sfx": [
+  {
+   "gain": -8,
+   "off": 1.45,
+   "seg": "freeze_in",
+   "src": "lib:shock",
+   "trim": 1.1
+  },
+  {
+   "gain": -14,
+   "off": 0.0,
+   "seg": "verdict",
+   "src": "lib:whoosh_switch2"
+  },
+  {
+   "gain": -4,
+   "off": 0.35,
+   "seg": "verdict",
+   "src": "lib:impact_don"
+  },
+  {
+   "gain": -12,
+   "off": 0.05,
+   "seg": "chapter",
+   "src": "lib:whoosh_switch2"
+  },
+  {
+   "gain": -15,
+   "off": 0.3,
+   "seg": "accept",
+   "src": "lib:whoosh_slide"
+  },
+  {
+   "gain": -15,
+   "off": 0.8,
+   "seg": "shout",
+   "src": "lib:whoosh_slide"
+  },
+  {
+   "gain": -18,
+   "off": 0.5,
+   "seg": "waiting",
+   "src": "lib:countdown_tick"
+  },
+  {
+   "gain": -17,
+   "off": 0.05,
+   "seg": "payoff",
+   "src": "lib:impact_don",
+   "trim": 0.5
+  },
+  {
+   "gain": -4,
+   "off": 0.6,
+   "seg": "payoff",
+   "src": "lib:impact_don"
+  },
+  {
+   "gain": -10,
+   "off": 0.65,
+   "seg": "payoff",
+   "src": "lib:sparkle"
+  },
+  {
+   "gain": -12,
+   "off": 3.45,
+   "seg": "payoff",
+   "src": "lib:end_tirin"
+  },
+  {
+   "gain": -16,
+   "off": 0.0,
+   "seg": "card1",
+   "src": "lib:text_tin"
+  },
+  {
+   "gain": -16,
+   "off": 0.0,
+   "seg": "card2",
+   "src": "lib:text_tin"
+  },
+  {
+   "gain": -16,
+   "off": 0.0,
+   "seg": "card3",
+   "src": "lib:text_tin"
+  },
+  {
+   "gain": -13,
+   "off": 0.1,
+   "seg": "endcard",
+   "src": "lib:sparkle"
+  }
+ ],
+ "shout": {
+  "gain_db": 7,
+  "jp_line": "shout",
+  "off": 1.5,
+  "seg": "shout"
+ }
+}
