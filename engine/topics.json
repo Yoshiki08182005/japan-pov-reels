@@ -604,6 +604,16 @@
    "title": "POV: your first tax-free refund check in Japan",
    "hook_source": "hook_library #68 (near-copy, Tier B)",
    "pdca_note": "2026-12-12 PDCA: designated next production after ep66_wagyu posts. @dothisinjapan original jumped 6 -> 259 likes (0.31x, Tier B) by 2026-12-10 scan; non-sacred retail/money family, avoiding the sacred-space family that failed on ep55/ep59 and the weak seasonal-food start of ep64 (1 like at ~14h)."
+  },
+  {
+   "slug": "shibuya_selfie",
+   "category": "transit",
+   "scene": "Shibuya scramble crossing at dusk",
+   "rule": "Never stop in the middle of the Scramble for a selfie — keep walking with the flow, take the photo from above.",
+   "narration": "You stop for a selfie in the middle of the Scramble. Two thousand people are crossing — nobody stops here.",
+   "title": "POV: your first Shibuya Scramble",
+   "used": "ep67_shibuya_selfie",
+   "hook_source": "hook_library #70 (near-copy)"
   }
  ]
 }

@@ -1,0 +1,326 @@
+{
+ "art": {
+  "bubble": "止まらないでください！",
+  "bubble_en": "Please don't stop!",
+  "title": "POV: your first Shibuya Scramble"
+ },
+ "cards": [
+  {
+   "icon": "ticket",
+   "line": "n1",
+   "sign_text": "KEEP WALKING",
+   "title": "THE RULE"
+  },
+  {
+   "icon": "machine",
+   "line": "n2",
+   "sign_text": "EVERY GREEN",
+   "title": "THE FLOW"
+  },
+  {
+   "icon": "coin",
+   "line": "n3",
+   "sign_text": "FROM ABOVE",
+   "title": "THE SHOT"
+  }
+ ],
+ "endcard": {
+  "case": "CASE No.65",
+  "line1": "KEEP",
+  "line2": "WALKING",
+  "line_id": "n4"
+ },
+ "narration": {
+  "chains": [
+   [
+    [
+     "s1",
+     "freeze_in",
+     0.0
+    ],
+    [
+     "s2",
+     "verdict",
+     0.3
+    ],
+    [
+     "s3",
+     "chapter",
+     0.15
+    ]
+   ],
+   [
+    [
+     "s5",
+     "accept",
+     1.95
+    ],
+    [
+     "s6",
+     "shout",
+     0.12
+    ]
+   ]
+  ],
+  "constraints": [
+   {
+    "end_before": {
+     "off": 0.0,
+     "seg": "accept"
+    },
+    "line": "s3",
+    "margin": 0.05
+   },
+   {
+    "end_before": {
+     "off": 1.5,
+     "seg": "shout"
+    },
+    "line": "s6",
+    "margin": 0.15
+   }
+  ],
+  "order": [
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7",
+   "s8",
+   "s9"
+  ],
+  "singles": [
+   [
+    "s4",
+    "accept",
+    0.15
+   ],
+   [
+    "s7",
+    "waiting",
+    0.35
+   ],
+   [
+    "s8",
+    "payoff",
+    0.9
+   ],
+   [
+    "s9",
+    "payoff",
+    3.3
+   ]
+  ]
+ },
+ "overlays": [
+  {
+   "cx": 540,
+   "cy": 990,
+   "file": "stamp_wrong.png",
+   "off": 0.35,
+   "seg": "verdict",
+   "type": "stamp",
+   "until_seg": "verdict",
+   "w": 1290
+  },
+  {
+   "cx": 540,
+   "cy": 880,
+   "dur": 1.8,
+   "file": "pill_rightway.png",
+   "off": 0.2,
+   "seg": "chapter",
+   "type": "pop"
+  },
+  {
+   "file": "bubble_shout.png",
+   "off": 1.45,
+   "pos": [
+    90,
+    350
+   ],
+   "seg": "shout",
+   "type": "bubble",
+   "until_seg": "shout"
+  },
+  {
+   "cx": 540,
+   "cy": 920,
+   "file": "stamp_right.png",
+   "off": 0.6,
+   "seg": "payoff",
+   "type": "stamp",
+   "until_seg": "payoff",
+   "w": 1240
+  }
+ ],
+ "pdca": {
+  "category": "transit",
+  "gags": [
+   "freeze snap inside a moving clip (POV stops mid-Scramble for a selfie while officer and pedestrians freeze mid-stare, crowd keeps streaming behind)",
+   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+   "silence-to-shout (female traffic officer: 止まらないでください！ / Please don't stop!)",
+   "the wait (long walk with the flow, phone tucked away)",
+   "punchline: The crossing is the photo. You're not."
+  ],
+  "hook": "You stop for a selfie.",
+  "hook_source": "hook_library #70 (near-copy)",
+  "note": "2026-12-12 night slot (transit/safety): NEW topic shibuya_selfie — near-copy of @thejapanlogic Shibuya Scramble selfie POV (hook_library #70, 722 -> 11,556 likes by 2026-12-11 scan). No unused transit/safety topic in queue; previous post ep66 wagyu is food, so category changes. tax_free_refund_check (retail, PDCA-designated) stays queued for a midday slot. JP shout is the female traffic officer, voiced ja-JP-NanamiNeural (female voice, polite feminine ください ending); bubble carries EN translation underneath.",
+  "rule": "At the Shibuya Scramble, never stop in the middle for a selfie — keep walking with the flow and take the photo from above.",
+  "topic": "shibuya_selfie"
+ },
+ "segments": [
+  {
+   "dur": 2.2,
+   "file": "freeze.mp4",
+   "in": 0.0,
+   "kind": "clip",
+   "name": "freeze_in",
+   "snap_off": 1.5
+  },
+  {
+   "dur": 2.2,
+   "file": "freeze.mp4",
+   "in": 1.0,
+   "kind": "clip",
+   "name": "verdict"
+  },
+  {
+   "dur": 2.2,
+   "file": "chapter.mp4",
+   "in": 0.2,
+   "kind": "clip",
+   "name": "chapter"
+  },
+  {
+   "dur": 3.6,
+   "file": "accept.mp4",
+   "in": 0.3,
+   "kind": "clip",
+   "name": "accept"
+  },
+  {
+   "dur": 4.0,
+   "file": "shout.mp4",
+   "in": 0.45,
+   "kind": "clip",
+   "name": "shout"
+  },
+  {
+   "dur": 5.2,
+   "file": "waiting.mp4",
+   "in": 1.0,
+   "kind": "clip",
+   "name": "waiting"
+  },
+  {
+   "dur": 6.0,
+   "file": "payoff.mp4",
+   "in": 0.3,
+   "kind": "clip",
+   "name": "payoff"
+  }
+ ],
+ "sfx": [
+  {
+   "gain": -8,
+   "off": 1.45,
+   "seg": "freeze_in",
+   "src": "lib:shock",
+   "trim": 1.1
+  },
+  {
+   "gain": -14,
+   "off": 0.0,
+   "seg": "verdict",
+   "src": "lib:whoosh_switch2"
+  },
+  {
+   "gain": -4,
+   "off": 0.35,
+   "seg": "verdict",
+   "src": "lib:impact_don"
+  },
+  {
+   "gain": -12,
+   "off": 0.05,
+   "seg": "chapter",
+   "src": "lib:whoosh_switch2"
+  },
+  {
+   "gain": -15,
+   "off": 0.3,
+   "seg": "accept",
+   "src": "lib:whoosh_slide"
+  },
+  {
+   "gain": -15,
+   "off": 0.8,
+   "seg": "shout",
+   "src": "lib:whoosh_slide"
+  },
+  {
+   "gain": -18,
+   "off": 0.5,
+   "seg": "waiting",
+   "src": "lib:countdown_tick"
+  },
+  {
+   "gain": -17,
+   "off": 0.05,
+   "seg": "payoff",
+   "src": "lib:impact_don",
+   "trim": 0.5
+  },
+  {
+   "gain": -4,
+   "off": 0.6,
+   "seg": "payoff",
+   "src": "lib:impact_don"
+  },
+  {
+   "gain": -10,
+   "off": 0.65,
+   "seg": "payoff",
+   "src": "lib:sparkle"
+  },
+  {
+   "gain": -12,
+   "off": 3.45,
+   "seg": "payoff",
+   "src": "lib:end_tirin"
+  },
+  {
+   "gain": -16,
+   "off": 0.0,
+   "seg": "card1",
+   "src": "lib:text_tin"
+  },
+  {
+   "gain": -16,
+   "off": 0.0,
+   "seg": "card2",
+   "src": "lib:text_tin"
+  },
+  {
+   "gain": -16,
+   "off": 0.0,
+   "seg": "card3",
+   "src": "lib:text_tin"
+  },
+  {
+   "gain": -13,
+   "off": 0.1,
+   "seg": "endcard",
+   "src": "lib:sparkle"
+  }
+ ],
+ "shout": {
+  "gain_db": 7,
+  "jp_line": "shout",
+  "off": 1.5,
+  "seg": "shout"
+ }
+}
