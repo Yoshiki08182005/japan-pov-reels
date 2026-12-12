@@ -1,23 +1,23 @@
 {
- "ep": "ep66_wagyu",
- "topic": "wagyu",
- "category": "food",
- "hook": "You send the wagyu back.",
- "hook_source": "hook_library #73 (near-copy)",
- "rule": "Wagyu fat melts at low heat — eat it rare or medium rare with salt, never well done, and never with ketchup.",
- "length_s": 38.0,
+ "ep": "ep67_shibuya_selfie",
+ "topic": "shibuya_selfie",
+ "category": "transit",
+ "hook": "You stop for a selfie.",
+ "hook_source": "hook_library #70 (near-copy)",
+ "rule": "At the Shibuya Scramble, never stop in the middle for a selfie — keep walking with the flow and take the photo from above.",
+ "length_s": 38.04,
  "gags": [
-  "freeze snap inside a moving clip (POV hand squeezes ketchup over grey well-done wagyu while chef and customers freeze mid-stare, griddle steam and lanterns keep moving)",
+  "freeze snap inside a moving clip (POV stops mid-Scramble for a selfie while officer and pedestrians freeze mid-stare, crowd keeps streaming behind)",
   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
-  "silence-to-shout (male chef: ケチャップはなしだぞ！ / No ketchup!)",
-  "the wait (POV hands still on counter while wagyu sears)",
-  "punchline: The fat is the flavor. Don't cook it out."
+  "silence-to-shout (female traffic officer: 止まらないでください！ / Please don't stop!)",
+  "the wait (long walk with the flow, phone tucked away)",
+  "punchline: The crossing is the photo. You're not."
  ],
  "cover": [
   1.0,
-  "POV:|your first|wagyu",
-  "in Japan",
+  "POV:|your first|Shibuya Scramble",
+  "",
   ""
  ],
- "caption": "Rare or well done — how did you order your first wagyu? 👇\n\nPOV: your first wagyu in Japan. You send it back well done, with ketchup — and the whole counter freezes. 🥩\n\nThe logic: wagyu fat melts at low heat. Eat it rare or medium rare with a little salt — cooking it through melts the flavor right out.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #wagyu"
+ "caption": "Selfie in the middle or photo from above — what did you do at the Scramble? 👇\n\nPOV: your first Shibuya Scramble. You stop in the middle for a selfie — and two thousand people have to flow around you. 📸\n\nThe logic: nobody stops here. Keep walking with the flow, and take the famous shot from above instead.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #shibuya"
 }
