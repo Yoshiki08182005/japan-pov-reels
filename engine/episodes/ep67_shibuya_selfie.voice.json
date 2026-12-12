@@ -14,25 +14,25 @@
   },
   "s2": {
    "file": "ep67_shibuya_selfie_voice/s2.mp3",
-   "dur": 1.788,
+   "dur": 1.546,
    "chunks": [
     {
      "t": 0.0,
      "text": "In the middle."
     },
     {
-     "t": 0.831,
-     "text": "Of the Scramble."
+     "t": 0.847,
+     "text": "Of it all."
     }
    ]
   },
   "s3": {
    "file": "ep67_shibuya_selfie_voice/s3.mp3",
-   "dur": 2.697,
+   "dur": 1.349,
    "chunks": [
     {
      "t": 0.0,
-     "text": "Nobody stops here. Ever."
+     "text": "Nobody stops here."
     }
    ]
   },
@@ -52,7 +52,7 @@
   },
   "s5": {
    "file": "ep67_shibuya_selfie_voice/s5.mp3",
-   "dur": 1.506,
+   "dur": 1.507,
    "chunks": [
     {
      "t": 0.0,
@@ -142,7 +142,7 @@
   },
   "n3": {
    "file": "ep67_shibuya_selfie_voice/n3.mp3",
-   "dur": 1.892,
+   "dur": 1.894,
    "chunks": [
     {
      "t": 0.0,
