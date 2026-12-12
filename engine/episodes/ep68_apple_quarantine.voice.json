@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep68_apple_quarantine_voice/s1.mp3",
+   "dur": 1.244,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You saved the apple."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep68_apple_quarantine_voice/s2.mp3",
+   "dur": 1.586,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "From the plane."
+    },
+    {
+     "t": 0.941,
+     "text": "For later."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep68_apple_quarantine_voice/s3.mp3",
+   "dur": 1.57,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Fruit can't enter Japan."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep68_apple_quarantine_voice/s4.mp3",
+   "dur": 1.738,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The beagle smells it"
+    },
+    {
+     "t": 1.161,
+     "text": "anyway."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep68_apple_quarantine_voice/s5.mp3",
+   "dur": 1.562,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You hand it over, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep68_apple_quarantine_voice/s6.mp3",
+   "dur": 1.016,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She holds it up—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep68_apple_quarantine_voice/s7.mp3",
+   "dur": 1.723,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The dog sits."
+    },
+    {
+     "t": 0.953,
+     "text": "You don't move."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep68_apple_quarantine_voice/s8.mp3",
+   "dur": 1.879,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Bin it."
+    },
+    {
+     "t": 0.537,
+     "text": "Or eat it on board."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep68_apple_quarantine_voice/s9.mp3",
+   "dur": 1.727,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The dog knew."
+    },
+    {
+     "t": 0.895,
+     "text": "Before you did."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep68_apple_quarantine_voice/n1.mp3",
+   "dur": 2.043,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.768,
+     "text": "No fruit from the plane."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep68_apple_quarantine_voice/n2.mp3",
+   "dur": 1.989,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE DOG"
+    },
+    {
+     "t": 0.504,
+     "text": "Beagles check every bag."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep68_apple_quarantine_voice/n3.mp3",
+   "dur": 2.009,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE CHOICE"
+    },
+    {
+     "t": 0.957,
+     "text": "Eat it or bin it."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep68_apple_quarantine_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}

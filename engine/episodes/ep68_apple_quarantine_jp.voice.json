@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep68_apple_quarantine_jp_voice/shout.mp3",
+   "dur": 1.289,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "りんごはダメよ！"
+    }
+   ]
+  }
+ }
+}
