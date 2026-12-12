@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep67_shibuya_selfie_voice/s1.mp3",
+   "dur": 1.424,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You stop for a selfie."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep67_shibuya_selfie_voice/s2.mp3",
+   "dur": 1.788,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "In the middle."
+    },
+    {
+     "t": 0.831,
+     "text": "Of the Scramble."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep67_shibuya_selfie_voice/s3.mp3",
+   "dur": 2.697,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Nobody stops here. Ever."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep67_shibuya_selfie_voice/s4.mp3",
+   "dur": 2.077,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Two thousand people"
+    },
+    {
+     "t": 1.007,
+     "text": "are crossing right now."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep67_shibuya_selfie_voice/s5.mp3",
+   "dur": 1.506,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You raise the phone, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep67_shibuya_selfie_voice/s6.mp3",
+   "dur": 1.004,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She stops you—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep67_shibuya_selfie_voice/s7.mp3",
+   "dur": 1.813,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You walk with the flow,"
+    },
+    {
+     "t": 1.15,
+     "text": "phone away."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep67_shibuya_selfie_voice/s8.mp3",
+   "dur": 1.858,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "From above."
+    },
+    {
+     "t": 0.802,
+     "text": "Now that's the shot."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep67_shibuya_selfie_voice/s9.mp3",
+   "dur": 1.953,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The crossing is the photo."
+    },
+    {
+     "t": 1.361,
+     "text": "You're not."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep67_shibuya_selfie_voice/n1.mp3",
+   "dur": 1.691,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.721,
+     "text": "Keep walking."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep67_shibuya_selfie_voice/n2.mp3",
+   "dur": 2.576,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE FLOW"
+    },
+    {
+     "t": 0.634,
+     "text": "Thousands cross every green."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep67_shibuya_selfie_voice/n3.mp3",
+   "dur": 1.892,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE SHOT"
+    },
+    {
+     "t": 0.692,
+     "text": "Take it from above."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep67_shibuya_selfie_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
