@@ -1,1 +1,23 @@
-{"caption": "Book the seat or stand in the deck — what did you do on the New Year Nozomi? 👇\n\nPOV: New Year in Japan. You sit in the empty Nozomi seat with an unreserved ticket — and the whole car freezes. 🚄\n\nThe logic: at New Year, every Nozomi seat is reserved. An empty seat still belongs to someone — book ahead, or take the Hikari unreserved cars instead.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #shinkansen", "category": "transit", "cover": [1.0, "POV:|New Year", "in Japan", ""], "ep": "ep65_nozomi_reserved", "gags": ["freeze snap inside a moving clip (POV hands push an unreserved ticket toward the empty seat while grandmother and conductor freeze mid-stare, scenery and straps keep moving)", "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)", "silence-to-shout (male conductor: 全席指定だぞ！ / Every seat is reserved!)", "the wait (POV stands in the deck gripping the pole while the grandmother relaxes in her reserved seat)", "punchline: Empty seat. Still not yours."], "hook": "You sit in the empty seat.", "hook_source": "hook_library #54 (near-copy)", "length_s": 38.0, "rule": "At New Year the Nozomi is all reserved seats — an unreserved ticket gets you the deck, not an empty seat. Book a reserved seat, or ride Hikari/Kodama unreserved cars.", "topic": "nozomi_reserved"}
+{
+ "ep": "ep66_wagyu",
+ "topic": "wagyu",
+ "category": "food",
+ "hook": "You send the wagyu back.",
+ "hook_source": "hook_library #73 (near-copy)",
+ "rule": "Wagyu fat melts at low heat — eat it rare or medium rare with salt, never well done, and never with ketchup.",
+ "length_s": 38.0,
+ "gags": [
+  "freeze snap inside a moving clip (POV hand squeezes ketchup over grey well-done wagyu while chef and customers freeze mid-stare, griddle steam and lanterns keep moving)",
+  "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+  "silence-to-shout (male chef: ケチャップはなしだぞ！ / No ketchup!)",
+  "the wait (POV hands still on counter while wagyu sears)",
+  "punchline: The fat is the flavor. Don't cook it out."
+ ],
+ "cover": [
+  1.0,
+  "POV:|your first|wagyu",
+  "in Japan",
+  ""
+ ],
+ "caption": "Rare or well done — how did you order your first wagyu? 👇\n\nPOV: your first wagyu in Japan. You send it back well done, with ketchup — and the whole counter freezes. 🥩\n\nThe logic: wagyu fat melts at low heat. Eat it rare or medium rare with a little salt — cooking it through melts the flavor right out.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #wagyu"
+}
