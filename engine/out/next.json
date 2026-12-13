@@ -1,23 +1,23 @@
 {
- "ep": "ep68_apple_quarantine",
- "topic": "apple_quarantine",
- "category": "food",
- "hook": "You saved the apple.",
- "hook_source": "hook_library #75 (near-copy)",
- "rule": "Fruit from the plane can't enter Japan — eat it on board or bin it before baggage claim; the quarantine beagles can smell it.",
+ "ep": "ep69_tax_free_refund_check",
+ "topic": "tax_free_refund_check",
+ "category": "retail",
+ "hook": "You gave one souvenir away.",
+ "hook_source": "hook_library #68 (near-copy, Tier B)",
+ "rule": "Tax-free goods must stay with you until departure — give one away before the customs check and the whole receipt loses its refund.",
  "length_s": 38.0,
  "gags": [
-  "freeze snap inside a moving clip (quarantine beagle sits by the bag while officers and travelers freeze mid-stare, conveyor and crowd keep moving)",
+  "freeze snap inside a moving clip (officer and travelers freeze staring at the empty slot while banners sway and travelers keep walking)",
   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
-  "silence-to-shout (female quarantine officer: りんごはダメよ！ / No apples!)",
-  "the wait (POV stands still while the beagle sits and stares)",
-  "punchline: The dog knew. Before you did."
+  "silence-to-shout (female customs officer: 一つ足りないわ！ / One is missing!)",
+  "the wait (officer counts twice, taps the empty slot)",
+  "punchline: One gift. Zero refund."
  ],
  "cover": [
   1.0,
-  "POV:|your first|landing",
+  "POV:|your first|tax-free refund",
   "in Japan",
   ""
  ],
- "caption": "Eat it on the plane or bin it at arrivals — what did you do with your in-flight apple? 👇\n\nPOV: your first landing in Japan. You saved the apple from your in-flight meal for later — and the quarantine beagle already knows. 🍎🐶\n\nThe logic: fruit from the plane can't come into Japan. Eat it on board, or bin it before baggage claim.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #quarantinedog"
+ "caption": "Keep it or gift it — what did you do with your tax-free souvenirs? 👇\n\nPOV: your first tax-free refund in Japan. You gave one souvenir to a friend — and customs counts every single one. 🧳\n\nThe logic: tax-free goods stay with you until departure. Scan your passport before you check your bags — one item missing, and the whole refund is gone.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #taxfree"
 }
