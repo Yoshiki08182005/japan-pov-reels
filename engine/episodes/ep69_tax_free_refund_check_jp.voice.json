@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep69_tax_free_refund_check_jp_voice/shout.mp3",
+   "dur": 1.31,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "一つ足りないわ！"
+    }
+   ]
+  }
+ }
+}
