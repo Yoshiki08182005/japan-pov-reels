@@ -712,3 +712,31 @@
 - **構成**：間違い（リンゴを持ち込む）→ WRONG WAY → THE RIGHT WAY（果物は持ち込み不可。機内で食べるか捨てる。検疫ビーグルが嗅ぎ当てる）→ 締め。#1/#3 と同じ Tier A テンプレート。
 - **備考**：2026-12-13 05:24 JSTスキャンの新規POV（2026-12-11 17:01 JST投稿、14,366いいね・0.107x、コメント60、フォロワー数134,755で計算）。本日朝枠は当初 #74 乾杯ビールで制作したが飲酒クリップが生成できず、本題材 apple_quarantine（ep68）に切り替え。
 - 根拠：キャプション全文＋2026-12-13の posts スキャン。URL: https://www.instagram.com/reel/Dg1EyhYTsN0/
+
+### #76 [watch] @thejapanlogic — お礼カードに赤ペンで名前を書くな（0.124x）
+- **冒頭3秒**：タイトルピル「POV: your first thank-you card in Japan」の下で、相手の名前を赤ペンで書く間違いが即座に始まる。
+- **最初の発話**：「POV: your first thank-you card in Japan, and you wrote her name in red.」
+- **構成**：間違い（赤で名前）→ WRONG WAY → THE RIGHT WAY（墓石では生者の名前を赤く塗るため、名前は黒で書き赤は添削用）→ 締め。
+- **備考**：2026-12-13スキャン682いいね（0.005x）→2026-12-14 PDCAで16,998いいね（0.124x、約46h）— 遅れてくるブレイク。ep69投稿後の次回制作 red_name_pen に指定（死のタブー系、箸渡しと同筋）。
+- 根拠：キャプション全文＋2026-12-14の posts スキャン。URL: https://www.instagram.com/reel/Dg3HRjFsGD8/
+
+### #77 [Tier B] @thejapanlogic — お守りを開けるな（0.160x）
+- **冒頭3秒**：タイトルピル「POV: your first lucky charm in Japan」の下で、お守りを破って中を見る間違いが即座に始まる。
+- **最初の発話**：「POV: your first lucky charm in Japan, and you ripped it open to see what's inside.」
+- **構成**：間違い（お守りを開ける）→ WRONG WAY → THE RIGHT WAY（封印が本体。開けずに持ち歩き、約1年で神社へ返す）→ 締め。
+- **備考**：2026-12-12 17:03 JST投稿、2026-12-14 PDCAで21,923いいね（0.160x、Tier B）。red_name_pen の次の候補（神聖物系のため後回し）。
+- 根拠：キャプション全文＋2026-12-14の posts スキャン。URL: https://www.instagram.com/reel/Dg3pyTQisG2/
+
+### #78 [watch] @thejapanlogic — タクシーの自動ドアと格闘するな（0.037x）
+- **冒頭3秒**：タイトルピル「POV: your first taxi in Japan」の下で、自動ドアを引く間違いが即座に始まる。
+- **最初の発話**：「POV: your first taxi in Japan, and you fought the door.」
+- **構成**：間違い（ドアを引く・閉める）→ WRONG WAY → THE RIGHT WAY（後部ドアは自動。離れて待つ）→ 締め。
+- **備考**：2026-12-13 12:01 JST投稿、5,111いいね（0.037x）。自アカは taxi_door（ep50）制作済みのため新規制作なし。
+- 根拠：キャプション全文＋2026-12-14の posts スキャン。URL: https://www.instagram.com/reel/Dg5sE_FvpJN/
+
+### #79 [watch] @thejapanlogic — 赤マントに「赤」と答えるな（0.005x）
+- **冒頭3秒**：タイトルピル「POV: your first haunted toilet in Japan」の下で、赤い紙を選ぶ間違いが即座に始まる。
+- **最初の発話**：「POV: your first haunted toilet in Japan, and you picked red.」
+- **構成**：間違い（赤を選ぶ）→ WRONG WAY → THE RIGHT WAY（伝承では「紙はいらない」と答える。ティッシュを持ち歩く）→ 締め。
+- **備考**：2026-12-13 17:02 JST投稿、722いいね（0.005x、61.3秒）。様子見、翌日再確認。
+- 根拠：キャプション全文＋2026-12-14の posts スキャン。URL: https://www.instagram.com/reel/Dg6OgGSSWQA/
