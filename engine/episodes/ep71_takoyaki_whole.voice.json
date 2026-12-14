@@ -1,0 +1,172 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep71_takoyaki_whole_voice/s1.mp3",
+   "dur": 1.696,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You ate the takoyaki whole."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep71_takoyaki_whole_voice/s2.mp3",
+   "dur": 1.235,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Fresh off the grill."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep71_takoyaki_whole_voice/s3.mp3",
+   "dur": 1.827,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The inside is"
+    },
+    {
+     "t": 0.849,
+     "text": "basically lava."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep71_takoyaki_whole_voice/s4.mp3",
+   "dur": 2.033,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Outside crispy,"
+    },
+    {
+     "t": 1.138,
+     "text": "inside molten."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep71_takoyaki_whole_voice/s5.mp3",
+   "dur": 1.515,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The chef sees you, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep71_takoyaki_whole_voice/s6.mp3",
+   "dur": 0.852,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep71_takoyaki_whole_voice/s7.mp3",
+   "dur": 1.728,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Poke a hole."
+    },
+    {
+     "t": 0.86,
+     "text": "Let the steam out."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep71_takoyaki_whole_voice/s8.mp3",
+   "dur": 1.461,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Then wait."
+    },
+    {
+     "t": 0.675,
+     "text": "Then bite half."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep71_takoyaki_whole_voice/s9.mp3",
+   "dur": 2.443,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The ball is a trap."
+    },
+    {
+     "t": 1.254,
+     "text": "The steam is the warning."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep71_takoyaki_whole_voice/n1.mp3",
+   "dur": 1.868,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.681,
+     "text": "Never eat it whole."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep71_takoyaki_whole_voice/n2.mp3",
+   "dur": 2.239,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE REASON"
+    },
+    {
+     "t": 0.849,
+     "text": "Inside stays molten."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep71_takoyaki_whole_voice/n3.mp3",
+   "dur": 2.835,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EXCEPTION"
+    },
+    {
+     "t": 1.329,
+     "text": "Poke, wait, bite half."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep71_takoyaki_whole_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
