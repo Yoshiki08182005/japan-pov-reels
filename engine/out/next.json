@@ -1,23 +1,23 @@
 {
- "ep": "ep69_tax_free_refund_check",
- "topic": "tax_free_refund_check",
- "category": "retail",
- "hook": "You gave one souvenir away.",
- "hook_source": "hook_library #68 (near-copy, Tier B)",
- "rule": "Tax-free goods must stay with you until departure — give one away before the customs check and the whole receipt loses its refund.",
+ "ep": "ep70_red_name_pen",
+ "topic": "red_name_pen",
+ "category": "etiquette",
+ "hook": "You wrote her name in red.",
+ "hook_source": "hook_library #76 (near-copy, watch near Tier B)",
+ "rule": "Never write a living person's name in red ink — on family graves the living are painted red, so write names in black and keep red for corrections.",
  "length_s": 38.0,
  "gags": [
-  "freeze snap inside a moving clip (officer and travelers freeze staring at the empty slot while banners sway and travelers keep walking)",
+  "freeze snap inside a moving clip (woman freezes staring at the red name while tea steam rises and noren sways)",
   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
-  "silence-to-shout (female customs officer: 一つ足りないわ！ / One is missing!)",
-  "the wait (officer counts twice, taps the empty slot)",
-  "punchline: One gift. Zero refund."
+  "silence-to-shout (female host: 赤はだめよ！ / Not in red!)",
+  "the wait (she stares at the red name, shaking her head)",
+  "punchline: Red is for corrections. Not for people."
  ],
  "cover": [
   1.0,
-  "POV:|your first|tax-free refund",
+  "POV:|your first|thank-you card",
   "in Japan",
   ""
  ],
- "caption": "Keep it or gift it — what did you do with your tax-free souvenirs? 👇\n\nPOV: your first tax-free refund in Japan. You gave one souvenir to a friend — and customs counts every single one. 🧳\n\nThe logic: tax-free goods stay with you until departure. Scan your passport before you check your bags — one item missing, and the whole refund is gone.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #taxfree"
+ "caption": "Black pen or red pen — which one did you grab for your first card in Japan? 👇\n\nPOV: your first thank-you card in Japan. You wrote her name in red — and the whole room froze. ✍️\n\nThe logic: on family gravestones, the names of the living are painted red. So names go in black, and red is only for corrections.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #japanetiquette"
 }
