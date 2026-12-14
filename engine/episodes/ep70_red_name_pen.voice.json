@@ -4,7 +4,7 @@
  "lines": {
   "s1": {
    "file": "ep70_red_name_pen_voice/s1.mp3",
-   "dur": 1.487,
+   "dur": 1.485,
    "chunks": [
     {
      "t": 0.0,
@@ -14,29 +14,25 @@
   },
   "s2": {
    "file": "ep70_red_name_pen_voice/s2.mp3",
-   "dur": 2.124,
+   "dur": 1.284,
    "chunks": [
     {
      "t": 0.0,
      "text": "On a thank-you card."
-    },
-    {
-     "t": 1.231,
-     "text": "With a red pen."
     }
    ]
   },
   "s3": {
    "file": "ep70_red_name_pen_voice/s3.mp3",
-   "dur": 2.241,
+   "dur": 1.415,
    "chunks": [
     {
      "t": 0.0,
-     "text": "In Japan, red names"
+     "text": "Red means"
     },
     {
-     "t": 1.337,
-     "text": "mean something else."
+     "t": 0.628,
+     "text": "something else."
     }
    ]
   },
@@ -66,7 +62,7 @@
   },
   "s6": {
    "file": "ep70_red_name_pen_voice/s6.mp3",
-   "dur": 0.896,
+   "dur": 0.897,
    "chunks": [
     {
      "t": 0.0,
@@ -76,7 +72,7 @@
   },
   "s7": {
    "file": "ep70_red_name_pen_voice/s7.mp3",
-   "dur": 1.619,
+   "dur": 1.618,
    "chunks": [
     {
      "t": 0.0,
