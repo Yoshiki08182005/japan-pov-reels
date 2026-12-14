@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep70_red_name_pen_voice/s1.mp3",
+   "dur": 1.487,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You wrote her name in red."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep70_red_name_pen_voice/s2.mp3",
+   "dur": 2.124,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "On a thank-you card."
+    },
+    {
+     "t": 1.231,
+     "text": "With a red pen."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep70_red_name_pen_voice/s3.mp3",
+   "dur": 2.241,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "In Japan, red names"
+    },
+    {
+     "t": 1.337,
+     "text": "mean something else."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep70_red_name_pen_voice/s4.mp3",
+   "dur": 2.392,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "On family gravestones,"
+    },
+    {
+     "t": 1.427,
+     "text": "the living are red."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep70_red_name_pen_voice/s5.mp3",
+   "dur": 1.562,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You hand it over, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep70_red_name_pen_voice/s6.mp3",
+   "dur": 0.896,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She sees it—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep70_red_name_pen_voice/s7.mp3",
+   "dur": 1.619,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Names go in black."
+    },
+    {
+     "t": 1.115,
+     "text": "Always."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep70_red_name_pen_voice/s8.mp3",
+   "dur": 1.688,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Red is only"
+    },
+    {
+     "t": 0.822,
+     "text": "for corrections."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep70_red_name_pen_voice/s9.mp3",
+   "dur": 2.201,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Red is for corrections."
+    },
+    {
+     "t": 1.358,
+     "text": "Not for people."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep70_red_name_pen_voice/n1.mp3",
+   "dur": 1.85,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.634,
+     "text": "Names in black ink."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep70_red_name_pen_voice/n2.mp3",
+   "dur": 1.629,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE REASON"
+    },
+    {
+     "t": 0.582,
+     "text": "Red marks the living."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep70_red_name_pen_voice/n3.mp3",
+   "dur": 2.186,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EXCEPTION"
+    },
+    {
+     "t": 0.718,
+     "text": "Red only fixes mistakes."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep70_red_name_pen_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
