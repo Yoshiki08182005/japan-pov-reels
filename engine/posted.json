@@ -788,6 +788,24 @@
     "punchline: the cat decides, not you."
    ],
    "note": "2026-12-10 night slot: ep63 produced+verified in noon slot; noon post-feed approval card went stale after exec restart and published nothing (verified latest post was ep62 before retry). Night slot re-ran post-feed with a fresh card; published and verified live, caption exact match, single post. Motion audit PASS, opening 0s/2s/4s frame pairs confirm character+background motion, JP/EN bubble + female voice ja-JP-NanamiNeural (noon verification). Queue-block cleared. Next candidates: #65 zen garden (Tier B, sacred-space family held back once), #54 nozomi (0.62x Tier B, transit)."
+  },
+  {
+   "ep": "ep69_tax_free_refund_check",
+   "topic": "tax_free_refund_check",
+   "category": "retail",
+   "url": "https://www.instagram.com/reel/Dg67U_2OpV4/",
+   "posted_at": "2026-12-14 noon slot JST",
+   "length_s": 38.0,
+   "hook": "You gave one souvenir away.",
+   "hook_source": "hook_library #68 (near-copy, Tier B)",
+   "gags": [
+    "freeze snap inside a moving clip (officer and travelers freeze staring at the empty slot while banners sway and travelers keep walking)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (female customs officer: 一つ足りないわ！ / One is missing!)",
+    "the wait (officer counts twice, taps the empty slot)",
+    "punchline: One gift. Zero refund."
+   ],
+   "note": "2026-12-14 noon slot: ep69 produced+verified PASS in morning slot (motion audit PASS, opening frames alive, JP+EN bubble, female officer voice); queue-block priority, posted this slot and verified live single post. Next production: red_name_pen (hook_library #76) per 2026-12-14 PDCA."
   }
  ]
 }
