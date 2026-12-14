@@ -1,5 +1,5 @@
-🎬 今回：ep69 tax_free_refund_check（免税品を1つあげると返金全額が消える、hook_library #68 ニアコピー、朝枠だが直前ep68がfoodのためretailに変更）
-⏱ 尺：38.0秒／ペイオフ到達：19.4秒（51%）
-🎞 監査：モーション監査 PASS（静止1秒区間 0 件）
-🖼 検証：sheet＋冒頭0/2/4sフレームペア目視済み — 税関官・手・背景の旅行者・バナーが動き静止画＋ズームなし。JP吹き出し「一つ足りないわ！」＋EN訳「One is missing!」下付き、女性税関官＝女性声（ja-JP-NanamiNeural）
-📮 投稿：https://www.instagram.com/reel/Dg67U_2OpV4/ （2026-12-14 朝枠、単一投稿・重複なし確認済み）
+🎬 今回：ep71 takoyaki_whole（たこ焼きを丸ごと一口で食べるな、中は溶岩。hook_library #49 の力学を適応、朝枠food・直前ep70がetiquetteのためカテゴリ変更）
+⏱ 尺：38.3秒／ペイオフ到達：19.4秒（51%）
+🎞 監査：モーション監査 PASS（静止1秒区間 0 件、中央値ペア差分34.62）
+🖼 検証：sheet＋冒頭0/2/4sフレームペア目視済み — 手が丸ごと持ち上げ、店主と客の表情・湯気・提灯が動き静止画＋ズームなし。JP吹き出し「熱いぞ！」＋EN訳「It's hot!」下付き、男性店主＝男性声（ja-JP-KeitaNeural）
+📮 投稿：https://www.instagram.com/reel/Dg8lQ9zuUC-/ （2026-12-15 朝枠、単一投稿・重複なし確認済み）

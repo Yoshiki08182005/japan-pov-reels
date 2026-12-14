@@ -1,0 +1,73 @@
+{
+ "ep": "ep71_takoyaki_whole",
+ "version": "std-v4-format",
+ "duration": 38.3,
+ "starts": {
+  "freeze_in": 0.0,
+  "verdict": 2.2,
+  "chapter": 4.4,
+  "accept": 6.6,
+  "shout": 10.2,
+  "waiting": 14.2,
+  "payoff": 19.4,
+  "card1": 25.4,
+  "card2": 28.4,
+  "card3": 31.4,
+  "endcard": 34.79
+ },
+ "narration": {
+  "s1": [
+   0.0,
+   1.7
+  ],
+  "s2": [
+   2.5,
+   3.74
+  ],
+  "s3": [
+   4.55,
+   6.38
+  ],
+  "s5": [
+   8.55,
+   10.07
+  ],
+  "s6": [
+   10.32,
+   11.17
+  ],
+  "s4": [
+   6.75,
+   8.78
+  ],
+  "s7": [
+   14.55,
+   16.28
+  ],
+  "s8": [
+   20.3,
+   21.76
+  ],
+  "s9": [
+   22.7,
+   25.14
+  ]
+ },
+ "freeze_snap_at": 1.5,
+ "shout_at": 11.7,
+ "pdca": {
+  "category": "food",
+  "gags": [
+   "freeze snap inside a moving clip (chef and customers freeze staring at the whole steaming ball while steam drifts and lanterns sway)",
+   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+   "silence-to-shout (male chef: 熱いぞ！ / It's hot!)",
+   "the wait (steam jet from the poked hole, hand waves it away)",
+   "punchline: The ball is a trap. The steam is the warning."
+  ],
+  "hook": "You ate the takoyaki whole.",
+  "hook_source": "hook_library #49 mechanics adapted (Tier B food: wrong action already moving at t=0 under title pill, table freezes)",
+  "note": "2026-12-15 morning slot FOOD: unused food topics are pour_beer/kanpai_beer only (drinking clips ungeneratable), so new topic takoyaki_whole; previous post ep70 is etiquette so category changes. Hook mechanics adapted from hook_library #49 (all-you-can-eat Tier B food). JP shout is the male chef, voiced ja-JP-KeitaNeural (male voice, masculine ぞ ending); bubble carries EN translation underneath. Four image-to-video clips (freeze/chapter/accept/payoff); verdict/shout/waiting reuse later parts of freeze/accept clips as animated footage.",
+  "rule": "Never eat fresh takoyaki whole — the inside is molten; poke a hole, let the steam out, wait, then bite half.",
+  "topic": "takoyaki_whole"
+ }
+}

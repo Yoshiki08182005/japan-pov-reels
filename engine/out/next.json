@@ -1,23 +1,23 @@
 {
- "ep": "ep70_red_name_pen",
- "topic": "red_name_pen",
- "category": "etiquette",
- "hook": "You wrote her name in red.",
- "hook_source": "hook_library #76 (near-copy, watch near Tier B)",
- "rule": "Never write a living person's name in red ink — on family graves the living are painted red, so write names in black and keep red for corrections.",
- "length_s": 38.0,
+ "ep": "ep71_takoyaki_whole",
+ "topic": "takoyaki_whole",
+ "category": "food",
+ "hook": "You ate the takoyaki whole.",
+ "hook_source": "hook_library #49 mechanics adapted (Tier B food: wrong action already moving at t=0 under title pill, table freezes)",
+ "rule": "Never eat fresh takoyaki whole — the inside is molten; poke a hole, let the steam out, wait, then bite half.",
+ "length_s": 38.3,
  "gags": [
-  "freeze snap inside a moving clip (woman freezes staring at the red name while tea steam rises and noren sways)",
+  "freeze snap inside a moving clip (chef and customers freeze staring at the whole steaming ball while steam drifts and lanterns sway)",
   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
-  "silence-to-shout (female host: 赤はだめよ！ / Not in red!)",
-  "the wait (she stares at the red name, shaking her head)",
-  "punchline: Red is for corrections. Not for people."
+  "silence-to-shout (male chef: 熱いぞ！ / It's hot!)",
+  "the wait (steam jet from the poked hole, hand waves it away)",
+  "punchline: The ball is a trap. The steam is the warning."
  ],
  "cover": [
   1.0,
-  "POV:|your first|thank-you card",
+  "POV:|your first|takoyaki",
   "in Japan",
   ""
  ],
- "caption": "Black pen or red pen — which one did you grab for your first card in Japan? 👇\n\nPOV: your first thank-you card in Japan. You wrote her name in red — and the whole room froze. ✍️\n\nThe logic: on family gravestones, the names of the living are painted red. So names go in black, and red is only for corrections.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #japanetiquette"
+ "caption": "Whole bite or half bite — how did you eat your first takoyaki in Japan? 👇\n\nPOV: your first takoyaki in Japan. You ate it whole, fresh off the grill — and the whole stall froze. 🐙\n\nThe logic: the outside is crispy, but the inside stays molten. Poke a hole, let the steam out, wait a moment, then bite half.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #takoyaki"
 }
