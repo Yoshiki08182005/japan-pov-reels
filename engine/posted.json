@@ -806,6 +806,24 @@
     "punchline: One gift. Zero refund."
    ],
    "note": "2026-12-14 noon slot: ep69 produced+verified PASS in morning slot (motion audit PASS, opening frames alive, JP+EN bubble, female officer voice); queue-block priority, posted this slot and verified live single post. Next production: red_name_pen (hook_library #76) per 2026-12-14 PDCA."
+  },
+  {
+   "ep": "ep70_red_name_pen",
+   "topic": "red_name_pen",
+   "category": "etiquette",
+   "url": "https://www.instagram.com/reel/Dg7YaFYOE9L/",
+   "post_id": "17936222751424627",
+   "posted_at_jst": "2026-12-14T20:48:23+09:00",
+   "length_s": 38.0,
+   "hook": "You wrote her name in red.",
+   "hook_source": "hook_library #76 (near-copy, watch near Tier B)",
+   "gags": [
+    "freeze snap inside a moving clip (woman freezes staring at the red name while tea steam rises and noren sways)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (female host: 赤はだめよ！ / Not in red!)",
+    "the wait (she stares at the red name, shaking her head)",
+    "punchline: Red is for corrections. Not for people."
+   ]
   }
  ]
 }
