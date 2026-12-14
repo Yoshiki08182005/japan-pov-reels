@@ -1,5 +1,5 @@
-🎬 今回：ep68 apple_quarantine（機内食のリンゴを持ち込むな、hook_library #75 ニアコピー、夜枠は検証PASS済み未投稿分の投稿に充当＝キューブロック規則）
+🎬 今回：ep69 tax_free_refund_check（免税品を1つあげると返金全額が消える、hook_library #68 ニアコピー、朝枠だが直前ep68がfoodのためretailに変更）
 ⏱ 尺：38.0秒／ペイオフ到達：19.4秒（51%）
-🎞 監査：モーション監査 PASS（静止1秒区間 0 件、2026-12-13 PDCAで検証済み）
-🖼 検証：sheet＋冒頭0/2/4sフレームペア目視済み（PDCA記録）— ビーグル・コンベア・群衆が動き静止画＋ズームなし。JP吹き出し「りんごはダメよ！」＋EN訳下付き、女性検疫官＝女性声（ja-JP-NanamiNeural）
-📮 投稿：https://www.instagram.com/reel/Dg4xAaLuN_-/ （2026-12-13 夜枠）
+🎞 監査：モーション監査 PASS（静止1秒区間 0 件）
+🖼 検証：sheet＋冒頭0/2/4sフレームペア目視済み — 税関官・手・背景の旅行者・バナーが動き静止画＋ズームなし。JP吹き出し「一つ足りないわ！」＋EN訳「One is missing!」下付き、女性税関官＝女性声（ja-JP-NanamiNeural）
+📮 投稿：https://www.instagram.com/reel/Dg67U_2OpV4/ （2026-12-14 朝枠、単一投稿・重複なし確認済み）
