@@ -1,0 +1,10 @@
+{
+ "lines": [
+  {
+   "id": "shout",
+   "text": "赤か、青か？"
+  }
+ ],
+ "rate": "-5%",
+ "voice": "ja-JP-KeitaNeural"
+}
