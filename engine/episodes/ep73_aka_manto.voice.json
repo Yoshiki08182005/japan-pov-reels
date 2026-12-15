@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep73_aka_manto_voice/s1.mp3",
+   "dur": 1.257,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You just picked red."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep73_aka_manto_voice/s2.mp3",
+   "dur": 1.373,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The stall went silent."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep73_aka_manto_voice/s3.mp3",
+   "dur": 2.142,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "In this legend,"
+    },
+    {
+     "t": 1.022,
+     "text": "both answers lose."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep73_aka_manto_voice/s4.mp3",
+   "dur": 1.666,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Say you need"
+    },
+    {
+     "t": 0.737,
+     "text": "no paper at all."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep73_aka_manto_voice/s5.mp3",
+   "dur": 1.915,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He offers red,"
+    },
+    {
+     "t": 0.852,
+     "text": "then blue, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep73_aka_manto_voice/s6.mp3",
+   "dur": 0.868,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He asks—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep73_aka_manto_voice/s7.mp3",
+   "dur": 1.33,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Carry your"
+    },
+    {
+     "t": 0.606,
+     "text": "own tissues."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep73_aka_manto_voice/s8.mp3",
+   "dur": 1.4,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "He bows."
+    },
+    {
+     "t": 0.698,
+     "text": "You walk out."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep73_aka_manto_voice/s9.mp3",
+   "dur": 2.015,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The scariest answer"
+    },
+    {
+     "t": 1.091,
+     "text": "is 'no thanks.'"
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep73_aka_manto_voice/n1.mp3",
+   "dur": 1.752,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.687,
+     "text": "Need no paper."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep73_aka_manto_voice/n2.mp3",
+   "dur": 2.255,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE REASON"
+    },
+    {
+     "t": 0.948,
+     "text": "Both colors lose."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep73_aka_manto_voice/n3.mp3",
+   "dur": 2.668,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EXCEPTION"
+    },
+    {
+     "t": 1.336,
+     "text": "Carry your tissues."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep73_aka_manto_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
