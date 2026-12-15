@@ -4,7 +4,7 @@
  "lines": {
   "s1": {
    "file": "ep73_aka_manto_voice/s1.mp3",
-   "dur": 1.257,
+   "dur": 1.258,
    "chunks": [
     {
      "t": 0.0,
@@ -24,15 +24,11 @@
   },
   "s3": {
    "file": "ep73_aka_manto_voice/s3.mp3",
-   "dur": 2.142,
+   "dur": 1.235,
    "chunks": [
     {
      "t": 0.0,
-     "text": "In this legend,"
-    },
-    {
-     "t": 1.022,
-     "text": "both answers lose."
+     "text": "Both answers lose."
     }
    ]
   },
@@ -76,7 +72,7 @@
   },
   "s7": {
    "file": "ep73_aka_manto_voice/s7.mp3",
-   "dur": 1.33,
+   "dur": 1.329,
    "chunks": [
     {
      "t": 0.0,
@@ -90,7 +86,7 @@
   },
   "s8": {
    "file": "ep73_aka_manto_voice/s8.mp3",
-   "dur": 1.4,
+   "dur": 1.401,
    "chunks": [
     {
      "t": 0.0,
