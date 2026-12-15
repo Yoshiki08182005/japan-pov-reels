@@ -747,3 +747,10 @@
 - **構成**：間違い（きさらぎ駅で降りる）→ WRONG WAY → THE RIGHT WAY（きさらぎの表示なら乗ったまま）→ 締め。
 - **備考**：2026-12-14 21:01 JST投稿、2026-12-15 05:25 JSTスキャンで407いいね（フォロワー137,966で0.003x、コメント2、61.8秒）。都市伝説系（#62口裂け女・#79赤マントの系譜）。様子見、翌日再確認。本日朝枠（食）は未使用の食がビール系のみ（生成不可）のため新規題材 takoyaki_whole（hook_library #49 の力学を適応）を制作。
 - 根拠：キャプション全文＋2026-12-15の posts スキャン。URL: https://www.instagram.com/reel/Dg8Q3LtTLrB/
+
+### #81 [watch] @thejapanlogic — 串カツを二度漬けするな（0.007x、速い出足）
+- **冒頭3秒**：タイトルピル「POV: your first kushikatsu in Japan」の下で、共有のソース缶に串カツを二度漬けする間違いが即座に始まる。
+- **最初の発話**：「POV: your first kushikatsu in Japan, and you just double dipped.」
+- **構成**：間違い（二度漬け）→ WRONG WAY → THE RIGHT WAY（ソースは全員で共有。漬けるのは最初の一口前の一度だけ、追加はキャベツですくってかける）→ 締め。
+- **備考**：2026-12-15 PDCAスキャンで最新POV、投稿約24分で1,009いいね（フォロワー138,198）。自アカは食（ep66・ep71）が非食（ep67〜70）を大きく上回るため、お守り #77 より前に本日昼枠の次回制作 kushikatsu_double_dip に指定。
+- 根拠：キャプション全文＋2026-12-15の posts スキャン。URL: https://www.instagram.com/reel/Dg8zNY5snoZ/
