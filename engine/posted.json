@@ -824,6 +824,42 @@
     "the wait (she stares at the red name, shaking her head)",
     "punchline: Red is for corrections. Not for people."
    ]
+  },
+  {
+   "ep": "ep71_takoyaki_whole",
+   "topic": "takoyaki_whole",
+   "category": "food",
+   "url": "https://www.instagram.com/reel/Dg8lQ9zuUC-/",
+   "length_s": 38.3,
+   "hook": "You ate the takoyaki whole.",
+   "hook_source": "hook_library #49 mechanics adapted (Tier B food: wrong action already moving at t=0 under title pill, table freezes)",
+   "gags": [
+    "freeze snap inside a moving clip (chef and customers freeze staring at the whole steaming ball while steam drifts and lanterns sway)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (male chef: 熱いぞ！ / It's hot!)",
+    "the wait (steam jet from the poked hole, hand waves it away)",
+    "punchline: The ball is a trap. The steam is the warning."
+   ],
+   "note": "2026-12-15 morning slot posted (record backfilled 2026-12-15 night slot; URL from report.md)."
+  },
+  {
+   "ep": "ep72_kushikatsu_double_dip",
+   "topic": "kushikatsu_double_dip",
+   "category": "food",
+   "url": "https://www.instagram.com/reel/Dg96uWePSnT/",
+   "post_id": "18134380000879268",
+   "posted_at_jst": "2026-12-15T20:27:05+09:00",
+   "length_s": 38.0,
+   "hook": "You just double-dipped.",
+   "hook_source": "hook_library #81 (near-copy, watch, fast start: wrong action already moving at t=0 under title pill, counter freezes)",
+   "gags": [
+    "freeze snap inside a moving clip (owner and customers freeze staring at the twice-dipped skewer while steam drifts and lanterns sway)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (female owner, Kansai: 二度漬けはあかんよ！ / No double-dipping!)",
+    "the cabbage scoop (extra sauce scooped with a cabbage leaf, never the bitten skewer)",
+    "punchline: The tin belongs to everyone. Your bite doesn't."
+   ],
+   "note": "2026-12-15 night slot: ep72 was built+verified in noon slot but unposted; queue-block priority, posted this slot instead of new transit/safety production and verified live single post. Opening 0/2/4s pairs re-checked alive (hand dipping, steam, expressions), motion audit PASS, JP bubble with EN underneath, female owner voice. Next night candidate: aka_manto (safety, hook_library #79)."
   }
  ]
 }
