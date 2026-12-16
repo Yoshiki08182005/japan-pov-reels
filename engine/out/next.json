@@ -1,23 +1,23 @@
 {
- "ep": "ep72_kushikatsu_double_dip",
- "topic": "kushikatsu_double_dip",
- "category": "food",
- "hook": "You just double-dipped.",
- "hook_source": "hook_library #81 (near-copy, watch, fast start: wrong action already moving at t=0 under title pill, counter freezes)",
- "rule": "Never double-dip kushikatsu — the sauce tin is shared with everyone at the counter; dip once before your first bite, and scoop extra sauce with cabbage.",
- "length_s": 38.0,
+ "ep": "ep73_aka_manto",
+ "topic": "aka_manto",
+ "category": "safety",
+ "hook": "You just picked red.",
+ "hook_source": "hook_library #79 (near-copy, watch: wrong choice already moving at t=0 under title pill; competitor 722 -> 13,803 likes by 2026-12-15 PDCA)",
+ "rule": "In the Aka Manto legend, never answer red or blue — say you don't need any paper, and carry your own tissues.",
+ "length_s": 38.14,
  "gags": [
-  "freeze snap inside a moving clip (owner and customers freeze staring at the twice-dipped skewer while steam drifts and lanterns sway)",
+  "freeze snap inside a moving clip (hand and masked man freeze staring while fluorescent light flickers and faucet drips)",
   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
-  "silence-to-shout (female owner, Kansai: 二度漬けはあかんよ！ / No double-dipping!)",
-  "the cabbage scoop (extra sauce scooped with a cabbage leaf, never the bitten skewer)",
-  "punchline: The tin belongs to everyone. Your bite doesn't."
+  "silence-to-shout (male masked figure, rough masculine: 赤か、青か？ / Red, or blue?)",
+  "the pocket tissue pack (your own tissues beat both rolls)",
+  "punchline: The scariest answer is 'no thanks.'"
  ],
  "cover": [
   1.0,
-  "POV:|your first|kushikatsu",
+  "POV:|your first|haunted toilet",
   "in Japan",
   ""
  ],
- "caption": "Dip once or dip twice — how did you eat your first kushikatsu in Japan? 👇\n\nPOV: your first kushikatsu in Japan. You double-dipped — and the whole counter froze. 🍢\n\nThe logic: that sauce tin is shared with everyone beside you. Dip once before your first bite, and scoop extra sauce with a cabbage leaf.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #kushikatsu"
+ "caption": "Red or blue — which paper would you pick in a haunted Japanese toilet? 👇\n\nPOV: your first haunted toilet in Japan. You picked red — and the whole stall went silent. 👻\n\nThe legend: Aka Manto asks \"red or blue?\" and both answers lose. Say you need no paper at all, and carry your own tissues.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #akamanto"
 }
