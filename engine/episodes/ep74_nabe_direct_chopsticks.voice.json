@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep74_nabe_direct_chopsticks_voice/s1.mp3",
+   "dur": 1.81,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You just used"
+    },
+    {
+     "t": 0.768,
+     "text": "your own chopsticks."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep74_nabe_direct_chopsticks_voice/s2.mp3",
+   "dur": 1.382,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The whole table froze."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep74_nabe_direct_chopsticks_voice/s3.mp3",
+   "dur": 1.755,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That pot is"
+    },
+    {
+     "t": 0.71,
+     "text": "shared by everyone."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep74_nabe_direct_chopsticks_voice/s4.mp3",
+   "dur": 2.05,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Use the serving"
+    },
+    {
+     "t": 0.931,
+     "text": "chopsticks instead."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep74_nabe_direct_chopsticks_voice/s5.mp3",
+   "dur": 1.305,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She points, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep74_nabe_direct_chopsticks_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep74_nabe_direct_chopsticks_voice/s7.mp3",
+   "dur": 2.028,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Pot to your bowl."
+    },
+    {
+     "t": 1.057,
+     "text": "Then your chopsticks."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep74_nabe_direct_chopsticks_voice/s8.mp3",
+   "dur": 1.676,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Now everyone"
+    },
+    {
+     "t": 0.885,
+     "text": "can relax."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep74_nabe_direct_chopsticks_voice/s9.mp3",
+   "dur": 2.518,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The pot belongs to everyone."
+    },
+    {
+     "t": 1.52,
+     "text": "Your chopsticks don't."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep74_nabe_direct_chopsticks_voice/n1.mp3",
+   "dur": 2.129,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.754,
+     "text": "Use serving chopsticks."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep74_nabe_direct_chopsticks_voice/n2.mp3",
+   "dur": 2.146,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE REASON"
+    },
+    {
+     "t": 0.883,
+     "text": "The pot is shared."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep74_nabe_direct_chopsticks_voice/n3.mp3",
+   "dur": 2.85,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EXCEPTION"
+    },
+    {
+     "t": 1.173,
+     "text": "Your bowl, your chopsticks."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep74_nabe_direct_chopsticks_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
