@@ -1,0 +1,58 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "You just used|your own chopsticks."
+  },
+  {
+   "id": "s2",
+   "text": "The whole table froze."
+  },
+  {
+   "id": "s3",
+   "text": "That pot is|shared by everyone."
+  },
+  {
+   "id": "s4",
+   "text": "Use the serving|chopsticks instead."
+  },
+  {
+   "id": "s5",
+   "text": "She points, and—"
+  },
+  {
+   "id": "s6",
+   "text": "She shouts—"
+  },
+  {
+   "id": "s7",
+   "text": "Pot to your bowl.|Then your chopsticks."
+  },
+  {
+   "id": "s8",
+   "text": "Now everyone|can relax."
+  },
+  {
+   "id": "s9",
+   "text": "The pot belongs to everyone.|Your chopsticks don't."
+  },
+  {
+   "id": "n1",
+   "text": "THE RULE|Use serving chopsticks."
+  },
+  {
+   "id": "n2",
+   "text": "THE REASON|The pot is shared."
+  },
+  {
+   "id": "n3",
+   "text": "THE EXCEPTION|Your bowl, your chopsticks."
+  },
+  {
+   "id": "n4",
+   "text": "That's Japan first times.|Follow for more."
+  }
+ ],
+ "rate": "+8%",
+ "voice": "en-US-GuyNeural"
+}
