@@ -754,3 +754,31 @@
 - **構成**：間違い（二度漬け）→ WRONG WAY → THE RIGHT WAY（ソースは全員で共有。漬けるのは最初の一口前の一度だけ、追加はキャベツですくってかける）→ 締め。
 - **備考**：2026-12-15 PDCAスキャンで最新POV、投稿約24分で1,009いいね（フォロワー138,198）。自アカは食（ep66・ep71）が非食（ep67〜70）を大きく上回るため、お守り #77 より前に本日昼枠の次回制作 kushikatsu_double_dip に指定。
 - 根拠：キャプション全文＋2026-12-15の posts スキャン。URL: https://www.instagram.com/reel/Dg8zNY5snoZ/
+
+### #82 [Tier A] @thejapanlogic — 布団を雪景色向きに回すな（北枕、再生12.7x）
+- **冒頭3秒**：タイトルピル「POV: your first futon in Japan」の下で、布団を回して雪景色に向ける間違いが即座に始まる。
+- **最初の発話**：「POV: your first futon in Japan, and you turned it around to face the snow.」
+- **構成**：間違い（布団を回す）→ WRONG WAY → THE RIGHT WAY（敷かれたまま。北枕は死者の向き）→ 締め。
+- **備考**：2026-12-15 12:03 JST投稿、2026-12-17 PDCAで78,640いいね・再生1,863,473（フォロワー146,150の12.7倍、Tier A）。直近最大のブレイクアウト。ただし自アカの死のタブー系非食コピーは連続で弱い（ep70赤ペン161 Views・ep73赤マント156 Views、1本あたり）ため、次回制作には指定せず食コピーの後ろに置く。
+- 根拠：キャプション全文＋2026-12-17の posts スキャン（play_count取得）。URL: https://www.instagram.com/reel/Dg-10EaBEX4/
+
+### #83 [Tier B] @thejapanlogic — すき焼きの卵を鍋に割るな（再生1.91x）
+- **冒頭3秒**：タイトルピル「POV: your first sukiyaki in Japan」の下で、生卵を共有の鍋に直接割る間違いが即座に始まる。
+- **最初の発話**：「POV: your first sukiyaki in Japan, and you just cracked the egg into the pot.」
+- **構成**：間違い（卵を鍋へ）→ WRONG WAY → THE RIGHT WAY（卵は自分の器で溶いて肉をくぐらせる）→ 締め。#81串カツと同じ共有鍋タブーの型。
+- **備考**：2026-12-16 12:02 JST投稿、2026-12-17 PDCAで10,891いいね・再生278,540。ep74投稿後の次回制作 sukiyaki_egg_dip に指定（お守り#77・布団#82より前）。自アカは食が非食を大きく上回るため。
+- 根拠：キャプション全文＋2026-12-17の posts スキャン。URL: https://www.instagram.com/reel/DhBamdgMdE8/
+
+### #84 [Tier B] @thejapanlogic — クレーンゲームを揺らすな（再生1.84x）
+- **冒頭3秒**：タイトルピル「POV: your first claw machine in Japan」の下で、機械を揺らし始める間違いが即座に始まる。
+- **最初の発話**：「POV: your first claw machine in Japan, and you start shaking it.」
+- **構成**：間違い（揺らす）→ WRONG WAY（店員が駆けつける）→ THE RIGHT WAY（店員を呼んで景品を動かしてもらう）→ 締め。
+- **備考**：2026-12-15 17:02 JST投稿、2026-12-17 PDCAで14,547いいね・再生268,735。すき焼きの次の候補。
+- 根拠：キャプション全文＋2026-12-17の posts スキャン。URL: https://www.instagram.com/reel/Dg_YE2DtvPQ/
+
+### #85 [watch] @thejapanlogic — ラブホテルでツインを頼むな（0.003x）
+- **冒頭3秒**：タイトルピル「POV: your first hotel in Japan」の下で、ラブホテルの受付でツインルームを頼む間違いが即座に始まる。
+- **最初の発話**：「POV: your first hotel in Japan, and you just asked for a twin room in a love hotel.」
+- **構成**：間違い（ツイン依頼）→ WRONG WAY → THE RIGHT WAY（REST/STAYの二価格表示はラブホテル。ビジネスホテルを予約）→ 締め。
+- **備考**：2026-12-16 17:02 JST投稿、2026-12-17 PDCAで375いいね・再生9,119。様子見、翌日再確認。
+- 根拠：キャプション全文＋2026-12-17の posts スキャン。URL: https://www.instagram.com/reel/DhB8zjOBEQa/

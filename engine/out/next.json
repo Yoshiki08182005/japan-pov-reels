@@ -1,23 +1,23 @@
 {
- "ep": "ep73_aka_manto",
- "topic": "aka_manto",
- "category": "safety",
- "hook": "You just picked red.",
- "hook_source": "hook_library #79 (near-copy, watch: wrong choice already moving at t=0 under title pill; competitor 722 -> 13,803 likes by 2026-12-15 PDCA)",
- "rule": "In the Aka Manto legend, never answer red or blue — say you don't need any paper, and carry your own tissues.",
- "length_s": 38.14,
+ "ep": "ep74_nabe_direct_chopsticks",
+ "topic": "nabe_direct_chopsticks",
+ "category": "food",
+ "hook": "You just used your own chopsticks.",
+ "hook_source": "hook_library #81 mechanics adapted (communal-food taboo: wrong action already moving at t=0 under title pill, table freezes; ep72 kushikatsu 1,316 Views per-post at ~14h, skip 17.5%)",
+ "rule": "Never put your own chopsticks in the shared nabe pot — use the serving chopsticks (toribashi) to move food to your small bowl, then eat with your own.",
+ "length_s": 38.32,
  "gags": [
-  "freeze snap inside a moving clip (hand and masked man freeze staring while fluorescent light flickers and faucet drips)",
+  "freeze snap inside a moving clip (three friends freeze staring at personal chopsticks in the shared pot while steam drifts, noren sways, lanterns flicker)",
   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
-  "silence-to-shout (male masked figure, rough masculine: 赤か、青か？ / Red, or blue?)",
-  "the pocket tissue pack (your own tissues beat both rolls)",
-  "punchline: The scariest answer is 'no thanks.'"
+  "silence-to-shout (female friend, feminine: 直箸はだめよ！ / No direct chopsticks!)",
+  "the serving-chopsticks rhyme (same tofu, right chopsticks, into your own bowl)",
+  "punchline: The pot belongs to everyone. Your chopsticks don't."
  ],
  "cover": [
   1.0,
-  "POV:|your first|haunted toilet",
+  "POV:|your first|nabe hot pot",
   "in Japan",
   ""
  ],
- "caption": "Red or blue — which paper would you pick in a haunted Japanese toilet? 👇\n\nPOV: your first haunted toilet in Japan. You picked red — and the whole stall went silent. 👻\n\nThe legend: Aka Manto asks \"red or blue?\" and both answers lose. Say you need no paper at all, and carry your own tissues.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #akamanto"
+ "caption": "Your chopsticks or the serving ones — which would you reach for? 👇\n\nPOV: your first nabe hot pot in Japan. You stuck your own chopsticks straight into the shared pot — and the whole table froze. 🍲\n\nThe pot belongs to everyone. Use the serving chopsticks to move food into your small bowl, then eat with your own.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #nabe"
 }
