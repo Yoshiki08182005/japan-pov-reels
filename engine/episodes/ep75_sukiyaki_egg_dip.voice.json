@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep75_sukiyaki_egg_dip_voice/s1.mp3",
+   "dur": 1.886,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You just cracked the egg"
+    },
+    {
+     "t": 1.145,
+     "text": "into the pot."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep75_sukiyaki_egg_dip_voice/s2.mp3",
+   "dur": 1.38,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The whole table froze."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep75_sukiyaki_egg_dip_voice/s3.mp3",
+   "dur": 1.78,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That egg was"
+    },
+    {
+     "t": 0.812,
+     "text": "never for the pot."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep75_sukiyaki_egg_dip_voice/s4.mp3",
+   "dur": 1.674,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Crack it into"
+    },
+    {
+     "t": 0.849,
+     "text": "your own bowl."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep75_sukiyaki_egg_dip_voice/s5.mp3",
+   "dur": 1.305,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She points, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep75_sukiyaki_egg_dip_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep75_sukiyaki_egg_dip_voice/s7.mp3",
+   "dur": 1.547,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Beat the egg."
+    },
+    {
+     "t": 0.895,
+     "text": "Dip the beef."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep75_sukiyaki_egg_dip_voice/s8.mp3",
+   "dur": 1.677,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Now everyone"
+    },
+    {
+     "t": 0.885,
+     "text": "can relax."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep75_sukiyaki_egg_dip_voice/s9.mp3",
+   "dur": 2.052,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The pot is shared."
+    },
+    {
+     "t": 1.08,
+     "text": "The egg is yours."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep75_sukiyaki_egg_dip_voice/n1.mp3",
+   "dur": 1.828,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.787,
+     "text": "Egg in your bowl."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep75_sukiyaki_egg_dip_voice/n2.mp3",
+   "dur": 2.036,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE REASON"
+    },
+    {
+     "t": 0.98,
+     "text": "Dip the hot beef."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep75_sukiyaki_egg_dip_voice/n3.mp3",
+   "dur": 2.54,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EXCEPTION"
+    },
+    {
+     "t": 1.332,
+     "text": "Never in the pot."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep75_sukiyaki_egg_dip_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
