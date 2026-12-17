@@ -860,6 +860,44 @@
     "punchline: The tin belongs to everyone. Your bite doesn't."
    ],
    "note": "2026-12-15 night slot: ep72 was built+verified in noon slot but unposted; queue-block priority, posted this slot instead of new transit/safety production and verified live single post. Opening 0/2/4s pairs re-checked alive (hand dipping, steam, expressions), motion audit PASS, JP bubble with EN underneath, female owner voice. Next night candidate: aka_manto (safety, hook_library #79)."
+  },
+  {
+   "ep": "ep73_aka_manto",
+   "topic": "aka_manto",
+   "category": "safety",
+   "url": "https://www.instagram.com/reel/DhAh8OxO-zG/",
+   "post_id": "18033250823862769",
+   "posted_at_jst": "2026-12-16T20:47:42+09:00",
+   "length_s": 38.14,
+   "hook": "You just picked red.",
+   "hook_source": "hook_library #79 (near-copy, watch: wrong choice already moving at t=0 under title pill; competitor 722 -> 13,803 likes by 2026-12-15 PDCA)",
+   "gags": [
+    "freeze snap inside a moving clip (hand and masked man freeze staring while fluorescent light flickers and faucet drips)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (male masked figure, rough masculine: 赤か、青か？ / Red, or blue?)",
+    "the pocket tissue pack (your own tissues beat both rolls)",
+    "punchline: The scariest answer is 'no thanks.'"
+   ],
+   "note": "2026-12-16 night slot posted; record backfilled 2026-12-17 night slot."
+  },
+  {
+   "ep": "ep74_nabe_direct_chopsticks",
+   "topic": "nabe_direct_chopsticks",
+   "category": "food",
+   "url": "https://www.instagram.com/reel/DhDENn6PeZj/",
+   "post_id": "18019243430994101",
+   "posted_at_jst": "2026-12-17T20:25:41+09:00",
+   "length_s": 38.32,
+   "hook": "You just used your own chopsticks.",
+   "hook_source": "hook_library #81 mechanics adapted (communal-food taboo: wrong action already moving at t=0 under title pill, table freezes; ep72 kushikatsu 1,316 Views per-post at ~14h, skip 17.5%)",
+   "gags": [
+    "freeze snap inside a moving clip (three friends freeze staring at personal chopsticks in the shared pot while steam drifts, noren sways, lanterns flicker)",
+    "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+    "silence-to-shout (female friend, feminine: 直箸はだめよ！ / No direct chopsticks!)",
+    "the serving-chopsticks rhyme (same tofu, right chopsticks, into your own bowl)",
+    "punchline: The pot belongs to everyone. Your chopsticks don't."
+   ],
+   "note": "2026-12-17 night slot: ep74 built+verified PASS earlier, unposted; queue-block priority, posted this slot instead of new transit/safety production (latest post was ep73 safety, so no category repeat) and verified live single post. Motion audit PASS (0 static 1s windows), opening pairs alive (hand/tofu moving, steam, background), JP bubble with EN underneath, female voice. Next production: sukiyaki_egg_dip (#83) per 2026-12-17 PDCA."
   }
  ]
 }
