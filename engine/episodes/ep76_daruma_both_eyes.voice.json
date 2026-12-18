@@ -28,15 +28,15 @@
   },
   "s3": {
    "file": "ep76_daruma_both_eyes_voice/s3.mp3",
-   "dur": 2.059,
+   "dur": 1.629,
    "chunks": [
     {
      "t": 0.0,
-     "text": "A daruma starts"
+     "text": "It starts blank"
     },
     {
-     "t": 1.066,
-     "text": "blank on purpose."
+     "t": 0.978,
+     "text": "on purpose."
     }
    ]
   },
@@ -118,7 +118,7 @@
   },
   "n1": {
    "file": "ep76_daruma_both_eyes_voice/n1.mp3",
-   "dur": 1.717,
+   "dur": 1.719,
    "chunks": [
     {
      "t": 0.0,
