@@ -1,23 +1,23 @@
 {
- "ep": "ep74_nabe_direct_chopsticks",
- "topic": "nabe_direct_chopsticks",
+ "ep": "ep75_sukiyaki_egg_dip",
+ "topic": "sukiyaki_egg_dip",
  "category": "food",
- "hook": "You just used your own chopsticks.",
- "hook_source": "hook_library #81 mechanics adapted (communal-food taboo: wrong action already moving at t=0 under title pill, table freezes; ep72 kushikatsu 1,316 Views per-post at ~14h, skip 17.5%)",
- "rule": "Never put your own chopsticks in the shared nabe pot — use the serving chopsticks (toribashi) to move food to your small bowl, then eat with your own.",
- "length_s": 38.32,
+ "hook": "You just cracked the egg into the pot.",
+ "hook_source": "hook_library #83 (near-copy of @thejapanlogic sukiyaki POV, 10,891 likes / play 278,540 at ~22h)",
+ "rule": "Never crack the raw egg into the shared sukiyaki pot — crack it into your own bowl, beat it, and dip each bite of hot beef in it.",
+ "length_s": 38.01,
  "gags": [
-  "freeze snap inside a moving clip (three friends freeze staring at personal chopsticks in the shared pot while steam drifts, noren sways, lanterns flicker)",
+  "freeze snap inside a moving clip (three friends freeze staring at the egg cracked into the shared pot while steam drifts, noren sways, lanterns flicker)",
   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
-  "silence-to-shout (female friend, feminine: 直箸はだめよ！ / No direct chopsticks!)",
-  "the serving-chopsticks rhyme (same tofu, right chopsticks, into your own bowl)",
-  "punchline: The pot belongs to everyone. Your chopsticks don't."
+  "silence-to-shout (female friend, feminine: 卵は自分の器によ！ / The egg goes in your bowl!)",
+  "the egg rhyme (same egg, right bowl, beef dipped in it)",
+  "punchline: The pot is shared. The egg is yours."
  ],
  "cover": [
   1.0,
-  "POV:|your first|nabe hot pot",
+  "POV:|your first|sukiyaki",
   "in Japan",
   ""
  ],
- "caption": "Your chopsticks or the serving ones — which would you reach for? 👇\n\nPOV: your first nabe hot pot in Japan. You stuck your own chopsticks straight into the shared pot — and the whole table froze. 🍲\n\nThe pot belongs to everyone. Use the serving chopsticks to move food into your small bowl, then eat with your own.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #nabe"
+ "caption": "Into the pot or into your bowl — where would you crack the egg? 👇\n\nPOV: your first sukiyaki in Japan. You cracked the raw egg straight into the shared pot — and the whole table froze. 🥚\n\nThe pot is shared. The egg is yours. Crack it into your own bowl, beat it, and dip each bite of hot beef in it.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #sukiyaki"
 }
