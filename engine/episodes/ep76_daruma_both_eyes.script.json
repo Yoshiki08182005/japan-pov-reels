@@ -1,0 +1,58 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "You just painted|both eyes."
+  },
+  {
+   "id": "s2",
+   "text": "The whole stall froze."
+  },
+  {
+   "id": "s3",
+   "text": "A daruma starts|blank on purpose."
+  },
+  {
+   "id": "s4",
+   "text": "One eye for|your wish."
+  },
+  {
+   "id": "s5",
+   "text": "She points, and—"
+  },
+  {
+   "id": "s6",
+   "text": "She shouts—"
+  },
+  {
+   "id": "s7",
+   "text": "Paint one.|Make the wish."
+  },
+  {
+   "id": "s8",
+   "text": "Now it watches|you back."
+  },
+  {
+   "id": "s9",
+   "text": "One eye now.|One when it comes true."
+  },
+  {
+   "id": "n1",
+   "text": "THE RULE|One eye first."
+  },
+  {
+   "id": "n2",
+   "text": "THE REASON|It watches your wish."
+  },
+  {
+   "id": "n3",
+   "text": "THE EXCEPTION|Second eye, after."
+  },
+  {
+   "id": "n4",
+   "text": "That's Japan first times.|Follow for more."
+  }
+ ],
+ "rate": "+8%",
+ "voice": "en-US-GuyNeural"
+}
