@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep76_daruma_both_eyes_voice/s1.mp3",
+   "dur": 1.605,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You just painted"
+    },
+    {
+     "t": 0.951,
+     "text": "both eyes."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep76_daruma_both_eyes_voice/s2.mp3",
+   "dur": 1.329,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The whole stall froze."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep76_daruma_both_eyes_voice/s3.mp3",
+   "dur": 2.059,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "A daruma starts"
+    },
+    {
+     "t": 1.066,
+     "text": "blank on purpose."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep76_daruma_both_eyes_voice/s4.mp3",
+   "dur": 1.25,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "One eye for"
+    },
+    {
+     "t": 0.627,
+     "text": "your wish."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep76_daruma_both_eyes_voice/s5.mp3",
+   "dur": 1.305,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She points, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep76_daruma_both_eyes_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep76_daruma_both_eyes_voice/s7.mp3",
+   "dur": 1.65,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Paint one."
+    },
+    {
+     "t": 0.727,
+     "text": "Make the wish."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep76_daruma_both_eyes_voice/s8.mp3",
+   "dur": 1.38,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Now it watches"
+    },
+    {
+     "t": 0.831,
+     "text": "you back."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep76_daruma_both_eyes_voice/s9.mp3",
+   "dur": 2.042,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "One eye now."
+    },
+    {
+     "t": 0.752,
+     "text": "One when it comes true."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep76_daruma_both_eyes_voice/n1.mp3",
+   "dur": 1.717,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.746,
+     "text": "One eye first."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep76_daruma_both_eyes_voice/n2.mp3",
+   "dur": 2.132,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE REASON"
+    },
+    {
+     "t": 0.921,
+     "text": "It watches your wish."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep76_daruma_both_eyes_voice/n3.mp3",
+   "dur": 2.741,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EXCEPTION"
+    },
+    {
+     "t": 1.231,
+     "text": "Second eye, after."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep76_daruma_both_eyes_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}

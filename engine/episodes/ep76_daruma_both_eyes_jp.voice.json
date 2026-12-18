@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep76_daruma_both_eyes_jp_voice/shout.mp3",
+   "dur": 1.984,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もう片目は叶ってからよ！"
+    }
+   ]
+  }
+ }
+}
