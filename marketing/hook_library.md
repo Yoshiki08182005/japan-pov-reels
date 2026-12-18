@@ -782,3 +782,24 @@
 - **構成**：間違い（ツイン依頼）→ WRONG WAY → THE RIGHT WAY（REST/STAYの二価格表示はラブホテル。ビジネスホテルを予約）→ 締め。
 - **備考**：2026-12-16 17:02 JST投稿、2026-12-17 PDCAで375いいね・再生9,119。様子見、翌日再確認。
 - 根拠：キャプション全文＋2026-12-17の posts スキャン。URL: https://www.instagram.com/reel/DhB8zjOBEQa/
+
+### #86 [Tier B] @thejapanlogic — だるまの両目を一度に描くな（再生1.64x、速い出足）
+- **冒頭3秒**：タイトルピル「POV: your first daruma in Japan」の下で、だるまの両目を描く間違いが即座に始まる。
+- **最初の発話**：「POV: your first daruma in Japan, and you just painted both eyes.」
+- **構成**：間違い（両目）→ WRONG WAY → THE RIGHT WAY（願いを込めて片目、叶ったらもう片目。年末に寺へ返す）→ 締め。
+- **備考**：2026-12-18 PDCAスキャンで20,109いいね・再生244,349（フォロワー149,227の1.64倍）、投稿数時間でこの出足は直近最速。ep75投稿後の次回制作 daruma_both_eyes に指定（クレーン#84・お守り#77・布団#82より前）。願掛け文化は自アカ未検証で、死のタブー系非食の失敗（ep70 161・ep73 156 Views、1本あたり）とは別系統。
+- 根拠：キャプション全文＋2026-12-18の posts スキャン。URL: https://www.instagram.com/reel/DhD_R3jKZWQ/
+
+### #87 [watch] @thejapanlogic — 八尺様に手を振るな（投稿直後）
+- **冒頭3秒**：タイトルピル「POV: your first village in Japan」の下で、塀越しの白い帽子に手を振る間違いが即座に始まる。
+- **最初の発話**：「POV: your first village in Japan, and you just waved at the white hat over the wall.」
+- **構成**：間違い（手を振る）→ WRONG WAY → THE RIGHT WAY（四隅に塩、朝までドアを開けない）→ 締め。
+- **備考**：2026-12-18 PDCAスキャンで投稿1時間未満・1,790いいね、再生数は未返却。都市伝説系は自アカで不発（ep73 156 Views、1本あたり）のため様子見、翌日再確認。
+- 根拠：キャプション全文＋2026-12-18の posts スキャン。URL: https://www.instagram.com/reel/DhEhqnPTWDM/
+
+### #88 [Tier A] @dothisinjapan — 新幹線の短い停車で弁当を買いに行くな（再生33.31x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: your first Shinkansen in Japan」の下で、スーツケースを席に残して弁当を買いに降り、ドアが閉まる。
+- **最初の発話**：「POV: your first Shinkansen in Japan, and you hop off for a bento.」
+- **構成**：間違い（降りる）→ WRONG WAY（ドアが閉まり荷物だけ行く）→ THE RIGHT WAY（弁当は乗車前に買う、約1分停車では降りない、席で食べる）→ 締め。
+- **備考**：2026-12-18 PDCAで競合6アカウントをスキャン。643いいね・再生31,710（フォロワー952の33.31倍、母数小の注意付きで Tier A）。食寄り交通で、だるまの次の候補。他5アカウントに新規の5倍超アウトライヤーなし。
+- 根拠：キャプション全文＋2026-12-18の posts スキャン。URL: https://www.instagram.com/reel/DhBfNyyhzqO/
