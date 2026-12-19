@@ -803,3 +803,31 @@
 - **構成**：間違い（降りる）→ WRONG WAY（ドアが閉まり荷物だけ行く）→ THE RIGHT WAY（弁当は乗車前に買う、約1分停車では降りない、席で食べる）→ 締め。
 - **備考**：2026-12-18 PDCAで競合6アカウントをスキャン。643いいね・再生31,710（フォロワー952の33.31倍、母数小の注意付きで Tier A）。食寄り交通で、だるまの次の候補。他5アカウントに新規の5倍超アウトライヤーなし。
 - 根拠：キャプション全文＋2026-12-18の posts スキャン。URL: https://www.instagram.com/reel/DhBfNyyhzqO/
+
+### #89 [Tier B] @thejapanlogic — 白米に醤油をかけるな（再生1.97x、投稿約5h）
+- **冒頭3秒**：タイトルピル「POV: your first bowl of rice in Japan」の下で、白米に醤油をどばどばかける間違いが即座に始まる。
+- **最初の発話**：「POV: your first bowl of rice in Japan, and you just drowned it in soy sauce.」
+- **構成**：間違い（白米に醤油）→ WRONG WAY → THE RIGHT WAY（白米はそのまま。魚・漬物・汁と一口ずつ。醤油は豆腐や大根おろしへ）→ 締め。
+- **備考**：2026-12-19 05:02 JSTごろ投稿、10:27 JSTスキャンで12,192いいね・再生318,546（フォロワー161,446の1.97倍）。ep76投稿後の次回制作 rice_soy_sauce に指定（食は自アカで唯一1,100超を安定）。
+- 根拠：キャプション全文＋2026-12-19の posts スキャン。URL: https://www.instagram.com/reel/DhGkGQkgyx3/
+
+### #90 [watch] @thejapanlogic — 駅スタンプをパスポートに押すな（投稿直後）
+- **冒頭3秒**：タイトルピル「POV: your first station stamp in Japan」の下で、記念スタンプをパスポートに押す間違いが即座に始まる。
+- **最初の発話**：「POV: your first station stamp in Japan, and you just put it in your passport.」
+- **構成**：間違い（パスポートに押す）→ WRONG WAY → THE RIGHT WAY（パスポートに押せるのは係官だけ。ノートを持参）→ 締め。
+- **備考**：2026-12-19 10:02 JSTごろ投稿、スキャン時点で988いいね・再生21,244。様子見、翌日再確認。
+- 根拠：キャプション全文＋2026-12-19の posts スキャン。URL: https://www.instagram.com/reel/DhHGd_xx08P/
+
+### #91 [Tier A] @dothisinjapan — 乗車中のタクシーに乗り込むな（再生54.2x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: you wave off the free taxi in Japan」の下で、自動ドアが開いたタクシーに荷物を押し込むと乗客がまだ座っている。
+- **最初の発話**：「POV: you wave off the free taxi in Japan, then climb into one that's still taken.」
+- **構成**：間違い（乗り込む）→ WRONG WAY → THE RIGHT WAY（降りる人が先、空車表示を確認、自動ドアに触らない）→ 締め。
+- **備考**：2026-12-19 PDCAで2,228いいね・再生54,523（フォロワー1,006の54.2倍、母数小）。自アカは taxi_door（ep50）制作済みのため新規制作なし。
+- 根拠：キャプション全文＋2026-12-19の posts スキャン。URL: https://www.instagram.com/reel/DhD_MbwxEjX/
+
+### #92 [Tier A] @dothisinjapan — 夜行バスの休憩で違うバスに乗るな（再生22.69x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: your first night bus in Japan」の下で、深夜2時の休憩所でそっくりな違うバスに乗り込み、カーテンを開けると寝ている人がいる。
+- **最初の発話**：「POV: your first night bus in Japan. It's 2 AM at a rest stop, and every bus looks the same.」
+- **構成**：間違い（違うバス）→ WRONG WAY → THE RIGHT WAY（バスと号車を写真に撮る、貴重品は携帯、早めに戻る、座席番号確認）→ 締め。
+- **備考**：2026-12-19 PDCAで603いいね・再生22,824（フォロワー1,006の22.69倍、母数小）。交通は自アカで弱いため食の #89 の後ろ。
+- 根拠：キャプション全文＋2026-12-19の posts スキャン。URL: https://www.instagram.com/reel/DhEhhYtPDWt/
