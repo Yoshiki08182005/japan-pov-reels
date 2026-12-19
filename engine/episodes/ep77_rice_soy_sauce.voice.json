@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep77_rice_soy_sauce_voice/s1.mp3",
+   "dur": 2.066,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You just drowned"
+    },
+    {
+     "t": 0.781,
+     "text": "your rice in soy sauce."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep77_rice_soy_sauce_voice/s2.mp3",
+   "dur": 1.424,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The whole counter froze."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep77_rice_soy_sauce_voice/s3.mp3",
+   "dur": 1.355,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "It is plain"
+    },
+    {
+     "t": 0.718,
+     "text": "on purpose."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep77_rice_soy_sauce_voice/s4.mp3",
+   "dur": 2.106,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Rice, then fish."
+    },
+    {
+     "t": 1.172,
+     "text": "One bite each."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep77_rice_soy_sauce_voice/s5.mp3",
+   "dur": 1.305,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She points, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep77_rice_soy_sauce_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep77_rice_soy_sauce_voice/s7.mp3",
+   "dur": 1.679,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Soy sauce goes"
+    },
+    {
+     "t": 0.972,
+     "text": "on the daikon."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep77_rice_soy_sauce_voice/s8.mp3",
+   "dur": 1.81,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Now the rice"
+    },
+    {
+     "t": 0.721,
+     "text": "tastes like rice."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep77_rice_soy_sauce_voice/s9.mp3",
+   "dur": 2.159,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Plain is not empty."
+    },
+    {
+     "t": 1.138,
+     "text": "Plain is the point."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep77_rice_soy_sauce_voice/n1.mp3",
+   "dur": 1.887,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.675,
+     "text": "Keep the rice plain."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep77_rice_soy_sauce_voice/n2.mp3",
+   "dur": 2.387,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE REASON"
+    },
+    {
+     "t": 0.973,
+     "text": "It balances every bite."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep77_rice_soy_sauce_voice/n3.mp3",
+   "dur": 2.62,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EXCEPTION"
+    },
+    {
+     "t": 1.369,
+     "text": "Soy on the side dish."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep77_rice_soy_sauce_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}

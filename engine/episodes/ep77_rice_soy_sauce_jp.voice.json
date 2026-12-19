@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep77_rice_soy_sauce_jp_voice/shout.mp3",
+   "dur": 2.32,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ご飯はそのままが美味しいのよ！"
+    }
+   ]
+  }
+ }
+}
