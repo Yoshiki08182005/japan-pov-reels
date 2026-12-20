@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep78_station_stamp_passport_jp_voice/shout.mp3",
+   "dur": 3.379,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "パスポートはだめよ！ノートに押して！"
+    }
+   ]
+  }
+ }
+}

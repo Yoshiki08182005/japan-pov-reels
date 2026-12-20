@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep78_station_stamp_passport_voice/s1.mp3",
+   "dur": 1.627,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You just stamped"
+    },
+    {
+     "t": 0.838,
+     "text": "your passport."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep78_station_stamp_passport_voice/s2.mp3",
+   "dur": 1.431,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The whole station froze."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep78_station_stamp_passport_voice/s3.mp3",
+   "dur": 1.858,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Only officials"
+    },
+    {
+     "t": 0.924,
+     "text": "stamp passports."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep78_station_stamp_passport_voice/s4.mp3",
+   "dur": 1.429,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Bring a notebook"
+    },
+    {
+     "t": 0.932,
+     "text": "instead."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep78_station_stamp_passport_voice/s5.mp3",
+   "dur": 1.305,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She points, and—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep78_station_stamp_passport_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep78_station_stamp_passport_voice/s7.mp3",
+   "dur": 1.864,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Souvenir stamps"
+    },
+    {
+     "t": 1.04,
+     "text": "go in notebooks."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep78_station_stamp_passport_voice/s8.mp3",
+   "dur": 1.423,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Now it is"
+    },
+    {
+     "t": 0.714,
+     "text": "a collection."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep78_station_stamp_passport_voice/s9.mp3",
+   "dur": 1.792,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Clean passport."
+    },
+    {
+     "t": 1.011,
+     "text": "Full notebook."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep78_station_stamp_passport_voice/n1.mp3",
+   "dur": 2.23,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.667,
+     "text": "Never stamp your passport."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep78_station_stamp_passport_voice/n2.mp3",
+   "dur": 2.299,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE REASON"
+    },
+    {
+     "t": 0.96,
+     "text": "Only officials may."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep78_station_stamp_passport_voice/n3.mp3",
+   "dur": 2.738,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EXCEPTION"
+    },
+    {
+     "t": 1.126,
+     "text": "Notebooks love stamps."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep78_station_stamp_passport_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}
