@@ -831,3 +831,24 @@
 - **構成**：間違い（違うバス）→ WRONG WAY → THE RIGHT WAY（バスと号車を写真に撮る、貴重品は携帯、早めに戻る、座席番号確認）→ 締め。
 - **備考**：2026-12-19 PDCAで603いいね・再生22,824（フォロワー1,006の22.69倍、母数小）。交通は自アカで弱いため食の #89 の後ろ。
 - 根拠：キャプション全文＋2026-12-19の posts スキャン。URL: https://www.instagram.com/reel/DhEhhYtPDWt/
+
+### #93 [Tier A] @dothisinjapan — 空港行き列車が途中で切り離される（再生5.16x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: your first airport train in Japan」の下で、空いた後ろの車両に足を伸ばすと「CLUNK」と列車が真っ二つに分かれ、パスポートを持った友人の前半分だけが空港へ出発する。
+- **最初の発話**：「POV: your first airport train in Japan.」
+- **構成**：間違い（空いた後部車両）→ 切り離し → THE RIGHT WAY（号車表示を確認、関空快速は1〜4号車）→ 締め。
+- **備考**：2026-12-20 PDCAで112いいね・再生5,269（フォロワー1,022の5.16倍、母数小）。交通は自アカで弱いため駅スタンプ#90の後ろ。
+- 根拠：キャプション全文＋2026-12-20の posts スキャン。URL: https://www.instagram.com/reel/DhJgleRu0R7/
+
+### #94 [watch] @thejapanlogic — 雪猿に餌をやって目を合わせるな
+- **冒頭3秒**：タイトルピル「POV: your first snow monkeys in Japan」の下で、雪猿に目と目を合わせてクラッカーを差し出す間違いが即座に始まる。
+- **最初の発話**：「POV: your first snow monkeys in Japan, and you just offered one a cracker, eye to eye.」
+- **構成**：間違い（餌＋凝視）→ WRONG WAY → THE RIGHT WAY（餌・接触・凝視禁止、食べ物はしまう）→ 締め。
+- **備考**：2026-12-20 05:02 JSTごろ投稿、約5hで4,491いいね・再生133,072（フォロワー168,171の0.79倍）。様子見、翌日再確認。
+- 根拠：キャプション全文＋2026-12-20の posts スキャン。URL: https://www.instagram.com/reel/DhJI4EAB-Gx/
+
+### #95 [watch] @thejapanlogic — 家庭訪問に葬式の花（白菊）を持っていくな
+- **冒頭3秒**：タイトルピル「POV: your first home visit in Japan」の下で、白菊の花束を手渡す間違いが即座に始まる。
+- **最初の発話**：「POV: your first home visit in Japan, and you just handed them funeral flowers.」
+- **構成**：間違い（白菊）→ WRONG WAY → THE RIGHT WAY（明るい花かお菓子）→ 締め。
+- **備考**：2026-12-20 10:05 JSTごろ投稿直後、1,003いいね・再生18,489。様子見、翌日再確認（遅れてくるブレイク型に注意）。
+- 根拠：キャプション全文＋2026-12-20の posts スキャン。URL: https://www.instagram.com/reel/DhJrfnQBAZt/

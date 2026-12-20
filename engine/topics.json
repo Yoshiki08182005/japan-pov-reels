@@ -721,7 +721,18 @@
    "narration": "You drowned your rice in soy sauce. White rice is served plain on purpose — eat it with the fish, a bite at a time.",
    "title": "POV: your first bowl of rice in Japan",
    "hook_source": "hook_library #89 (near-copy of @thejapanlogic rice POV, 12,192 likes / play 318,546 in ~5h, 2026-12-19 PDCA)",
-   "pdca_note": "2026-12-19 PDCA: designated next production AFTER ep76_daruma_both_eyes posts (queue-block; ep76 verified PASS unposted at 10:27 JST), ahead of claw_machine #84 / omamori #77 / futon #82 / taxi #91 / night_bus #92. Own food ep75 1,305 Views per-post at ~14h / ep74 1,481 at ~38h vs non-food ep73 157; competitor rice POV play 318,546 = 1.97x followers within ~5h."
+   "pdca_note": "2026-12-19 PDCA: designated next production AFTER ep76_daruma_both_eyes posts (queue-block; ep76 verified PASS unposted at 10:27 JST), ahead of claw_machine #84 / omamori #77 / futon #82 / taxi #91 / night_bus #92. Own food ep75 1,305 Views per-post at ~14h / ep74 1,481 at ~38h vs non-food ep73 157; competitor rice POV play 318,546 = 1.97x followers within ~5h.",
+   "used": "ep77_rice_soy_sauce"
+  },
+  {
+   "slug": "station_stamp_passport",
+   "category": "etiquette",
+   "scene": "Japanese station stamp corner, ink pad and big rubber stamp, passport in POV hand",
+   "rule": "Never stamp a souvenir station stamp in your passport — only officials may stamp it; bring a notebook instead.",
+   "narration": "You stamped your passport. Only officials may do that — bring a notebook for station stamps.",
+   "title": "POV: your first station stamp in Japan",
+   "hook_source": "hook_library #90 (near-copy of @thejapanlogic station stamp POV, play 389,550 = 2.32x followers, 2026-12-20 PDCA)",
+   "pdca_note": "2026-12-20 PDCA: designated next production AFTER ep77_rice_soy_sauce posts (queue-block; ep77 verified PASS unposted at 10:27 JST), ahead of snow_monkey #94 / claw_machine #84 / omamori #77 / futon #82 / night_bus #92 / airport_train_split #93. Rationale: original grew 21,244 -> 389,550 play in a day; own non-food copy ep76 daruma reached 1,229 Views per-post at ~14h (food-level), so a strong non-food breakout copy now works."
   }
  ]
 }
