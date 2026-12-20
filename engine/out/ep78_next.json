@@ -1,0 +1,23 @@
+{
+ "ep": "ep78_station_stamp_passport",
+ "topic": "station_stamp_passport",
+ "category": "etiquette",
+ "hook": "You just stamped|your passport.",
+ "hook_source": "hook_library #90 (near-copy of @thejapanlogic station stamp POV, play 389,550 = 2.32x followers, 2026-12-20 PDCA)",
+ "rule": "Never stamp a souvenir station stamp in your passport — only officials may stamp it; bring a notebook instead.",
+ "length_s": 38.21,
+ "gags": [
+  "freeze snap inside a moving clip (station staff and two travelers freeze staring at the red souvenir stamp in the passport while lanterns sway, train slides past, travelers walk)",
+  "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
+  "silence-to-shout (female station staff, feminine: パスポートはだめよ！ノートに押して！ / Not the passport! Stamp the notebook!)",
+  "the stamp rhyme (same big rubber stamp, wrong book first, then the notebook)",
+  "punchline: Clean passport. Full notebook."
+ ],
+ "cover": [
+  1.0,
+  "POV:|your first|station stamp",
+  "in Japan",
+  ""
+ ],
+ "caption": "Passport or notebook — where would your station stamp go? 👇\n\nPOV: your first station stamp in Japan. You put it in your passport — and the whole station froze. 🚉\n\nClean passport. Full notebook. Only officials may stamp a passport, so bring a notebook for the souvenir stamps.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #stationstamp"
+}
