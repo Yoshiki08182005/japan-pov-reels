@@ -852,3 +852,24 @@
 - **構成**：間違い（白菊）→ WRONG WAY → THE RIGHT WAY（明るい花かお菓子）→ 締め。
 - **備考**：2026-12-20 10:05 JSTごろ投稿直後、1,003いいね・再生18,489。様子見、翌日再確認（遅れてくるブレイク型に注意）。
 - 根拠：キャプション全文＋2026-12-20の posts スキャン。URL: https://www.instagram.com/reel/DhJrfnQBAZt/
+
+### #96 [Tier B] @thejapanlogic — デパ地下の贈答メロン（$200）を握って確かめるな
+- **冒頭3秒**：タイトルピル「POV: your first department store in Japan」の下で、箱入りの高級メロンを両手で握って押す間違いが即座に始まる。
+- **最初の発話**：「POV: your first department store in Japan, and you're squeezing a $200 melon.」
+- **構成**：間違い（メロンを握る）→ WRONG WAY → THE RIGHT WAY（指さして店員に任せる、贈答品は触らない）→ 締め。
+- **備考**：2026-12-21 05:02 JSTごろ投稿、約5hで15,451いいね・再生596,290（フォロワー171,920の3.47倍）。食・小売で自アカ最強圏のため、ep78投稿後の次回制作に指定（葬式の花#95・雪猿#94より前）。
+- 根拠：キャプション全文＋2026-12-21の posts スキャン。URL: https://www.instagram.com/reel/DhLtr9wBsJb/
+
+### #97 [watch] @thejapanlogic — 姫路城・お菊の井戸（皿を数える声）
+- **冒頭3秒**：タイトルピル「POV: your first castle in Japan」の下で、井戸の中から皿を数える声が聞こえる。
+- **最初の発話**：「POV: your first castle in Japan, and something in the well is counting plates.」
+- **構成**：怪談 → ルール（6時までに帰る）→ 締め。
+- **備考**：2026-12-21 10:02 JSTごろ投稿直後、1,467いいね・再生34,791（0.20倍）。様子見。怪談系は自アカ ep73 が157 Views（1本あたり）と弱い。
+- 根拠：キャプション全文＋2026-12-21の posts スキャン。URL: https://www.instagram.com/reel/DhMP-d5h27A/
+
+### #98 [Tier A] @dothisinjapan — 雪国の列車ドアはボタンで開ける（再生5.43x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: your first snow-country train in Japan」の下で、列車は来ているのにドアが開かず待ち続ける間違い。
+- **最初の発話**：「POV: your first snow-country train in Japan.」
+- **構成**：間違い（自動ドア待ち）→ WRONG WAY → THE RIGHT WAY（ボタンを押す）→ 締め。
+- **備考**：2026-12-21 PDCAで115いいね・再生5,790（フォロワー1,066の5.43倍、母数小）。交通は自アカで弱いためメロン#96の後ろ。
+- 根拠：キャプション全文＋2026-12-21の posts スキャン。URL: https://www.instagram.com/reel/DhLtl0VQigJ/

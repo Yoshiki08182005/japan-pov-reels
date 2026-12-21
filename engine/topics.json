@@ -734,6 +734,16 @@
    "hook_source": "hook_library #90 (near-copy of @thejapanlogic station stamp POV, play 389,550 = 2.32x followers, 2026-12-20 PDCA)",
    "pdca_note": "2026-12-20 PDCA: designated next production AFTER ep77_rice_soy_sauce posts (queue-block; ep77 verified PASS unposted at 10:27 JST), ahead of snow_monkey #94 / claw_machine #84 / omamori #77 / futon #82 / night_bus #92 / airport_train_split #93. Rationale: original grew 21,244 -> 389,550 play in a day; own non-food copy ep76 daruma reached 1,229 Views per-post at ~14h (food-level), so a strong non-food breakout copy now works.",
    "used": "ep78_station_stamp_passport"
+  },
+  {
+   "slug": "depachika_melon",
+   "category": "food",
+   "scene": "department store basement (depachika) fruit counter, boxed gift melons",
+   "rule": "Never squeeze a gift melon in a depachika — a perfect melon is a boxed gift, not groceries; point and let the staff handle it.",
+   "narration": "You squeezed the melon. That melon costs two hundred dollars — it is a gift, not groceries.",
+   "title": "POV: your first department store in Japan",
+   "hook_source": "hook_library #96 (near-copy of @thejapanlogic depachika melon POV, play 596,290 = 3.47x followers in ~5h, 2026-12-21 PDCA)",
+   "pdca_note": "2026-12-21 PDCA: designated next production AFTER ep78_station_stamp_passport posts (queue-block; ep78 verified PASS unposted), ahead of funeral flowers #95 (4.34x but death-taboo family flops on own account) / snow monkey #94 / airport train #93. Own ep77 rice 1,130 Views per-post at ~22h, ep76 daruma 1,230 at ~46h."
   }
  ]
 }
