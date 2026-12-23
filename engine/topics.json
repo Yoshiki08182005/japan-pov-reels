@@ -755,6 +755,16 @@
    "hook_source": "hook_library #88 (near-copy mechanics, Tier A small account)",
    "pdca_note": "2026-12-21 morning slot: frames/spec/scripts prepared as ep80 (renumbered; ep79 is noon depachika_melon #96). Clip generation blocked video_daily_budget_exhausted 403; retry when budget recovers.",
    "used": "ep80_shinkansen_bento"
+  },
+  {
+   "slug": "sake_overflow",
+   "category": "food",
+   "scene": "small sake bar counter, glass inside a wooden masu box, owner pouring sake until it overflows",
+   "rule": "Never stop the overflow — sake poured until it spills into the masu is generosity, not a mistake; sip from the brim first, then drink from the box too.",
+   "narration": "You stopped the spill. That overflow is on purpose — sip from the brim, then drink from the box.",
+   "title": "POV: your first sake in Japan",
+   "hook_source": "hook_library #99 (near-copy of @thejapanlogic sake POV, play 1,377,223 = 7.47x followers, 2026-12-23 PDCA)",
+   "pdca_note": "2026-12-23 PDCA: designated next production AFTER ep79 depachika_melon (#96, now Tier A 13.07x) and ep80 shinkansen_bento post (both still blocked by video_daily_budget_exhausted), ahead of pachinko #100 / ema #101 / last train #103. Food is own strongest family; ep78 station stamp capped at 1,237 Views per-post at ~61h."
   }
  ]
 }

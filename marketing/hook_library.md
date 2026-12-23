@@ -873,3 +873,47 @@
 - **構成**：間違い（自動ドア待ち）→ WRONG WAY → THE RIGHT WAY（ボタンを押す）→ 締め。
 - **備考**：2026-12-21 PDCAで115いいね・再生5,790（フォロワー1,066の5.43倍、母数小）。交通は自アカで弱いためメロン#96の後ろ。
 - 根拠：キャプション全文＋2026-12-21の posts スキャン。URL: https://www.instagram.com/reel/DhLtl0VQigJ/
+
+### #99 [Tier A] @thejapanlogic — 日本酒の溢れ（枡）を止めるな
+- **冒頭3秒**：タイトルピル「POV: your first sake in Japan」の下で、枡の中のグラスから酒が溢れ、POVが店主を掴んで溢れを止めようとする間違い。
+- **最初の発話**：「POV: your first sake in Japan, and you grabbed the owner to stop the spill.」
+- **構成**：間違い（溢れを止める）→ WRONG WAY → THE RIGHT WAY（溢れは店のもてなし、まず縁からすすり、枡の分も飲む）→ 締め。
+- **備考**：2026-12-21 12:03 JST投稿、約46hで81,983いいね・再生1,377,223（フォロワー184,432の7.47倍）で Tier A。食のため ep79/ep80 の次回制作 sake_overflow に指定。
+- 根拠：キャプション全文＋2026-12-23の posts スキャン。URL: https://www.instagram.com/reel/DhOSihqo8LV/
+
+### #100 [Tier B] @thejapanlogic — パチンコで現金に換えようとするな
+- **冒頭3秒**：タイトルピル「POV: your first pachinko in Japan」の下で、勝ったPOVがカウンターに現金を要求する間違い。
+- **最初の発話**：「POV: your first pachinko in Japan. You win, and you ask the counter for cash.」
+- **構成**：間違い（現金要求）→ WRONG WAY → THE RIGHT WAY（景品のみ、小さい金の景品を別の小窓で買い取ってもらう）→ 締め。
+- **備考**：2026-12-22 12:01 JST投稿、約22hで35,344いいね・再生707,414（3.84倍）。酒#99の後ろ。
+- 根拠：キャプション全文＋2026-12-23の posts スキャン。URL: https://www.instagram.com/reel/DhQ3NqihpOW/
+
+### #101 [Tier B] @thejapanlogic — 他人の絵馬を持ち帰るな
+- **冒頭3秒**：タイトルピル「POV: your first shrine wish in Japan」の下で、絵馬掛けから他人の絵馬を土産に外す間違い。
+- **最初の発話**：「POV: your first shrine wish in Japan, and you took home somebody else's.」
+- **構成**：間違い（絵馬を持ち帰る）→ WRONG WAY → THE RIGHT WAY（白紙を買って自分の願いを書いて掛ける、土産はもう1枚）→ 締め。
+- **備考**：2026-12-21 17:01 JST投稿、約41hで5,302いいね・再生133,694（0.72倍）。
+- 根拠：キャプション全文＋2026-12-23の posts スキャン。URL: https://www.instagram.com/reel/DhO0vupuXBQ/
+
+### #102 [watch] @thejapanlogic — 冷たいそばにつゆをかけるな
+- **冒頭3秒**：タイトルピル「POV: your first cold soba in Japan」の下で、ざるそばにつゆをドレッシングのようにかけ、すのこから流れ落ちる間違い。
+- **最初の発話**：「POV: your first cold soba in Japan, and you poured the sauce on like dressing.」
+- **構成**：間違い（つゆをかける）→ WRONG WAY → THE RIGHT WAY（少しずつつけてすする、最後はそば湯でつゆを飲む）→ 締め。
+- **備考**：2026-12-22 17:02 JST投稿、約17hで1,232いいね・再生28,428（0.15倍）。様子見、翌日再確認。
+- 根拠：キャプション全文＋2026-12-23の posts スキャン。URL: https://www.instagram.com/reel/DhRZkKKOX3T/
+
+### #103 [Tier A] @dothisinjapan — 終電を譲るな（再生176x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: your first last train in Japan」の下で、満員の終電を「お先にどうぞ」と譲り、ドアが閉まって駅の明かりが消えていく間違い。
+- **最初の発話**：「POV: your first last train in Japan.」
+- **構成**：間違い（終電を譲る）→ WRONG WAY → THE RIGHT WAY（終電を確認して押し込む、次は朝5時ごろまでない）→ 締め。
+- **備考**：2026-12-20 16:18 JST投稿、3,968いいね・再生202,797（フォロワー1,151の176倍、母数小）。交通は自アカで弱いため酒#99の後ろ。
+- 根拠：キャプション全文＋2026-12-23の posts スキャン。URL: https://www.instagram.com/reel/DhMLEdQSE00/
+
+### #104 [Tier A] @dothisinjapan — 空いた急行に乗るな（再生29.1x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: your first express train in Japan」の下で、満員の各停の横の空いた急行に乗り込み、自分の駅を通過していく間違い。
+- **最初の発話**：「POV: your first express train in Japan.」
+- **構成**：間違い（急行に乗る）→ WRONG WAY → THE RIGHT WAY（種別と停車駅を確認、各停は全駅停車）→ 締め。
+- **備考**：2026-12-21 12:01 JST投稿、823いいね・再生33,517（フォロワー1,151の29.1倍、母数小）。酒#99の後ろ。
+- 根拠：キャプション全文＋2026-12-23の posts スキャン。URL: https://www.instagram.com/reel/DhOSbvHvEUA/
+
+- 2026-12-23 昇格：#96 デパ地下メロンは再生2,410,560（13.07倍）で Tier A、#97 お菊は再生1,784,625（9.68倍）で Tier A。ただし怪談系は自アカ ep73 が162 Views（1本あたり）と弱いため #97 は制作対象にしない。
