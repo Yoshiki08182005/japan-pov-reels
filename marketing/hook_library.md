@@ -895,7 +895,7 @@
 - **備考**：2026-12-21 17:01 JST投稿、約41hで5,302いいね・再生133,694（0.72倍）。
 - 根拠：キャプション全文＋2026-12-23の posts スキャン。URL: https://www.instagram.com/reel/DhO0vupuXBQ/
 
-### #102 [watch] @thejapanlogic — 冷たいそばにつゆをかけるな
+### #102 [Tier A] @thejapanlogic — 冷たいそばにつゆをかけるな
 - **冒頭3秒**：タイトルピル「POV: your first cold soba in Japan」の下で、ざるそばにつゆをドレッシングのようにかけ、すのこから流れ落ちる間違い。
 - **最初の発話**：「POV: your first cold soba in Japan, and you poured the sauce on like dressing.」
 - **構成**：間違い（つゆをかける）→ WRONG WAY → THE RIGHT WAY（少しずつつけてすする、最後はそば湯でつゆを飲む）→ 締め。
@@ -917,3 +917,26 @@
 - 根拠：キャプション全文＋2026-12-23の posts スキャン。URL: https://www.instagram.com/reel/DhOSbvHvEUA/
 
 - 2026-12-23 昇格：#96 デパ地下メロンは再生2,410,560（13.07倍）で Tier A、#97 お菊は再生1,784,625（9.68倍）で Tier A。ただし怪談系は自アカ ep73 が162 Views（1本あたり）と弱いため #97 は制作対象にしない。
+
+- 2026-12-24 昇格：#102 冷たいそばは再生1,976,978（フォロワー196,552の10.06倍、約41h、86,680いいね）で Tier A。昨日の watch（28,428再生・0.15倍）から1日で約70倍の遅れてくるブレイク。食のため ep79／ep80 投稿後の次回制作を sake_overflow #99 より前に繰り上げ。
+
+### #105 [watch] @thejapanlogic — 凶のおみくじを財布に入れるな
+- **冒頭3秒**：タイトルピル「POV: your first fortune in Japan」の下で、凶を引いたPOVが財布に入れる間違い。
+- **最初の発話**：「POV: your first fortune in Japan came up bad, and you put it in your wallet.」
+- **構成**：間違い（凶を持ち帰る）→ WRONG WAY → THE RIGHT WAY（結び場に結んで厄を置いていく、吉は折って持つ）→ 締め。
+- **備考**：2026-12-23 12:02 JST投稿、約22hで3,042いいね・再生73,486（0.37倍）。様子見、翌日再確認。
+- 根拠：キャプション全文＋2026-12-24の posts スキャン。URL: https://www.instagram.com/reel/DhTcFyfhrdI/
+
+### #106 [watch] @thejapanlogic — 河童と引っ張り合うな
+- **冒頭3秒**：タイトルピル「POV: your first river in Japan」の下で、緑の手がPOVのきゅうりを取る。
+- **最初の発話**：「POV: your first river in Japan, and a green hand takes your cucumber.」
+- **構成**：間違い（引っ張り合う）→ WRONG WAY → THE RIGHT WAY（お辞儀すると河童も返して頭の皿の水がこぼれる）→ 締め。
+- **備考**：2026-12-23 17:02 JST投稿、約17hで1,756いいね・再生35,904（0.18倍）。怪談・伝承系は自アカで弱い（ep73 162 Views／1本あたり）ため様子見のみ。
+- 根拠：キャプション全文＋2026-12-24の posts スキャン。URL: https://www.instagram.com/reel/DhT-XsgBxFQ/
+
+### #107 [Tier A] @dothisinjapan — タクシーの領収書を断るな（再生13.6x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: your first taxi in Japan」の下で、雨の夜に領収書を断ってホテルで降り、パスポートポーチを座席に残す間違い。
+- **最初の発話**：「POV: your first taxi in Japan. It's late and raining, you pay, wave off the receipt and hop out at your hotel.」
+- **構成**：間違い（領収書を断る）→ WRONG WAY → THE RIGHT WAY（会社名・電話・車番の領収書を受け取る、降りる前に座席確認、忘れ物は会社へ電話＋交番）→ 締め。
+- **備考**：2026-12-22 17:02 JST投稿、523いいね・再生16,434（フォロワー1,205の13.64倍、母数小）。交通は自アカで弱いため食#102／#99の後ろ。
+- 根拠：キャプション全文＋2026-12-24の posts スキャン。URL: https://www.instagram.com/reel/DhRZoMYObH8/
