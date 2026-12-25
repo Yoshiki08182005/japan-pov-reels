@@ -1,0 +1,176 @@
+{
+ "voice": "en-US-GuyNeural",
+ "rate": "+8%",
+ "lines": {
+  "s1": {
+   "file": "ep79_depachika_melon_voice/s1.mp3",
+   "dur": 2.183,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "You squeezed"
+    },
+    {
+     "t": 0.777,
+     "text": "a $200 melon."
+    }
+   ]
+  },
+  "s2": {
+   "file": "ep79_depachika_melon_voice/s2.mp3",
+   "dur": 1.424,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "The whole counter froze."
+    }
+   ]
+  },
+  "s3": {
+   "file": "ep79_depachika_melon_voice/s3.mp3",
+   "dur": 1.439,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That melon"
+    },
+    {
+     "t": 0.754,
+     "text": "is a gift."
+    }
+   ]
+  },
+  "s4": {
+   "file": "ep79_depachika_melon_voice/s4.mp3",
+   "dur": 2.101,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Point. Don't touch."
+    }
+   ]
+  },
+  "s5": {
+   "file": "ep79_depachika_melon_voice/s5.mp3",
+   "dur": 1.462,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She lifts it"
+    },
+    {
+     "t": 0.745,
+     "text": "like treasure—"
+    }
+   ]
+  },
+  "s6": {
+   "file": "ep79_depachika_melon_voice/s6.mp3",
+   "dur": 0.94,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "She shouts—"
+    }
+   ]
+  },
+  "s7": {
+   "file": "ep79_depachika_melon_voice/s7.mp3",
+   "dur": 1.916,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Staff hands only."
+    },
+    {
+     "t": 1.184,
+     "text": "White gloves."
+    }
+   ]
+  },
+  "s8": {
+   "file": "ep79_depachika_melon_voice/s8.mp3",
+   "dur": 1.29,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Now it is"
+    },
+    {
+     "t": 0.698,
+     "text": "a present."
+    }
+   ]
+  },
+  "s9": {
+   "file": "ep79_depachika_melon_voice/s9.mp3",
+   "dur": 1.625,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "Not groceries."
+    },
+    {
+     "t": 1.024,
+     "text": "A gift."
+    }
+   ]
+  },
+  "n1": {
+   "file": "ep79_depachika_melon_voice/n1.mp3",
+   "dur": 1.999,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE RULE"
+    },
+    {
+     "t": 0.638,
+     "text": "Never squeeze the melon."
+    }
+   ]
+  },
+  "n2": {
+   "file": "ep79_depachika_melon_voice/n2.mp3",
+   "dur": 2.412,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE REASON"
+    },
+    {
+     "t": 0.801,
+     "text": "Perfection is the gift."
+    }
+   ]
+  },
+  "n3": {
+   "file": "ep79_depachika_melon_voice/n3.mp3",
+   "dur": 2.954,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "THE EXCEPTION"
+    },
+    {
+     "t": 1.381,
+     "text": "Point, staff will lift."
+    }
+   ]
+  },
+  "n4": {
+   "file": "ep79_depachika_melon_voice/n4.mp3",
+   "dur": 2.417,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "That's Japan first times."
+    },
+    {
+     "t": 1.555,
+     "text": "Follow for more."
+    }
+   ]
+  }
+ }
+}

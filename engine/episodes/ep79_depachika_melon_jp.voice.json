@@ -1,0 +1,16 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
+ "lines": {
+  "shout": {
+   "file": "ep79_depachika_melon_jp_voice/shout.mp3",
+   "dur": 2.863,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "さわらないで！贈り物よ！"
+    }
+   ]
+  }
+ }
+}
