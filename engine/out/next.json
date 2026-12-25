@@ -1,23 +1,23 @@
 {
- "ep": "ep78_station_stamp_passport",
- "topic": "station_stamp_passport",
- "category": "etiquette",
- "hook": "You just stamped|your passport.",
- "hook_source": "hook_library #90 (near-copy of @thejapanlogic station stamp POV, play 389,550 = 2.32x followers, 2026-12-20 PDCA)",
- "rule": "Never stamp a souvenir station stamp in your passport — only officials may stamp it; bring a notebook instead.",
- "length_s": 38.21,
+ "ep": "ep79_depachika_melon",
+ "topic": "depachika_melon",
+ "category": "retail",
+ "hook": "You squeezed|a $200 melon.",
+ "hook_source": "hook_library #96 (near-copy of @thejapanlogic depachika melon POV, play 596,290 = 3.47x followers, 2026-12-21 PDCA)",
+ "rule": "Never squeeze a gift melon in a depachika — a perfect melon is a boxed gift, not groceries; point and let the staff handle it.",
+ "length_s": 38.42,
  "gags": [
-  "freeze snap inside a moving clip (station staff and two travelers freeze staring at the red souvenir stamp in the passport while lanterns sway, train slides past, travelers walk)",
+  "freeze snap inside a moving clip (female depachika staff and shoppers freeze staring at POV hands squeezing the boxed gift melon while shoppers walk and banners sway)",
   "WRONG WAY / RIGHT WAY verdict stamps (overlays on moving footage)",
-  "silence-to-shout (female station staff, feminine: パスポートはだめよ！ノートに押して！ / Not the passport! Stamp the notebook!)",
-  "the stamp rhyme (same big rubber stamp, wrong book first, then the notebook)",
-  "punchline: Clean passport. Full notebook."
+  "silence-to-shout (female depachika staff, feminine: さわらないで！贈り物よ！ / Don't touch it! It's a gift!)",
+  "the melon rhyme (same boxed melon, squeezed first, then presented with a ribbon)",
+  "punchline: Not groceries. A gift."
  ],
  "cover": [
   1.0,
-  "POV:|your first|station stamp",
+  "POV:|your first|department store",
   "in Japan",
   ""
  ],
- "caption": "Passport or notebook — where would your station stamp go? 👇\n\nPOV: your first station stamp in Japan. You put it in your passport — and the whole station froze. 🚉\n\nClean passport. Full notebook. Only officials may stamp a passport, so bring a notebook for the souvenir stamps.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #stationstamp"
+ "caption": "Squeeze it or point at it — what would you do with a $200 melon? 👇\n\nPOV: your first department store in Japan. You squeezed the gift melon — and the whole counter froze. 🍈\n\nNot groceries. A gift. Perfection is the present, so point and let the staff lift it with white gloves.\n\n#japantravel #japantrip #firsttimeinjapan #japantips #depachika"
 }
