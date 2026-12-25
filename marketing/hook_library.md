@@ -881,7 +881,7 @@
 - **備考**：2026-12-21 12:03 JST投稿、約46hで81,983いいね・再生1,377,223（フォロワー184,432の7.47倍）で Tier A。食のため ep79/ep80 の次回制作 sake_overflow に指定。
 - 根拠：キャプション全文＋2026-12-23の posts スキャン。URL: https://www.instagram.com/reel/DhOSihqo8LV/
 
-### #100 [Tier B] @thejapanlogic — パチンコで現金に換えようとするな
+### #100 [Tier A] @thejapanlogic — パチンコで現金に換えようとするな
 - **冒頭3秒**：タイトルピル「POV: your first pachinko in Japan」の下で、勝ったPOVがカウンターに現金を要求する間違い。
 - **最初の発話**：「POV: your first pachinko in Japan. You win, and you ask the counter for cash.」
 - **構成**：間違い（現金要求）→ WRONG WAY → THE RIGHT WAY（景品のみ、小さい金の景品を別の小窓で買い取ってもらう）→ 締め。
@@ -920,14 +920,14 @@
 
 - 2026-12-24 昇格：#102 冷たいそばは再生1,976,978（フォロワー196,552の10.06倍、約41h、86,680いいね）で Tier A。昨日の watch（28,428再生・0.15倍）から1日で約70倍の遅れてくるブレイク。食のため ep79／ep80 投稿後の次回制作を sake_overflow #99 より前に繰り上げ。
 
-### #105 [watch] @thejapanlogic — 凶のおみくじを財布に入れるな
+### #105 [Tier B] @thejapanlogic — 凶のおみくじを財布に入れるな
 - **冒頭3秒**：タイトルピル「POV: your first fortune in Japan」の下で、凶を引いたPOVが財布に入れる間違い。
 - **最初の発話**：「POV: your first fortune in Japan came up bad, and you put it in your wallet.」
 - **構成**：間違い（凶を持ち帰る）→ WRONG WAY → THE RIGHT WAY（結び場に結んで厄を置いていく、吉は折って持つ）→ 締め。
 - **備考**：2026-12-23 12:02 JST投稿、約22hで3,042いいね・再生73,486（0.37倍）。様子見、翌日再確認。
 - 根拠：キャプション全文＋2026-12-24の posts スキャン。URL: https://www.instagram.com/reel/DhTcFyfhrdI/
 
-### #106 [watch] @thejapanlogic — 河童と引っ張り合うな
+### #106 [Tier A] @thejapanlogic — 河童と引っ張り合うな
 - **冒頭3秒**：タイトルピル「POV: your first river in Japan」の下で、緑の手がPOVのきゅうりを取る。
 - **最初の発話**：「POV: your first river in Japan, and a green hand takes your cucumber.」
 - **構成**：間違い（引っ張り合う）→ WRONG WAY → THE RIGHT WAY（お辞儀すると河童も返して頭の皿の水がこぼれる）→ 締め。
@@ -940,3 +940,33 @@
 - **構成**：間違い（領収書を断る）→ WRONG WAY → THE RIGHT WAY（会社名・電話・車番の領収書を受け取る、降りる前に座席確認、忘れ物は会社へ電話＋交番）→ 締め。
 - **備考**：2026-12-22 17:02 JST投稿、523いいね・再生16,434（フォロワー1,205の13.64倍、母数小）。交通は自アカで弱いため食#102／#99の後ろ。
 - 根拠：キャプション全文＋2026-12-24の posts スキャン。URL: https://www.instagram.com/reel/DhRZoMYObH8/
+
+- 2026-12-25 昇格：#100 パチンコは再生707,414 → 2,400,676（フォロワー201,504の11.91倍、約70h、126,845いいね）で Tier A。12/22〜23投稿組では最強。屋内カウンター場面で制作可（飲酒・浴場クリップの生成リスクなし）のため、ep79／ep80／cold_soba 投稿後の次回制作として sake_overflow #99 より前に繰り上げ（新規トピック pachinko_cash）。#106 河童も再生35,904 → 1,693,784（8.41倍、約41h）で Tier A だが、伝承系は自アカで弱い（ep73 162 Views／1本あたり）ため制作対象にしない。#105 おみくじは再生73,486 → 167,964（0.83倍）で Tier B。#102 冷たいそばは再生2,158,793（10.71倍）で Tier A 維持。
+
+### #108 [watch] @thejapanlogic — 上司より高い位置で乾杯するな
+- **冒頭3秒**：タイトルピル「POV: your first drinks with your boss in Japan」の下で、上司のジョッキより高い位置で乾杯する間違い。
+- **最初の発話**：「POV: your first drinks with your boss in Japan, and your mug goes in above his.」
+- **構成**：間違い（目上より高く掲げる）→ WRONG WAY → THE RIGHT WAY（縁を相手より低く、両手で、新人は一番低く）→ 締め。
+- **備考**：2026-12-24 12:03 JST投稿、約22hで4,731いいね・再生119,461（0.59倍）。様子見、翌日再確認。自アカは飲酒クリップ生成に失敗歴あり（kanpai_beer）のため、大きく跳ねた場合のみコピー検討。
+- 根拠：キャプション全文＋2026-12-25の posts スキャン。URL: https://www.instagram.com/reel/DhWA3Oxvjkx/
+
+### #109 [watch] @thejapanlogic — ふぐの肝を注文するな
+- **冒頭3秒**：タイトルピル「POV: your first fugu in Japan」の下で、料理人に肝を頼む間違い。
+- **最初の発話**：「POV: your first fugu in Japan, and you ask the chef for the liver.」
+- **構成**：間違い（肝を頼む）→ WRONG WAY → THE RIGHT WAY（免許調理師が毒を施錠し、出された分だけ食べる。肝の提供は1983年から禁止）→ 締め。
+- **備考**：2026-12-24 17:03 JST投稿、約17hで1,018いいね・再生25,422（0.13倍）。食の様子見、翌日再確認。
+- 根拠：キャプション全文＋2026-12-25の posts スキャン。URL: https://www.instagram.com/reel/DhWjXW8Oih4/
+
+### #110 [Tier A] @dothisinjapan — 深夜電車で目を閉じるな（再生18.35x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: your first late-night train in Japan」の下で、暖かい席で「一瞬だけ」と目を閉じる間違い。おばあちゃんが何か言おうとしている。
+- **最初の発話**：「POV: your first late-night train in Japan.」
+- **構成**：間違い（うたた寝）→ WRONG WAY（終点まで誰も起こさず、戻る電車がない）→ THE RIGHT WAY（振動アラーム、ドア付近に立つ、終電確認）→ 締め。
+- **備考**：2026-12-23 17:36 JST投稿、652いいね・再生22,657（フォロワー1,235の18.35倍、母数小）。交通は自アカで弱いため食・パチンコの後ろ。
+- 根拠：キャプション全文＋2026-12-25の posts スキャン。URL: https://www.instagram.com/reel/DhUCVD2QKuE/
+
+### #111 [Tier A] @dothisinjapan — 飛行機マークで空港を間違えるな（再生10.53x、小規模アカ）
+- **冒頭3秒**：タイトルピル「POV: your first flight home from Japan」の下で、小さな飛行機マークの電車に乗り、チェックインでスキャナーが赤くなる間違い。
+- **最初の発話**：「POV: your first flight home from Japan.」
+- **構成**：間違い（飛行機マークだけ見る）→ WRONG WAY（成田と羽田は90分以上離れている）→ THE RIGHT WAY（NRT／HNDコードと行き先表示を確認）→ 締め。
+- **備考**：2026-12-23 12:19 JST投稿、305いいね・再生13,010（フォロワー1,235の10.53倍、母数小）。#93 空港列車の分割とは別ルール。交通は自アカで弱いため食・パチンコの後ろ。
+- 根拠：キャプション全文＋2026-12-25の posts スキャン。URL: https://www.instagram.com/reel/DhTd-t6iw8Y/
