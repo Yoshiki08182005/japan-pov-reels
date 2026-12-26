@@ -970,3 +970,26 @@
 - **構成**：間違い（飛行機マークだけ見る）→ WRONG WAY（成田と羽田は90分以上離れている）→ THE RIGHT WAY（NRT／HNDコードと行き先表示を確認）→ 締め。
 - **備考**：2026-12-23 12:19 JST投稿、305いいね・再生13,010（フォロワー1,235の10.53倍、母数小）。#93 空港列車の分割とは別ルール。交通は自アカで弱いため食・パチンコの後ろ。
 - 根拠：キャプション全文＋2026-12-25の posts スキャン。URL: https://www.instagram.com/reel/DhTd-t6iw8Y/
+
+- 2026-12-26 昇格：#109 ふぐの肝は再生25,422 → 396,468（フォロワー204,698の1.94倍、約41h、1日で約15.6倍）で Tier B。12/24投稿組の食で最強のため、fugu_liver として pachinko_cash の次・sake_overflow #99 より前にキュー追加。#108 上司との乾杯も再生119,461 → 235,067（1.15倍）で Tier B だが飲酒クリップ生成失敗歴のため様子見。
+
+### #112 [Tier B] @thejapanlogic — 田んぼの白いものを双眼鏡で見るな（くねくね）
+- **冒頭3秒**：タイトルピル「POV: your first rice fields in Japan」の下で、緑の中の白くねじれるものを双眼鏡で見ようとする間違い。
+- **最初の発話**：「POV: your first rice fields in Japan, and something white is twisting far out in the green.」
+- **構成**：間違い（双眼鏡で近づく）→ WRONG WAY（はっきり見ると正気を失う）→ THE RIGHT WAY（双眼鏡を下ろし、背を向けて歩く）→ 締め。
+- **備考**：2026-12-25 12:02 JST投稿、約22hで8,680いいね・再生239,186（1.17倍）。伝承系は自アカで弱い（ep73 162 Views／1本あたり）ため制作対象にしない。
+- 根拠：キャプション全文＋2026-12-26の posts スキャン。URL: https://www.instagram.com/reel/DhYlqxIR6Hg/
+
+### #113 [watch] @thejapanlogic — 割り箸をこすり合わせるな
+- **冒頭3秒**：タイトルピル「POV: your first sushi lunch in Japan」の下で、マグロの上で箸をこすり合わせる間違い。
+- **最初の発話**：「POV: your first sushi lunch in Japan, and you rub your chopsticks together over the tuna.」
+- **構成**：間違い（箸をこする）→ WRONG WAY（安物だと言っているのと同じ）→ THE RIGHT WAY（膝の上で低く割り、ささくれは静かに取り、袋を箸置きに折る）→ 締め。
+- **備考**：2026-12-25 17:02 JST投稿、約17hで1,149いいね・再生27,514（0.13倍）。食の様子見、翌日再確認（ふぐ#109の遅れてくるブレイク型に注意）。
+- 根拠：キャプション全文＋2026-12-26の posts スキャン。URL: https://www.instagram.com/reel/DhZH_N3AMZy/
+
+### #114 [watch] @dothisinjapan — 駅ロッカーにパスポートを入れるな（終電後は開かない）
+- **冒頭3秒**：タイトルピル「POV: your first station locker in Japan」の下で、パスポート入りスーツケースをロッカーに入れ、シャッターが閉まり始める。
+- **最初の発話**：「POV: your first station locker in Japan. Suitcase locked away, one last night out.」
+- **構成**：間違い（パスポートごと預ける）→ WRONG WAY（ロッカーは始発〜終電しか近づけない）→ THE RIGHT WAY（時間を確認、パスポートは出し、終電前に戻る）→ 締め。
+- **備考**：2026-12-25 06:03 JST投稿、120いいね・再生4,616（フォロワー1,249の3.70倍、母数小）。5倍ライン未満、交通は自アカで弱いため様子見のみ。
+- 根拠：キャプション全文＋2026-12-26の posts スキャン。URL: https://www.instagram.com/reel/DhX8mQXiLT9/
