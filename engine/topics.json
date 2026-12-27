@@ -796,6 +796,17 @@
    "title": "POV: your first fugu in Japan",
    "hook_source": "hook_library #109 (near-copy of @thejapanlogic fugu POV, play 396,468 = 1.94x followers at ~41h, Tier B, 2026-12-26 PDCA)",
    "pdca_note": "2026-12-26 PDCA: designated production AFTER ep80 shinkansen_bento, cold_soba (#102) and pachinko_cash (#100) post, AHEAD of sake_overflow #99 - original jumped 25,422 -> 396,468 play in a day (late breakout, strongest food original of Dec 24 cohort), indoor counter scene producible, no drinking clip risk. Boss kanpai #108 also Tier B (1.15x) but drinking-clip risk keeps it behind; kunekune #112 Tier B excluded (folklore weak on own account)."
+  },
+  {
+   "slug": "chopsticks_rub",
+   "category": "food",
+   "scene": "sushi counter, tuna nigiri plate, disposable wooden chopsticks in paper sleeve",
+   "rule": "Never rub disposable chopsticks together - it tells the host they look cheap; split them low over your lap, pick splinters off quietly, fold the sleeve into a rest.",
+   "narration": "You rubbed your chopsticks together over the tuna. In Japan that tells your host the chopsticks are cheap.",
+   "title": "POV: your first sushi lunch in Japan",
+   "hook_source": "hook_library #113 (near-copy of @thejapanlogic chopsticks POV, play 1,999,026 = 9.28x followers at ~41h, Tier A, 2026-12-27 PDCA)",
+   "used": null,
+   "pdca_note": "2026-12-27 PDCA: designated production AFTER ep80 shinkansen_bento, cold_soba (#102) and pachinko_cash (#100) post, AHEAD of fugu_liver #109 (2.13x) and sake_overflow #99 - original jumped 27,514 -> 1,999,026 play in a day (~73x, late breakout, strongest food original of Dec 25 cohort), indoor counter scene producible, no drinking clip risk."
   }
  ]
 }

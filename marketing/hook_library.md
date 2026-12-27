@@ -993,3 +993,19 @@
 - **構成**：間違い（パスポートごと預ける）→ WRONG WAY（ロッカーは始発〜終電しか近づけない）→ THE RIGHT WAY（時間を確認、パスポートは出し、終電前に戻る）→ 締め。
 - **備考**：2026-12-25 06:03 JST投稿、120いいね・再生4,616（フォロワー1,249の3.70倍、母数小）。5倍ライン未満、交通は自アカで弱いため様子見のみ。
 - 根拠：キャプション全文＋2026-12-26の posts スキャン。URL: https://www.instagram.com/reel/DhX8mQXiLT9/
+
+- 2026-12-27 昇格：#113 割り箸こすりは再生27,514 → 1,999,026（フォロワー215,442の9.28倍、約41h、1日で約73倍）で watch → Tier A。12/25投稿組の食で最強のため、chopsticks_rub として pachinko_cash の次・fugu_liver #109 より前にキュー追加。#114 駅ロッカーも再生4,616 → 10,123（8.03倍・母数小）で Tier A だが交通は自アカで弱いため様子見。#112 くねくねは再生239,186 → 1,054,466（4.89倍）で Tier B のまま（伝承系のため対象外）。#109 ふぐ 396,468 → 459,884（2.13倍）、#108 上司との乾杯 235,067 → 271,593（1.26倍）。
+
+### #115 [Tier B] @thejapanlogic — 自販機の青は冷たい・赤はあったかい
+- **冒頭3秒**：タイトルピル「POV: your first vending machine in Japan」の下で、雪の中コーヒーを押したらキンキンに冷えた缶が出てくる間違い。
+- **最初の発話**：「POV: your first vending machine in Japan. It's snowing, you press the coffee, and it comes out ice cold.」
+- **構成**：間違い（帯を読まず押す）→ WRONG WAY（青つめた〜い＝冷たい）→ THE RIGHT WAY（赤あったか〜い＝温かい、冬は1台で両方、温かい缶はカイロ代わり）→ 締め。
+- **備考**：2026-12-26 12:02 JST投稿、約22hで7,633いいね・再生201,007（0.93倍）。小売は自アカで強いため、遅れてくるブレイクがないか翌日再確認してからキュー判断。
+- 根拠：キャプション全文＋2026-12-27の posts スキャン。URL: https://www.instagram.com/reel/DhbKbfvN_M3/
+
+### #116 [watch] @thejapanlogic — べとべとさんに道を譲れ
+- **冒頭3秒**：タイトルピル「POV: your first night walk in Japan」の下で、後ろから足音がするのに誰もいない。
+- **最初の発話**：「POV: your first night walk in Japan, and you hear footsteps behind you. Nobody's there.」
+- **構成**：間違い（逃げる）→ WRONG WAY → THE RIGHT WAY（道の脇に寄って「べとべとさん、お先にお越し」）→ 締め。
+- **備考**：2026-12-26 17:03 JST投稿、約17hで780いいね・再生17,085（0.08倍）。伝承系は自アカで弱いため様子見のみ。
+- 根拠：キャプション全文＋2026-12-27の posts スキャン。URL: https://www.instagram.com/reel/Dhbs184oI2g/
