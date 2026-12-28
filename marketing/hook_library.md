@@ -1009,3 +1009,26 @@
 - **構成**：間違い（逃げる）→ WRONG WAY → THE RIGHT WAY（道の脇に寄って「べとべとさん、お先にお越し」）→ 締め。
 - **備考**：2026-12-26 17:03 JST投稿、約17hで780いいね・再生17,085（0.08倍）。伝承系は自アカで弱いため様子見のみ。
 - 根拠：キャプション全文＋2026-12-27の posts スキャン。URL: https://www.instagram.com/reel/Dhbs184oI2g/
+
+- 2026-12-28 昇格：#112 くねくねは再生1,054,466 → 1,121,163（フォロワー220,896の5.08倍、約70h）で Tier B → Tier A（伝承系のため対象外）。#116 べとべとさんは再生17,085 → 663,525（3.00倍、約41h、1日で約39倍）で watch → Tier B（伝承系のため対象外）。#115 自販機・冷温は再生201,007 → 532,757（2.41倍、約46h）で Tier B を強め、vending_hot_cold として chopsticks_rub #113 の次・fugu_liver #109 より前にキュー追加。#113 割り箸こすりは再生2,237,623（10.13倍）、#114 駅ロッカーは再生10,572（8.30倍・母数小）。
+
+### #117 [Tier B] @thejapanlogic — お餅は丸のみするな、ちょっとずつ
+- **冒頭3秒**：タイトルピル「POV: your first New Year in Japan」の下で、お雑煮の餅を丸のみする間違い。
+- **最初の発話**：「POV: your first New Year in Japan, and you swallow the mochi in one go.」
+- **構成**：間違い（丸のみ）→ WRONG WAY（粘る餅で窒息・搬送リスク）→ THE RIGHT WAY（先に汁をすすり、小さく噛んでよく噛む）→ 締め。
+- **備考**：2026-12-27 12:02 JST投稿、約22hで7,373いいね・再生199,378（0.90倍）。季節もの、遅れてくるブレイクがないか翌日再確認してからキュー判断。
+- 根拠：キャプション全文＋2026-12-28の posts スキャン。URL: https://www.instagram.com/reel/DhdvQA0hf6x/
+
+### #118 [watch] @thejapanlogic — 3回目のデートは告白の合図
+- **冒頭3秒**：タイトルピル「POV: your third date in Japan」の下で、「何か言うことある？」と聞かれて手を振って帰る間違い。
+- **最初の発話**：「POV: your third date in Japan, she asks if you have something to tell her, and you wave goodnight.」
+- **構成**：間違い（告白せず帰る）→ WRONG WAY（言わなければカップルではない）→ THE RIGHT WAY（3回目が合図「付き合ってください」）→ 締め。
+- **備考**：2026-12-27 17:04 JST投稿、約17hで1,009いいね・再生18,271（0.08倍）。恋愛場面は制作しにくく様子見、翌日再確認。
+- 根拠：キャプション全文＋2026-12-28の posts スキャン。URL: https://www.instagram.com/reel/DheRxQPgAhP/
+
+### #119 [Tier A] @dothisinjapan — 大晦日の地下鉄は終夜運転しない
+- **冒頭3秒**：タイトルピル「POV: your first New Year's Eve in Japan」の下で、終夜運転と信じて友達を地下鉄へ連れて行き、改札が閉まる。
+- **最初の発話**：「POV: your first New Year's Eve in Japan. You tell everyone the trains run all night, and lead them all down to the subway.」
+- **構成**：間違い（地下鉄の終夜運転を信じる）→ WRONG WAY（終電はもう出た）→ THE RIGHT WAY（終電確認、JR山手線の臨時列車へ）→ 締め。
+- **備考**：2026-12-26 17:03 JST投稿、約41hで202いいね・再生8,123（フォロワー1,274の6.38倍、母数小）。交通は自アカで弱く日付限定のため様子見のみ。
+- 根拠：キャプション全文＋2026-12-28の posts スキャン。URL: https://www.instagram.com/reel/Dhbs8caBp3r/

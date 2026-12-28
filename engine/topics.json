@@ -807,6 +807,17 @@
    "hook_source": "hook_library #113 (near-copy of @thejapanlogic chopsticks POV, play 1,999,026 = 9.28x followers at ~41h, Tier A, 2026-12-27 PDCA)",
    "used": null,
    "pdca_note": "2026-12-27 PDCA: designated production AFTER ep80 shinkansen_bento, cold_soba (#102) and pachinko_cash (#100) post, AHEAD of fugu_liver #109 (2.13x) and sake_overflow #99 - original jumped 27,514 -> 1,999,026 play in a day (~73x, late breakout, strongest food original of Dec 25 cohort), indoor counter scene producible, no drinking clip risk."
+  },
+  {
+   "slug": "vending_hot_cold",
+   "category": "retail",
+   "scene": "snowy street vending machine, rows of cans with blue and red strips under each drink, POV pressing a coffee button",
+   "rule": "Read the strip before pressing: blue tsumetai is cold, red attakai is hot - one machine sells both in winter; a hot can doubles as a hand warmer.",
+   "narration": "You pressed the coffee in the snow and it came out ice cold. Blue means cold. Red means hot.",
+   "title": "POV: your first vending machine in Japan",
+   "hook_source": "hook_library #115 (near-copy of @thejapanlogic vending machine POV, play 532,757 = 2.41x followers at ~46h, Tier B, 2026-12-28 PDCA)",
+   "used": null,
+   "pdca_note": "2026-12-28 PDCA: designated production AFTER ep80 shinkansen_bento, cold_soba (#102), pachinko_cash (#100) and chopsticks_rub (#113) post, AHEAD of fugu_liver #109 (2.13x) and sake_overflow #99 - original grew 201,007 -> 532,757 play in a day (2.41x, late breakout), retail is own account strongest cluster (ep79 depachika_melon skip rate 17.4% lowest ever), outdoor machine scene producible, no drinking clip risk."
   }
  ]
 }
