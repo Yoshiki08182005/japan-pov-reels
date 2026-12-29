@@ -1032,3 +1032,40 @@
 - **構成**：間違い（地下鉄の終夜運転を信じる）→ WRONG WAY（終電はもう出た）→ THE RIGHT WAY（終電確認、JR山手線の臨時列車へ）→ 締め。
 - **備考**：2026-12-26 17:03 JST投稿、約41hで202いいね・再生8,123（フォロワー1,274の6.38倍、母数小）。交通は自アカで弱く日付限定のため様子見のみ。
 - 根拠：キャプション全文＋2026-12-28の posts スキャン。URL: https://www.instagram.com/reel/Dhbs8caBp3r/
+
+- 2026-12-29 昇格：#117 餅の丸のみは再生199,378 → 501,618（フォロワー223,356の2.25倍、約46h、1日で約2.5倍）で Tier B を強め、季節もののため mochi_ozoni として ep80 の直後・cold_soba #102 より前にキュー追加。#118 告白は再生18,271 → 430,256（1.93倍、約41h、1日で約24倍）で watch → Tier B だが恋愛場面は制作しにくく様子見。#115 自販機は再生567,068（2.54倍）、#116 べとべとさんは再生739,640（3.31倍、伝承系のため対象外）、#112 くねくねは再生1,147,821（5.14倍、伝承系のため対象外）、#113 割り箸こすりは再生2,304,151（10.32倍）。
+
+### #120 [Tier B] @thejapanlogic — 串カツ二度漬けでソース缶ごと捨てられる
+- **冒頭3秒**：タイトルピル「POV: your first night out in Osaka」の下で、串を二度漬けしたらおばちゃんがソース缶ごと捨てる。
+- **最初の発話**：「POV: your first night out in Osaka. You dip your skewer twice, and the auntie pours the whole tin of sauce away.」
+- **構成**：間違い（二度漬け）→ WRONG WAY（共有缶）→ THE RIGHT WAY（最初の一口前に1回だけ、キャベツで掬う）→ 締め。
+- **備考**：2026-12-28 12:04 JST投稿、約22hで6,930いいね・再生203,970（0.91倍）。自アカ ep72 と同題材のため再キューなし。競合が繰り返す＝題材の強さの裏付け。
+- 根拠：キャプション全文＋2026-12-29の posts スキャン。URL: https://www.instagram.com/reel/DhgUTqPBOUi/
+
+### #121 [watch] @thejapanlogic — 鏡餅は包丁で切るな、「開く」と言え
+- **冒頭3秒**：タイトルピル「POV: your first New Year mochi in Japan」の下で、鏡餅に包丁を入れる間違い。
+- **最初の発話**：「POV: your first New Year mochi in Japan, and you try to cut it with a kitchen knife.」
+- **構成**：間違い（包丁）→ WRONG WAY（神様への供え物に刃物は当てない）→ THE RIGHT WAY（1月11日ごろ木槌や手で、「切る」でなく「開く」）→ 締め。
+- **備考**：2026-12-28 17:06 JST投稿、約17hで631いいね・再生16,809（0.08倍）。季節もの、翌日再確認。
+- 根拠：キャプション全文＋2026-12-29の posts スキャン。URL: https://www.instagram.com/reel/Dhg2mUvinJh/
+
+### #122 [Tier B] @dothisinjapan — 空港の検疫ビーグルは密告者
+- **冒頭3秒**：タイトルピル「POV: your first airport beagle in Japan」の下で、ハムサンドにビーグルが座り込む。
+- **最初の発話**：「POV: your first airport beagle in Japan. You've just landed, you're hungry, and you've still got that ham sandwich from the flight.」
+- **構成**：間違い（肉を持ち込む）→ WRONG WAY（ビーグルが知らせる）→ THE RIGHT WAY（廃棄ボックス・申告）→ 締め。
+- **備考**：2026-12-27 17:03 JST投稿、約41hで103いいね・再生3,754（フォロワー1,286の2.92倍、母数小）。様子見のみ。
+- 根拠：キャプション全文＋2026-12-29の posts スキャン。URL: https://www.instagram.com/reel/DheRmdVQivv/
+
+### #123 [Tier B] @dothisinjapan — 駆け込み乗車でドアに挟まる
+- **冒頭3秒**：タイトルピル「POV: your first rush for a train in Japan」の下で、閉まるドアがケーキの袋を噛む。
+- **最初の発話**：「POV: your first rush for a train in Japan. The doors are closing, but you've got a cake for your host, so you dash for it.」
+- **構成**：間違い（駆け込む）→ WRONG WAY（ドアに挟まり遅延）→ THE RIGHT WAY（黄色い線の後ろで止まり次を待つ）→ 締め。
+- **備考**：2026-12-27 12:40 JST投稿、約46hで86いいね・再生3,084（2.40倍、母数小）。交通は自アカで弱く様子見のみ。
+- 根拠：キャプション全文＋2026-12-29の posts スキャン。URL: https://www.instagram.com/reel/DhdzrFnQl_R/
+
+### #124 [Tier B] @dothisinjapan — 正月は銀行が閉まる、現金は年内に
+- **冒頭3秒**：タイトルピル「POV: your first New Year in Japan」の下で、空の財布と閉まった銀行シャッター。
+- **最初の発話**：「POV: your first New Year in Japan. It's 1 January, your wallet's empty, and the bank ATM is shut.」
+- **構成**：間違い（現金なし）→ WRONG WAY（12/31〜1/3銀行休業、屋台は現金のみ）→ THE RIGHT WAY（12/29前に下ろす、セブン銀行ATM）→ 締め。
+- **備考**：2026-12-26 12:04 JST投稿、約70hで54いいね・再生2,668（2.07倍、母数小）。日付限定のため様子見のみ。
+- 根拠：キャプション全文＋2026-12-29の posts スキャン。URL: https://www.instagram.com/reel/DhbKrMkHQyS/

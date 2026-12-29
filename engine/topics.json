@@ -818,6 +818,17 @@
    "hook_source": "hook_library #115 (near-copy of @thejapanlogic vending machine POV, play 532,757 = 2.41x followers at ~46h, Tier B, 2026-12-28 PDCA)",
    "used": null,
    "pdca_note": "2026-12-28 PDCA: designated production AFTER ep80 shinkansen_bento, cold_soba (#102), pachinko_cash (#100) and chopsticks_rub (#113) post, AHEAD of fugu_liver #109 (2.13x) and sake_overflow #99 - original grew 201,007 -> 532,757 play in a day (2.41x, late breakout), retail is own account strongest cluster (ep79 depachika_melon skip rate 17.4% lowest ever), outdoor machine scene producible, no drinking clip risk."
+  },
+  {
+   "slug": "mochi_ozoni",
+   "category": "food",
+   "scene": "New Year family table, bowl of ozoni soup with grilled mochi, chopsticks in POV hand",
+   "rule": "Never swallow ozoni mochi in one go - sip the soup first, take small bites and chew well; sticky mochi sends people to hospital every January.",
+   "narration": "You swallowed the mochi in one go. Sip the soup first, take small bites, and chew well.",
+   "title": "POV: your first New Year in Japan",
+   "hook_source": "hook_library #117 (near-copy of @thejapanlogic mochi POV, play 501,618 = 2.25x followers at ~46h, Tier B, 2026-12-29 PDCA)",
+   "used": null,
+   "pdca_note": "2026-12-29 PDCA: designated production right AFTER ep80 shinkansen_bento, AHEAD of cold_soba #102 (10.56x) and pachinko_cash #100 (12.25x) - original grew 199,378 -> 501,618 play in a day (late breakout confirmed after 2026-12-28 hold), food is own strongest family, indoor table scene producible, and the New Year seasonal window expires in January while Tier A topics are evergreen. If production resumes after mid-January, demote behind cold_soba."
   }
  ]
 }
