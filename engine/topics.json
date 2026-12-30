@@ -829,6 +829,17 @@
    "hook_source": "hook_library #117 (near-copy of @thejapanlogic mochi POV, play 501,618 = 2.25x followers at ~46h, Tier B, 2026-12-29 PDCA)",
    "used": null,
    "pdca_note": "2026-12-29 PDCA: designated production right AFTER ep80 shinkansen_bento, AHEAD of cold_soba #102 (10.56x) and pachinko_cash #100 (12.25x) - original grew 199,378 -> 501,618 play in a day (late breakout confirmed after 2026-12-28 hold), food is own strongest family, indoor table scene producible, and the New Year seasonal window expires in January while Tier A topics are evergreen. If production resumes after mid-January, demote behind cold_soba."
+  },
+  {
+   "slug": "kagami_mochi",
+   "category": "food",
+   "scene": "New Year family table, kagami mochi stack with orange on top, kitchen knife in POV hand, family watching",
+   "rule": "Never cut kagami mochi with a knife - it is an offering to the New Year gods; around January 11 open it with a mallet or hands and say 'open', not 'cut' or 'break'.",
+   "narration": "You tried to cut the kagami mochi with a knife. No blade touches it - you open it, you never cut it.",
+   "title": "POV: your first New Year mochi in Japan",
+   "hook_source": "hook_library #121 (near-copy of @thejapanlogic kagami mochi POV, play 325,232 = 1.44x followers at ~41h, Tier B, 2026-12-30 PDCA)",
+   "used": null,
+   "pdca_note": "2026-12-30 PDCA: designated production right AFTER mochi_ozoni #117, AHEAD of cold_soba #102 (10.56x) and pachinko_cash #100 (12.25x) - original jumped 16,809 -> 325,232 play in a day (~19x, late breakout), indoor table scene producible, kagamibiraki window closes around January 11 while Tier A topics are evergreen. If production resumes after January 11, demote behind cold_soba."
   }
  ]
 }

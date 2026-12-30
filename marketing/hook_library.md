@@ -1035,14 +1035,14 @@
 
 - 2026-12-29 昇格：#117 餅の丸のみは再生199,378 → 501,618（フォロワー223,356の2.25倍、約46h、1日で約2.5倍）で Tier B を強め、季節もののため mochi_ozoni として ep80 の直後・cold_soba #102 より前にキュー追加。#118 告白は再生18,271 → 430,256（1.93倍、約41h、1日で約24倍）で watch → Tier B だが恋愛場面は制作しにくく様子見。#115 自販機は再生567,068（2.54倍）、#116 べとべとさんは再生739,640（3.31倍、伝承系のため対象外）、#112 くねくねは再生1,147,821（5.14倍、伝承系のため対象外）、#113 割り箸こすりは再生2,304,151（10.32倍）。
 
-### #120 [Tier B] @thejapanlogic — 串カツ二度漬けでソース缶ごと捨てられる
+### #120 [Tier A] @thejapanlogic — 串カツ二度漬けでソース缶ごと捨てられる
 - **冒頭3秒**：タイトルピル「POV: your first night out in Osaka」の下で、串を二度漬けしたらおばちゃんがソース缶ごと捨てる。
 - **最初の発話**：「POV: your first night out in Osaka. You dip your skewer twice, and the auntie pours the whole tin of sauce away.」
 - **構成**：間違い（二度漬け）→ WRONG WAY（共有缶）→ THE RIGHT WAY（最初の一口前に1回だけ、キャベツで掬う）→ 締め。
 - **備考**：2026-12-28 12:04 JST投稿、約22hで6,930いいね・再生203,970（0.91倍）。自アカ ep72 と同題材のため再キューなし。競合が繰り返す＝題材の強さの裏付け。
 - 根拠：キャプション全文＋2026-12-29の posts スキャン。URL: https://www.instagram.com/reel/DhgUTqPBOUi/
 
-### #121 [watch] @thejapanlogic — 鏡餅は包丁で切るな、「開く」と言え
+### #121 [Tier B] @thejapanlogic — 鏡餅は包丁で切るな、「開く」と言え
 - **冒頭3秒**：タイトルピル「POV: your first New Year mochi in Japan」の下で、鏡餅に包丁を入れる間違い。
 - **最初の発話**：「POV: your first New Year mochi in Japan, and you try to cut it with a kitchen knife.」
 - **構成**：間違い（包丁）→ WRONG WAY（神様への供え物に刃物は当てない）→ THE RIGHT WAY（1月11日ごろ木槌や手で、「切る」でなく「開く」）→ 締め。
@@ -1069,3 +1069,24 @@
 - **構成**：間違い（現金なし）→ WRONG WAY（12/31〜1/3銀行休業、屋台は現金のみ）→ THE RIGHT WAY（12/29前に下ろす、セブン銀行ATM）→ 締め。
 - **備考**：2026-12-26 12:04 JST投稿、約70hで54いいね・再生2,668（2.07倍、母数小）。日付限定のため様子見のみ。
 - 根拠：キャプション全文＋2026-12-29の posts スキャン。URL: https://www.instagram.com/reel/DhbKrMkHQyS/
+
+### #125 [watch] @thejapanlogic — 大鳥居の木にコインを押し込むな
+- **冒頭3秒**：タイトルピル「POV: your first floating gate in Japan」の下で、鳥居の木の割れ目にコインを押し込み門がうなる。
+- **最初の発話**：「POV: your first floating gate in Japan. You push a lucky coin into the wood, and the whole gate groans.」
+- **構成**：間違い（木にコイン）→ WRONG WAY（約60トンの門は置いてあるだけ、塩で割れた脚を悪化させる）→ THE RIGHT WAY（賽銭箱へ、二礼二拍手一礼。干潮時に近づける）→ 締め。
+- **備考**：2026-12-29 17:02 JST投稿、約17hで896いいね・再生24,396（0.11倍）。様子見、翌日再確認。#120串カツは再生1,428,023（6.32倍）でTier A昇格だが自アカep72と同題材のため再キューなし。#121鏡餅は再生325,232（1.44倍）でTier B昇格。
+- 根拠：キャプション全文＋2026-12-30の posts スキャン。URL: https://www.instagram.com/reel/DhjbMq3T83y/
+
+### #126 [Tier B] @dothisinjapan — 落とした財布を持って走ってくる人を疑うな
+- **冒頭3秒**：タイトルピル「POV: your first lost wallet in Japan」の下で、見知らぬ人が全力で追いかけてきて祖母も加わる。
+- **最初の発話**：「POV: your first lost wallet in Japan. You tuck it in your pocket, walk off, and suddenly a stranger is sprinting at you.」
+- **構成**：間違い（逃げる）→ WRONG WAY（返しに来ている）→ THE RIGHT WAY（止まって手を見る、店・駅・交番で遺失届）→ 締め。
+- **備考**：2026-12-29 05:02 JST投稿、約29hで63いいね・再生2,131（フォロワー1,290の1.65倍、母数小）。様子見のみ。
+- 根拠：キャプション全文＋2026-12-30の posts スキャン。URL: https://www.instagram.com/reel/DhiI15MBH8y/
+
+### #127 [watch] @dothisinjapan — 線路に落としたスマホを取りに降りるな
+- **冒頭3秒**：タイトルピル「POV: your first dropped phone in Japan」の下で、スマホが線路に落ちホーム端で膝をつく。
+- **最初の発話**：「POV: your first dropped phone in Japan. You're filming the platform, it slips, and now it's lying on the train tracks.」
+- **構成**：間違い（降りようとする）→ WRONG WAY（列車のライト）→ THE RIGHT WAY（下がって駅員に正確な場所を指す、待つ）→ 締め。
+- **備考**：2026-12-29 17:21 JST投稿、約17hで再生3。交通は自アカで弱く様子見のみ。
+- 根拠：キャプション全文＋2026-12-30の posts スキャン。URL: https://www.instagram.com/reel/DhjdXhqhcod/
