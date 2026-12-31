@@ -840,6 +840,17 @@
    "hook_source": "hook_library #121 (near-copy of @thejapanlogic kagami mochi POV, play 325,232 = 1.44x followers at ~41h, Tier B, 2026-12-30 PDCA)",
    "used": null,
    "pdca_note": "2026-12-30 PDCA: designated production right AFTER mochi_ozoni #117, AHEAD of cold_soba #102 (10.56x) and pachinko_cash #100 (12.25x) - original jumped 16,809 -> 325,232 play in a day (~19x, late breakout), indoor table scene producible, kagamibiraki window closes around January 11 while Tier A topics are evergreen. If production resumes after January 11, demote behind cold_soba."
+  },
+  {
+   "slug": "dancing_squid_don",
+   "category": "food",
+   "scene": "Hakodate seafood counter, squid rice bowl in front of POV, soy sauce bottle in POV hand, fish tank behind counter",
+   "rule": "Dancing squid don is not alive - the fresh squid's muscles still react to salt in soy sauce and twitch; pour slowly, watch it dance, then staff cut it up to eat.",
+   "narration": "You ran your dinner to the fish tank. It is not alive - pour slowly and watch it dance.",
+   "title": "POV: your first squid bowl in Japan",
+   "hook_source": "hook_library #128 (near-copy of @thejapanlogic dancing squid don POV, play 497,110 = 2.19x followers at ~22h, Tier B, 2026-12-31 PDCA)",
+   "used": null,
+   "pdca_note": "2026-12-31 PDCA: designated production AFTER kagami_mochi #121, AHEAD of cold_soba #102 (10.56x) and pachinko_cash #100 (12.25x) on breakout freshness - original already 2.19x at ~22h and late breakouts are the norm in this set, food is own strongest family, indoor counter scene producible with a strong visual gag (dinner moves). Recheck 2026-01-01: if it stalls below Tier B growth, demote behind cold_soba."
   }
  ]
 }

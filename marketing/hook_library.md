@@ -1090,3 +1090,24 @@
 - **構成**：間違い（降りようとする）→ WRONG WAY（列車のライト）→ THE RIGHT WAY（下がって駅員に正確な場所を指す、待つ）→ 締め。
 - **備考**：2026-12-29 17:21 JST投稿、約17hで再生3。交通は自アカで弱く様子見のみ。
 - 根拠：キャプション全文＋2026-12-30の posts スキャン。URL: https://www.instagram.com/reel/DhjdXhqhcod/
+
+### #128 [Tier B] @thejapanlogic — 活いか踊り丼は醤油で踊る、水槽へ運ぶな
+- **冒頭3秒**：タイトルピル「POV: your first squid bowl in Japan」の下で、醤油をかけたらイカが動き出し、水槽へ走る間違い。
+- **最初の発話**：「POV: your first squid bowl in Japan. You pour the soy sauce, dinner starts moving, and you run it to the fish tank.」
+- **構成**：間違い（慌てて水槽へ）→ WRONG WAY（生きていない、新鮮な筋肉が塩に反応）→ THE RIGHT WAY（ゆっくりかけて踊りを見て、店が切ってくれる）→ 締め。
+- **備考**：2026-12-30 12:03 JST投稿、約22hで13,552いいね・再生497,110（2.19倍）。食は自アカ最強圏のため dancing_squid_don として kagami_mochi の次にキュー。#125大鳥居は再生1,046,024（4.60倍）でTier B昇格、#127線路スマホは再生43,936（33.80倍・母数小）でTier Aだが交通は自アカで弱く様子見。
+- 根拠：キャプション全文＋2026-12-31の posts スキャン。URL: https://www.instagram.com/reel/DhldvmLhIeu/
+
+### #129 [watch] @thejapanlogic — 雪女には黙っていろ
+- **冒頭3秒**：タイトルピル「POV: your first snowstorm in Japan」の下で、白い女が命を助ける。
+- **最初の発話**：「POV: your first snowstorm in Japan, and a woman in white lets you live if you never tell. Then you draw her on a window.」
+- **構成**：間違い（話す）→ WRONG WAY（妻が雪女だった）→ THE RIGHT WAY（何も言わない）→ 締め。
+- **備考**：2026-12-30 17:02 JST投稿、約17hで再生19,819（0.09倍）。伝承系は自アカで弱いため対象外。
+- 根拠：キャプション全文＋2026-12-31の posts スキャン。URL: https://www.instagram.com/reel/Dhl_-xBR0Se/
+
+### #130 [watch] @dothisinjapan — 座敷わらしを帰すな
+- **冒頭3秒**：タイトルピル「POV: your first ryokan ghost in Japan」の下で、着物の少女を雪の中へ送り出す間違い。
+- **最初の発話**：「POV: your first ryokan ghost in Japan. You're staying at a traditional inn, and there's a little girl in a kimono by the front door, all alone.」
+- **構成**：間違い（帰す）→ WRONG WAY（福が去る）→ THE RIGHT WAY（遊ばせて甘いものを置く）→ 締め。
+- **備考**：2026-12-30 17:01 JST投稿、約17hで再生58。伝承系のため対象外。
+- 根拠：キャプション全文＋2026-12-31の posts スキャン。URL: https://www.instagram.com/reel/Dhl_3xAwVoo/
