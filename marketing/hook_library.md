@@ -1111,3 +1111,26 @@
 - **構成**：間違い（帰す）→ WRONG WAY（福が去る）→ THE RIGHT WAY（遊ばせて甘いものを置く）→ 締め。
 - **備考**：2026-12-30 17:01 JST投稿、約17hで再生58。伝承系のため対象外。
 - 根拠：キャプション全文＋2026-12-31の posts スキャン。URL: https://www.instagram.com/reel/Dhl_3xAwVoo/
+
+- 2027-01-01 昇格：#128 活いか踊り丼は再生497,110 → 1,679,700（フォロワー228,560の7.35倍、約46h、1日で約3.4倍）で Tier B → Tier A。dancing_squid_don を mochi_ozoni の直後・kagami_mochi より前へ繰り上げ。#125 大鳥居は再生1,133,415（4.96倍）で Tier A 直前だが神社・マナー系のため様子見、#129 雪女は再生260,621（1.14倍）で Tier B だが伝承系のため対象外、#130 座敷わらしは再生58 → 28,570（20.81倍・母数小）で Tier A だが伝承系のため対象外。
+
+### #131 [Tier B] @thejapanlogic — 年越しそばは0時前に食べきれ、後回しにするな
+- **冒頭3秒**：タイトルピル「POV: your first New Year's Eve in Japan」の下で、そばを後回しにして祖母が慌てる間違い。
+- **最初の発話**：「POV: your first New Year's Eve in Japan. You save your soba for later, and grandma panics.」
+- **構成**：間違い（後回し）→ WRONG WAY（切れやすいそばで旧年の厄を切る）→ THE RIGHT WAY（0時前に食べきる）→ 締め。
+- **備考**：2026-12-31 12:02 JST投稿、約22hで6,524いいね・再生180,405（0.79倍）。日付限定（大晦日経過）のためキューなし。
+- 根拠：キャプション全文＋2027-01-01の posts スキャン。URL: https://www.instagram.com/reel/DhoCefEBOQX/
+
+### #132 [watch] @thejapanlogic — 焼き鳥は串のまま、フォークで外すな
+- **冒頭3秒**：タイトルピル「POV: your first yakitori in Japan」の下で、分けようとフォークで串から外す間違い。
+- **最初の発話**：「POV: your first yakitori in Japan. You scrape every piece off the stick with a fork so you can share.」
+- **構成**：間違い（外す）→ WRONG WAY（肉汁と熱が逃げる、手打ちの串）→ THE RIGHT WAY（先端から串のまま、分け合うなら1人1本）→ 締め。
+- **備考**：2026-12-31 17:03 JST投稿、約17hで753いいね・再生21,187（0.09倍）。食は自アカ最強圏のため翌日再確認。
+- 根拠：キャプション全文＋2027-01-01の posts スキャン。URL: https://www.instagram.com/reel/Dhok2OpOWQH/
+
+### #133 [watch] @dothisinjapan — 富士山フォトスポットで車道に下がるな
+- **冒頭3秒**：タイトルピル「POV: your first Mt. Fuji photo in Japan」の下で、構図のために車道へ下がりバスが来る。
+- **最初の発話**：「POV: your first Mt. Fuji photo in Japan. The shop fits, the mountain doesn't, so you take one step back. Then one more.」
+- **構成**：間違い（車道に下がる）→ WRONG WAY（バス、警備員とバリケード）→ THE RIGHT WAY（横断歩道、反対側の歩道、朝早く）→ 締め。
+- **備考**：2026-12-31 17:18 JST投稿、約17hで再生8。様子見のみ。
+- 根拠：キャプション全文＋2027-01-01の posts スキャン。URL: https://www.instagram.com/reel/DhomoSRs18B/
