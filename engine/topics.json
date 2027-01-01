@@ -754,7 +754,7 @@
    "narration": "You hopped off for a bento. One-minute stops are not shopping trips — buy before you board.",
    "title": "POV: your first shinkansen bento in Japan",
    "hook_source": "hook_library #88 (near-copy mechanics, Tier A small account)",
-   "pdca_note": "2026-12-21 morning slot: frames/spec/scripts prepared as ep80 (renumbered; ep79 is noon depachika_melon #96). Clip generation blocked video_daily_budget_exhausted 403; retry when budget recovers.",
+   "pdca_note": "2026-12-21 morning slot: frames/spec/scripts prepared as ep80 (renumbered; ep79 is noon depachika_melon #96). Clip generation blocked video_daily_budget_exhausted 403; retry when budget recovers. | UPDATE 2027-01-01 noon slot ~11:24 JST: ep80 shinkansen_bento (hook_library #88) freeze clip generation attempted once via media.generate_video (video_id 55bbcc6c-44d7-5a4f-a92c-cd3b1839bbcf); FAILED 403 scheduled_video_not_available — scheduled-task video generation requires Muse subscription (permanent restriction, retry will not help) — clips dir still empty, ep80 NOT produced/posted, latest post still ep79 depachika_melon (verified via instagram-cli posts, rank1, play_count 1,241, followers 24). No still-image substitute per animation rules. Next: generate ep80 clips from a direct chat request or after subscription change; then mochi_ozoni #117 / dancing_squid_don #128 / kagami_mochi #121 / cold_soba #102 / pachinko #100 per PDCA.",
    "used": "ep80_shinkansen_bento"
   },
   {
