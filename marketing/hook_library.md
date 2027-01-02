@@ -1134,3 +1134,18 @@
 - **構成**：間違い（車道に下がる）→ WRONG WAY（バス、警備員とバリケード）→ THE RIGHT WAY（横断歩道、反対側の歩道、朝早く）→ 締め。
 - **備考**：2026-12-31 17:18 JST投稿、約17hで再生8。様子見のみ。
 - 根拠：キャプション全文＋2027-01-01の posts スキャン。URL: https://www.instagram.com/reel/DhomoSRs18B/
+- 2027-01-02 昇格：#132 焼き鳥は再生21,187 → 528,086（フォロワー229,780の2.30倍、約41h、1日で約25倍）で watch → Tier B。yakitori_skewer として dancing_squid_don の直後・kagami_mochi より前にキュー。#128 活いか踊り丼は再生1,828,302（7.96倍）で Tier A 維持、#131 年越しそばは再生554,611（2.41倍）だが日付限定、#133 富士山フォトは再生8 → 3,165（2.27倍・母数小）で Tier B だが様子見のみ。
+
+### #134 [Tier B] @thejapanlogic — 富士山は弾丸登山するな、山小屋を予約しろ
+- **冒頭3秒**：タイトルピル「POV: your first Mount Fuji sunrise」の下で、一晩登ってご来光を寝過ごす間違い。
+- **最初の発話**：「POV: your first Mount Fuji sunrise. You climbed all night, and slept through it.」
+- **構成**：間違い（弾丸登山）→ WRONG WAY（山小屋予約なしでは14時〜3時ゲート閉鎖）→ THE RIGHT WAY（山小屋で寝てヘッドランプで最後を登る、本物のジャケット）→ 締め。
+- **備考**：2027-01-01 12:03 JST投稿、約22hで7,002いいね・再生148,310（0.65倍）。季節限定（7〜9月）の旅行系のため食キューの前には入れない。
+- 根拠：キャプション全文＋2027-01-02の posts スキャン。URL: https://www.instagram.com/reel/DhqnUWKBwjh/
+
+### #135 [watch] @thejapanlogic — 1000年前の平安の恋愛、簾を上げるな
+- **冒頭3秒**：タイトルピル「POV: your first date in Japan, 1000 years ago」の下で、挨拶しようと簾を上げたら家が倒れる。
+- **最初の発話**：「POV: your first date in Japan, 1000 years ago. You lift the blind to say hi, and the whole house falls over.」
+- **構成**：間違い（簾を上げる）→ WRONG WAY（歌と筆跡で審査）→ THE RIGHT WAY（三夜通い、餅を出されて結婚）→ 締め。
+- **備考**：2027-01-01 17:04 JST投稿、約17hで891いいね・再生21,836（0.10倍）。歴史系のため対象外、様子見のみ。
+- 根拠：キャプション全文＋2027-01-02の posts スキャン。URL: https://www.instagram.com/reel/DhrJyE4BbuD/

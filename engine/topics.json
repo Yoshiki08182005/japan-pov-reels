@@ -851,6 +851,17 @@
    "hook_source": "hook_library #128 (near-copy of @thejapanlogic dancing squid don POV, play 1,679,700 = 7.35x followers at ~46h, Tier A, 2027-01-01 PDCA)",
    "used": null,
    "pdca_note": "2027-01-01 PDCA: PROMOTED to right after mochi_ozoni #117, AHEAD of kagami_mochi #121 and cold_soba #102 - original exploded 497,110 -> 1,679,700 play in a day (7.35x, Tier B -> Tier A, late breakout confirmed), food is own strongest family, indoor counter scene producible. mochi_ozoni stays first only for its expiring New Year window; if production resumes after mid-January, dancing_squid_don goes first."
+  },
+  {
+   "slug": "yakitori_skewer",
+   "category": "food",
+   "scene": "small yakitori counter, charcoal grill smoke, skewers on a plate in front of POV, fork in POV hand, grill master watching",
+   "rule": "Never scrape yakitori off the skewer with a fork - the juice and heat escape; eat it straight from the skewer tip first while hot, and order one skewer each to share.",
+   "narration": "You scraped every piece off the stick. Eat it from the skewer, tip first, while it is hot.",
+   "title": "POV: your first yakitori in Japan",
+   "hook_source": "hook_library #132 (near-copy of @thejapanlogic yakitori POV, play 528,086 = 2.30x followers at ~41h, Tier B, 2027-01-02 PDCA)",
+   "used": null,
+   "pdca_note": "2027-01-02 PDCA: queued right after dancing_squid_don #128, AHEAD of kagami_mochi #121 and cold_soba #102 - original exploded 21,187 -> 528,086 play in a day (0.09x -> 2.30x, watch -> Tier B, late breakout), food is own strongest family, indoor counter scene producible with no drinking-clip risk. Queue order after ep80: mochi_ozoni #117 (expiring New Year window) -> dancing_squid_don #128 -> yakitori_skewer #132 -> kagami_mochi #121 -> cold_soba #102 -> pachinko_cash #100."
   }
  ]
 }
